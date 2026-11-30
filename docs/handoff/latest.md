@@ -1,9 +1,24 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 424
-- Updated At (UTC): 2026-11-30T13:48:16Z
-- Source Branch: codex/customer-paid-crm
-- Source Commit: 43a885313235e9e3d6d9b910502059c150568088 (pre-handoff baseline)
+- Handoff Sequence: 425
+- Updated At (UTC): 2026-11-30T22:04:07Z
+- Source Branch: codex/sunset-grove-traffic
+- Source Commit: 978a28f232d3b3b26ca059e89c74714f044b7bfe (pre-handoff baseline)
+
+## November 30 locked Sunset Grove traffic article: staging release preparation
+
+Roman authorized staging and production of Website Traffic Rose 227%. Booking Clicks Fell. in owner message Sentinel_2a46365274b88191b9eef3368a1fef13. This is the sunset-grove-traffic-booking-clicks article only; Buffer and its first comment/schedule remain Remy's responsibility.
+
+- Exact Library archive Sunset-Grove-Article-Locked-Release.zip, Library ID libfile_fde3_f-3243c1e204e881919e6af77eadd8fa16_5101a046197c8191ae2fcc6f468d051c, backing file file_00000000dddc8212a27aff400b2fde7a, version 0, 80133 bytes. Archive SHA256 3c8105be9fdc8c113a790acd0b81c86b73c7e4e248d6cb99e3d057a729d9faa6 and every SHA256SUMS entry passed.
+- Imported only five canonical source/assets; regenerated discovery separately on staging and current production a960f836b99d966991a05f5243e8b43bdaabb649. Both native builds reproduce locked article HTML SHA256 a9b14d3e0125be4dff6aa1fcd98bca6b2cf8203cfe161f152a3b2c4ab3d29c18 exactly. Source/metadata/artwork hashes remain locked; no CSS, runtime, design, disclosure or unrelated skill/workflow changes.
+- Staging product commit 1d7a451b9f1ab67295946ecd357f526e4eec2ff0. Separate isolated production product commit 978a28f232d3b3b26ca059e89c74714f044b7bfe based on a960f83. Never promote staging wholesale. The unrelated local editorial-skill commit 9888c91 remains untouched.
+- blog:build and blog:check pass in both worktrees. Independent editorial/source/privacy/metadata review passed. Actual native production-template browser checks pass at 1440,1024,768,390,320, including Blog hub click-through, clean console, metadata, one CTA, locked graphics and real phone pinch/pan/Fit/close. Local screenshot and cover review passed. Required full gates and exact hosted CI/deploy verification must finish before staging-ready/live claims.
+- Verification limits: internal GA4/measurement logs were not supplied for an independent audit. Public property date selector identifies sample dates, so real availability/reservation completion is not verified. Locked metadata uses December 2 and is preserved despite November 30 release authorization.
+
+Evidence and exact packet custody are in /Users/roman.bediner/Documents/Codex/2026-11-30/task/TRAFFIC-RELEASE-HANDOFF.md. No Buffer changes. Current work is content-only and adds no new product behavior or content-system rule.
+
+The handoff was first integrated into actual staging through protected PR #28, merge 9fed5b0104ac4f1d34d1b87698b189b5f9334d8d. Required native ci-standard check was satisfied normally; no admin merge, protection change or direct-push bypass. Staging CI 46523164501 and Deploy Staging 46523165227 were started automatically. Production release remains pending verified hosted staging and fresh production reconciliation.
+
 
 ## November30 customer revenue article: authorized isolated release
 
