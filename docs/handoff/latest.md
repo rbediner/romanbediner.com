@@ -1,9 +1,20 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 444
-- Updated At (UTC): 2026-11-30T13:47:42Z
+- Handoff Sequence: 445
+- Updated At (UTC): 2026-11-30T14:03:29Z
 - Source Branch: staging
-- Source Commit: b68f33795bcaa3eda60be271c711d5e6596cafb6 (pre-handoff baseline)
+- Source Commit: b9849c6027586da1c314fd31251051a1c3bec6c3 (pre-handoff baseline)
+
+## November30 customer revenue article: verified live production
+
+- The Customer Paid. What Does Your CRM Know? is live at https://romanbediner.com/blog/customer-paid-crm/. Roman's explicit owner message Sentinel_d23a60ba9ec88191a4ab60d82e62280d authorized Codex staging and production for this exact approved article. No Buffer or LinkedIn action was taken.
+- Exact staged and production source: a960f836b99d966991a05f5243e8b43bdaabb649. Product commit43a885313235e9e3d6d9b910502059c150568088 plus isolated handoff. Normal no-force fast-forward from verified currentprod3b8251b9e31d401fca334d78e4f2e3b6421dfe10; no unrelated staging history, workflows, rules, shared CSS or runtime changes.
+- Approved Library Markdown SHA2566288af672fb546dacdfcc3d86a5e016254f006304f551dde38895ca8ca1a3be7 and SVG SHA256334429954a3cbe2dd944ec20f5776498b1891bc7e574b6dd36179f6b3bd91a9c verified. All21approved prose paragraphs and5table rows preserved; fictional customer and MRR/ARR/payment distinctions intact. Independent source/editorial/SEO/diff and actual desktop/phone review PASS.
+- Local full CI parity PASS: Node contracts,73Jest tests,47Python checks,101browser tests,8visual regressions. Native candidateCI46432644595 and DeployStaging46433304228 SUCCESS; previewcommitc44451ee3ece1621dbb191fda163cf484ab5616f and downstreamPages46433367324 SUCCESS. Exact staging URLhttps://rbediner.github.io/romanbediner-preview/blog/customer-paid-crm/. All14servedfiles raw-byte match frozenpreview;6responsive/touch tests and2hub-to-article entrychecks PASS.
+- ProductionCI46433618470 and DeployPages46433618574 SUCCESS, including post-deploy browser smoke and release tag. Nativegithub-pages deployment8167794580 names exacta960f83. npm run release:verify-prod -- --sha a960f836b99d966991a05f5243e8b43bdaabb649 PASS with27routes. Hostedartifact checksumaaa729213d9107f07759c5b093d8c535c8858fba800b2a3f2189015a66d2d2a4 equals frozenproduction.
+- Liveproduction6responsive/touch tests and2desktop/phone actualBloghub→Readarticle checks PASS. Title/canonical/BlogPosting/Breadcrumb/OGmetadata,1200x630shareimage,unchangeddiagram,localfonts,oneclosingCTA,separatecompleteSources/resources,referralparameters,cleanconsole,zerooverflow,hub/feed/sitemap freshness and no meta/headernoindex verified. Robots normalbrowserHTTP200 allows/.12checkedfiles raw-byte match;2HTMLpages match after independently verifying only existingCloudflarebeacon/email-protection additions, decoded to exactapprovedpublicemail. A defaultPythonUA robotsrequest403 was not treated as crawler-indexing proof; normalbrowserUA200, searchindex/ranking not asserted.
+- This is an ordinarycontent-only publication, with no new productbehavior/content-system rule. Evidence/frozenartifacts/native logs/screenshots/assetLibraryidentity and finalhandoff retained in /Users/roman.bediner/Documents/Codex/2026-11-30/task/RELEASE-HANDOFF.md. No active repo-owned releasewatchers or taskHTTPserver remain. Actions billedminutes unavailable; no paidmodelAPI calls. All earlier hold notes below are historical and superseded for this exact approved article only.
+
 
 ## November30 customer revenue article: authorized isolated release
 
