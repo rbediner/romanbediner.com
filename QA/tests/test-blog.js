@@ -141,3 +141,13 @@ try {
   assert.notEqual(pipeline.run({week:'2026-11-09',output:queue,write:false}).brief.topic.slug,first.brief.topic.slug);
 } finally { fs.rmSync(queue,{recursive:true,force:true}); }
 console.log('PASS: actual draft retirement, section integrity, telemetry fence and private brief replay.');
+
+// The approved revenue example must keep its source identity and accounting distinctions.
+const crypto = require('crypto');
+const revenue = read('blog/customer-paid-crm/index.html');
+assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'assets/blog/revenue-data-flow.svg'))).digest('hex'),'334429954a3cbe2dd944ec20f5776498b1891bc7e574b6dd36179f6b3bd91a9c','Approved diagram bytes');
+for(const text of ['This is a fictional customer.','$1,870','$970','$900','neither adds MRR or ARR','monthly recurring revenue (MRR)','annual recurring revenue (ARR)']) assert(revenue.includes(text),text);
+assert.equal((revenue.match(/data-blog-contact="closing"/g)||[]).length,1,'One article-specific invitation');
+assert(revenue.includes('id="sources"') && revenue.includes('id="agentic-society-resources"'),'Independent sources and community resources remain separate');
+for(const file of ['blog/index.html','blog/feed.xml','sitemap.xml']) assert(read(file).includes('/blog/customer-paid-crm/'),file+' discovers new article');
+console.log('PASS: customer revenue accounting, approved artwork and discovery contract.');
