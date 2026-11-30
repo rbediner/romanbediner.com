@@ -1,9 +1,20 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 423
-- Updated At (UTC): 2026-11-08T17:42:20Z
-- Source Branch: staging
-- Source Commit: 47a4a8b52c45a7c725e78d096c66a2f3bf66eba3 (pre-handoff baseline)
+- Handoff Sequence: 424
+- Updated At (UTC): 2026-11-30T13:48:16Z
+- Source Branch: codex/customer-paid-crm
+- Source Commit: 43a885313235e9e3d6d9b910502059c150568088 (pre-handoff baseline)
+
+## November30 customer revenue article: authorized isolated release
+
+- Roman explicitly authorized Codex staging and production fast-forward for The Customer Paid. What Does Your CRM Know? in owner message Sentinel_d23a60ba9ec88191a4ab60d82e62280d. This authority covers this article only; Buffer/LinkedIn remain outside this release.
+- Production base verified through explicit remote fetch and GitHub API: 3b8251b9e31d401fca334d78e4f2e3b6421dfe10. Origin fetch was staging-only and its old local prod ref was stale. Never use the stale ref or merge staging wholesale.
+- Isolated product commit 43a885313235e9e3d6d9b910502059c150568088, branch codex/customer-paid-crm. Canonical route /blog/customer-paid-crm/. Exact approved Library Markdown SHA256 6288af672fb546dacdfcc3d86a5e016254f006304f551dde38895ca8ca1a3be7 and raw diagram SHA256 334429954a3cbe2dd944ec20f5776498b1891bc7e574b6dd36179f6b3bd91a9c verified. Article copy and fictional examples preserved; one closing invitation and separate sources/community resources.
+- Independent editorial/source/SEO/scope and desktop/phone screenshot review PASS; focused six browser tests PASS including real touch pinch/pan, Fit, focus/scroll restoration. Full local QA and exact-source hosted CI/Deploy Staging, then production FF/CI/Deploy Pages/live verification must be completed before claiming live. This content-only article adds no new product behavior or content-system rule.
+- Owner checkout clean and fast-forwarded to current origin/staging b68f337. Isolated worktree /Users/roman.bediner/Documents/Codex/2026-11-30/task/release and durable task evidence preserve release state. Existing policies/workflows and pending staging content are excluded from prod delta.
+
+This isolated release note was recorded first on staging in b9849c6. The final accessibility-only markup repair labels the Sources/resources sections through their existing headings; approved visible prose and artwork remain unchanged.
+
 
 ## Current work: November11 early candidate, local review passed
 
