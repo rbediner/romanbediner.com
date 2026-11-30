@@ -1,9 +1,18 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 443
-- Updated At (UTC): 2026-11-20T13:38:09Z
+- Handoff Sequence: 444
+- Updated At (UTC): 2026-11-30T13:47:42Z
 - Source Branch: staging
-- Source Commit: bbc03449ecfed4b8fdccec617ba5b86b52ff9a2d (pre-handoff baseline)
+- Source Commit: b68f33795bcaa3eda60be271c711d5e6596cafb6 (pre-handoff baseline)
+
+## November30 customer revenue article: authorized isolated release
+
+- Roman explicitly authorized Codex staging and production fast-forward for The Customer Paid. What Does Your CRM Know? in owner message Sentinel_d23a60ba9ec88191a4ab60d82e62280d. This authority covers this article only; Buffer/LinkedIn remain outside this release.
+- Production base verified through explicit remote fetch and GitHub API: 3b8251b9e31d401fca334d78e4f2e3b6421dfe10. Origin fetch was staging-only and its old local prod ref was stale. Never use the stale ref or merge staging wholesale.
+- Isolated product commit 448817d54f4bab2a6c997b8e3a64486e78989fc3, branch codex/customer-paid-crm. Canonical route /blog/customer-paid-crm/. Exact approved Library Markdown SHA256 6288af672fb546dacdfcc3d86a5e016254f006304f551dde38895ca8ca1a3be7 and raw diagram SHA256 334429954a3cbe2dd944ec20f5776498b1891bc7e574b6dd36179f6b3bd91a9c verified. Article copy and fictional examples preserved; one closing invitation and separate sources/community resources.
+- Independent editorial/source/SEO/scope and desktop/phone screenshot review PASS; focused six browser tests PASS including real touch pinch/pan, Fit, focus/scroll restoration. Full local QA and exact-source hosted CI/Deploy Staging, then production FF/CI/Deploy Pages/live verification must be completed before claiming live. This content-only article adds no new product behavior or content-system rule.
+- Owner checkout clean and fast-forwarded to current origin/staging b68f337. Isolated worktree /Users/roman.bediner/Documents/Codex/2026-11-30/task/release and durable task evidence preserve release state. Existing policies/workflows and pending staging content are excluded from prod delta.
+
 
 ## November20 three-article release: staging verified, production held for exact disclosure copy
 
