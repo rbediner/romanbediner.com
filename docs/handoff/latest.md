@@ -1,9 +1,23 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 446
-- Updated At (UTC): 2026-11-30T22:00:05Z
-- Source Branch: codex/staging-sunset-grove-traffic
-- Source Commit: 1d7a451b9f1ab67295946ecd357f526e4eec2ff0 (pre-handoff baseline)
+- Handoff Sequence: 447
+- Updated At (UTC): 2026-11-30T22:15:55Z
+- Source Branch: codex/traffic-release-handoff
+- Source Commit: 9fed5b0104ac4f1d34d1b87698b189b5f9334d8d (pre-handoff baseline)
+
+## November 30 Sunset Grove traffic article: verified staging and production
+
+The locked Website Traffic Rose 227%. Booking Clicks Fell. article is live at https://romanbediner.com/blog/sunset-grove-traffic-booking-clicks/. Signed-out production Blog hub https://romanbediner.com/blog/ lists exactly one matching card and opens the intended article at desktop and phone widths. Roman's explicit staging/prod approval is Sentinel_2a46365274b88191b9eef3368a1fef13. No Buffer action was taken; Remy owns its approved first comment and Wednesday schedule.
+
+- Exact packet archive SHA256 3c8105be9fdc8c113a790acd0b81c86b73c7e4e248d6cb99e3d057a729d9faa6 and all ten SHA256SUMS entries passed. Five canonical source/artwork files remain byte-identical. Original generated article source hash a9b14d3e0125be4dff6aa1fcd98bca6b2cf8203cfe161f152a3b2c4ab3d29c18 was reproduced natively on staging and fresh prod. Generated discovery was rebuilt separately, not overlaid.
+- Actual protected staging PR #28 merged normally to 9fed5b0104ac4f1d34d1b87698b189b5f9334d8d. CI 46523164501, Deploy Staging 46523165227/46523780662, preview commit 310d679e66fb5039f64cc3eb6696101ab694bd14 and downstream Pages 46523798476 verified. URL: https://rbediner.github.io/romanbediner-preview/blog/sunset-grove-traffic-booking-clicks/. All 15 checked files exactly match frozen preview checksum 720202547f011358bb0d1ba6f81a90b6bd9ce3e0fe4b0f0de928539d84c133b8. Five-width signed-out hub-to-article, metadata/links/image/CTA, no-overflow/clean-console and trusted phone controls passed; staging remains noindex.
+- Production safely fast-forwarded from fresh a960f836b99d966991a05f5243e8b43bdaabb649 to isolated 5f353ebfdc1e8638f4378d1c1236156e26e6d8c3. Exactly ten product paths plus isolated handoff; no staging history, CSS/runtime/design, disclosure, workflow/protection or unrelated editorial-skill changes. Native hosting deployment 8179733176 names this exact SHA.
+- Production CI 46524063137 and Deploy Pages 46524062848 SUCCESS, including post-deploy smoke/release tag. release:verify-prod exact SHA PASS with 28 routes. Independently frozen artifact checksum 915d1f0ed9d2c32da086e44d170c6b671768735c8eb602bfb430b4c3837f6150 matches hosted artifact.
+- All 15 production files reconcile: 13 raw byte matches and two HTML pages exact after only existing Cloudflare beacon/email-protection transforms, decoded to the approved public email. Actual signed-out hub click-through passed at 1440/1024/768/390/320; separate desktop/phone hub geometry and actual screenshots passed. Canonical, title/description, image, BlogPosting/Breadcrumb, one CTA, source/referral links, local fonts, diagram touch controls, fresh RSS/sitemap and production indexability metadata verified. Robots HTTP 200 allows discovery. Search indexing/ranking is not asserted.
+- Independent final source/editorial/privacy/diff/desktop-phone review PASS. Full local staging CI parity and normal pre-push hook passed (95 browser checks); isolated prod exact-head full parity passed (104 browser checks), plus Node/Jest/Python and eight visual regressions in each. Normal hooks/gates and native protection were preserved; no manual approval override.
+- Verification limits: underlying private GA4 and historical measurement logs were not supplied for independent audit; real property availability/reservation completion was not tested (public selector identifies sample dates). The locked December 2 publication/modified dates are intentionally preserved despite November 30 release. This content-only publication adds no product behavior or content-system rule.
+- Durable packet custody, exact hashes, frozen artifacts, native run logs and actual screenshots are retained in /Users/roman.bediner/Documents/Codex/2026-11-30/task/TRAFFIC-RELEASE-HANDOFF.md. Local editorial-skill work at 9888c91 is untouched. No active release watcher or task HTTP server remains. Actions billed minutes unavailable; no paid model API calls.
+
 
 ## November 30 locked Sunset Grove traffic article: staging release preparation
 
