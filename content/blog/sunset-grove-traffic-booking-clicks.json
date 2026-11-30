@@ -1,0 +1,62 @@
+{
+  "slug": "sunset-grove-traffic-booking-clicks",
+  "title": "Website Traffic Rose 227%. Booking Clicks Fell.",
+  "seoTitle": "Website Traffic Rose 227%. Booking Clicks Fell. | Roman Bediner",
+  "displayTitle": "Website traffic rose 227%.",
+  "subtitle": "Booking clicks fell.",
+  "cardTitle": "Website traffic rose 227%. Booking clicks fell.",
+  "description": "Sunset Grove’s website traffic more than tripled, while tracked booking-link clicks fell. Here’s how to trace one campaign from the post to the action.",
+  "deck": "Sunset Grove’s website traffic more than tripled while booking-link clicks fell. Here’s how I’d use Maya to check what happens after someone clicks.",
+  "category": "AI-enabled marketing",
+  "eyebrow": "AI ENABLEMENT + MARKETING OPERATIONS",
+  "date": "2026-12-02",
+  "updated": "2026-12-02",
+  "status": "ready",
+  "topics": [
+    "AI marketing operations",
+    "Google Analytics",
+    "Landing-page tests",
+    "Marketing attribution",
+    "Vacation rental marketing"
+  ],
+  "image": "/assets/blog/sunset-grove-traffic-booking-clicks-cover.png",
+  "imageAlt": "Website traffic rose 227%. Booking clicks fell. A Sunset Grove field note by Roman Bediner.",
+  "cover": "/assets/blog/sunset-grove-traffic-booking-clicks-cover.svg",
+  "toc": [
+    [
+      "the-numbers-answer-different-questions",
+      "The numbers answer different questions"
+    ],
+    [
+      "follow-the-person-who-just-clicked",
+      "Follow the person who just clicked"
+    ],
+    [
+      "give-the-ai-one-campaign-it-can-learn-from",
+      "Give the AI one campaign it can learn from"
+    ],
+    [
+      "explore-working-together",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Sources"
+    ],
+    [
+      "agentic-society-resources",
+      "Agentic Society resources"
+    ]
+  ],
+  "byline": "Fractional operator and AI architect",
+  "authorJobTitle": "Fractional operator and AI architect",
+  "authorBio": "I help small teams connect business priorities, people and systems. At Sunset Grove I built Maya, an AI marketing agency, and use the work to teach practical AI enablement.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464",
+  "diagrams": {
+    "sunset-grove-campaign-destination-test": {
+      "label": "Compare the guide landing page with the proposed direct property route",
+      "caption": "The same reunion post could send readers to the amenities guide or straight to the whole-house page. This is a proposed routing test, not a measured result.",
+      "eyebrow": "Compare the landing pages"
+    }
+  }
+}

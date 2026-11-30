@@ -1,4 +1,5 @@
 [
+  "blog/sunset-grove-traffic-booking-clicks/index.html",
   "blog/duet-dot-muse-grok-bot-comparison/index.html",
   "blog/managing-multiple-ai-assistants/index.html",
   "blog/who-owns-ai-work/index.html",

@@ -1,0 +1,37 @@
+<p>Visits to our vacation rental’s website jumped <strong>227%</strong> compared with the previous 28 days. Tracked clicks on our Airbnb and Vrbo booking links went the other way: <strong>down 75%</strong>, from a small baseline.</p>
+<p>I built an AI marketing agency for Sunset Grove, our vacation rental in Wake Forest. Maya, the agent that runs it, can turn a local event into a campaign, get the creative made and schedule the posts. I knew what I wanted her to make. The next campaign needed an equally clear rule for where to send people.</p>
+<section aria-labelledby="the-numbers-answer-different-questions"><h2 id="the-numbers-answer-different-questions">The numbers answer different questions</h2>
+<p>In Sunset Grove’s Nov. 28 Google Analytics report, sessions attributed to Instagram and Facebook rose just <strong>4.5%</strong> across the same periods. I wouldn’t credit Maya or social media for the sitewide jump. And the booking-click data is too sparse to call the drop a lasting decline. Those are tracked taps on our site, not reservations, and we can’t see who went to the marketplace and booked on their own.</p>
+</section>
+<section aria-labelledby="follow-the-person-who-just-clicked"><h2 id="follow-the-person-who-just-clicked">Follow the person who just clicked</h2>
+<p>Imagine you’re organizing a reunion for 13. Our <a href="https://sunsetgrovenc.com/blog/amenities-for-large-groups/">amenities guide</a> helps with the room questions. To get to dates, you follow its “See the whole house” link to the <a href="https://sunsetgrovenc.com/homes/sunset-grove/">property page</a>, which has a date selector and separate Airbnb and Vrbo links. On a phone, how quickly would you spot that next step?</p>
+{{diagram:sunset-grove-campaign-destination-test}}
+<p>In the latest week of the report, <strong>about 5%</strong> of the visits attributed to Instagram and Facebook started on the combined property page. Others started on pages like the homepage or the amenities guide. The report shows where those visits began, not whether people found the property page later. Still, if I intend a post to sell a stay, I want the first page to make the next action obvious.</p>
+<p>This is where I would take ten minutes with the actual link rather than spend another week on the content calendar. Open it on a phone. Read the first screen as a stranger. Tap the button. Does it open the listing you meant to show? Does a tap fire the expected analytics event once? In an earlier check at Sunset Grove, we captured the expected analytics event from both booking links and blocked those test requests so they wouldn&#x27;t inflate the report. That established what the buttons could record. It didn&#x27;t tell us why anyone did or didn&#x27;t click.</p>
+</section>
+<section aria-labelledby="give-the-ai-one-campaign-it-can-learn-from"><h2 id="give-the-ai-one-campaign-it-can-learn-from">Give the AI one campaign it can learn from</h2>
+<p>I’d start with the next family reunion campaign. Before it goes out, I’d give Maya a brief short enough to fit on a sticky note:</p>
+<ul><li><strong>Audience:</strong> The person organizing a reunion for 13.</li>
+<li><strong>Promise:</strong> Two homes, one reservation, room for the whole group.</li>
+<li><strong>Destination:</strong> The page for the combined property.</li>
+<li><strong>Action:</strong> Tap through to Airbnb or Vrbo to check dates.</li></ul>
+<p>On a placement with a clickable link, I’d tag a direct route to the property page. If there’s enough traffic and a comparable placement, I’d also tag the current route through the guide. I’d keep the creative, audience and timing as similar as the channel allows. On Instagram, where a feed caption doesn’t give us a clickable link, I’d measure the shared bio route separately rather than assign its visits to a particular post.</p>
+<p>The job I’d give Maya is specific: make sure the tagged link lands on the right page on a phone and the booking button fires the expected event. Keep test hits out of the report. If either check fails, hold the post and tell me which check needs fixing, not just that the campaign is blocked.</p>
+<p>At the first weekly check-in, I’d want one row back: <strong>route, tagged landing sessions, booking-link clicks, what to check next.</strong> I’d count on-site date checks separately if they’re verified. If hardly anyone reaches the page, I’d start with the placement and the link. If people get there but don’t click, I’d walk the page again to see where the promise breaks down or the next action is hard to find. If the numbers are too thin to compare, I’d keep collecting them. A week is a check-in, not a verdict. I haven’t run this routing test yet.</p>
+<p><a href="https://aidailybrief.ai/e/2026-11-29">Nathaniel Whittemore’s episode on personal software</a> asks where tools built with AI earn their keep. For me, this is one place they can: Maya can bring me a campaign I can trace and a decision I can make. I don’t need another week of posts to find out whether a link is sending people to the right place.</p>
+</section>
+<section id="explore-working-together" class="article-close ui-surface ui-surface--editorial is-static" aria-labelledby="next-step-title"><h2 id="next-step-title">Explore working together</h2>
+<p>If your team runs campaigns but can’t tell what happens after someone clicks, bring me one live campaign. We’ll trace the route, build the check into your workflow, and run it together so your team knows how to do the next one.</p>
+{{cta:closing}}
+</section>
+<section aria-labelledby="sources"><h2 id="sources">Sources</h2>
+<ul><li>Sunset Grove GA4-based daily report, Nov. 28, 2026 (internal report; not publicly available). Oct. 3–30 compared with Oct. 31–Nov. 27, Eastern. Traffic percentages are relative changes; the booking-click comparison is based on low volume. The earlier test is documented separately in the internal Sunset Grove measurement log, Oct. 31, 2026.</li>
+<li><a href="https://support.google.com/analytics/answer/9191807/">Google Analytics: sessions</a> and <a href="https://support.google.com/analytics/answer/12931766">landing page definitions</a>.</li>
+<li><a href="https://aidailybrief.ai/e/2026-11-29">The AI Daily Brief: The Personal Software People Are Actually Building With AI</a>.</li>
+<li><a href="https://romanbediner.com/blog/sunset-grove-ai-creative-agency/">How I built the Sunset Grove AI creative agency</a>.</li></ul>
+</section>
+<section aria-labelledby="agentic-society-resources"><h2 id="agentic-society-resources">Agentic Society resources</h2>
+<ul><li><a href="https://agenticsociety.com/?ref=roman-967464" rel="sponsored noopener">Agentic Society</a></li>
+<li><a href="https://agenticsociety.com/apply?ref=roman-967464" rel="sponsored noopener">Membership</a></li>
+<li><a href="https://agenticsociety.com/events?ref=roman-967464" rel="sponsored noopener">Events</a></li></ul>
+</section>
