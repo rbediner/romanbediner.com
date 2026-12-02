@@ -1,5 +1,11 @@
 # Weekly AI Blog Publishing PRD
 
+## December 2 run status: retained draft, staging blocked
+
+The second-user article has two retained draft versions, complete source coverage for the three editions indexed in the November25–December1 Eastern window, and a completed five-advisor/five-anonymous-peer/chairman council. The council requires nine corrections before editorial acceptance. Humanization/final source review, rendered article/hub and social artwork, browser QA, staging CI/deployment and dual ready delivery remain incomplete. No article preview is certified.
+
+The native selector requires the normal full-regression hook, including three concurrent browser workers. macOS memory pressure remained warning-level2; that phase was not admitted under the resource SOP, and its coverage was not changed. Serial council execution used Roman's existing standing approval. Resume this exact packet after resource readiness, resolve findings, then complete the original release/delivery criteria. The separately approved November30 traffic article is preserved. Main Remy callback remains unproved; the Scheduled result is a local continuation only.
+
 **Current owner direction: November 4, 2026. Research, several documented editorial iterations and actual independent LLM council with material findings resolved must precede staging. Deliver exact article and hub previews here and by email before 06:00 Eastern. Roman reviews, requests changes and explicitly approves the exact revision before production. The historical November 4 single-reviewer delivery does not establish this strengthened workflow.**
 
 ## Outcome
