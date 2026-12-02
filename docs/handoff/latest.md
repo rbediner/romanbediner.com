@@ -1,9 +1,9 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 448
-- Updated At (UTC): 2026-12-02T07:40:08Z
+- Handoff Sequence: 449
+- Updated At (UTC): 2026-12-02T07:42:10Z
 - Source Branch: staging
-- Source Commit: 6e5596ef177913c2cfdf4279f64c879046771f9d (pre-handoff baseline)
+- Source Commit: ea7400937e6c5b11245feb8c82a7d86913d2d627 (pre-handoff baseline)
 
 ## December 2 weekly blog: retained draft, no ready preview
 
