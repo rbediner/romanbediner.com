@@ -1,9 +1,19 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 447
-- Updated At (UTC): 2026-11-30T22:15:55Z
-- Source Branch: codex/traffic-release-handoff
-- Source Commit: 9fed5b0104ac4f1d34d1b87698b189b5f9334d8d (pre-handoff baseline)
+- Handoff Sequence: 448
+- Updated At (UTC): 2026-12-02T07:40:08Z
+- Source Branch: staging
+- Source Commit: 6e5596ef177913c2cfdf4279f64c879046771f9d (pre-handoff baseline)
+
+## December 2 weekly blog: retained draft, no ready preview
+
+- New draft: The second user; slug when-personal-ai-becomes-business-software; revision2, SHA256 9b31cc02545d8dd2fdadd8bb172987aeaf9d7a5f44d828f75921288ec31f2e43. Complete research covers all three AIDB editions indexed in the November25–December1 America/New_York window (25,29,30); 26–28 and December1 were unlisted. Complete transcripts/companions, primary sources, coverage, claim ledger and both drafts are retained privately. No unsupported savings, market or cryptography claims entered the article.
+- Actual council: five independent advisor runs, five anonymized peer-review runs and chairman synthesis; all requested GPT-6.1 Sol High. Backend model identity is not independently exposed. Actual task/thread identities, input hashes and all verdicts are retained. Roman's standing serial-review approval was used under macOS warning pressure2; no fan-out. Council verdict requires nine corrections before editorial acceptance. Humanization/final source review and the third correction pass remain pending.
+- Release preflight BLOCKED: the native selector returns full-regression and the normal unchanged hook requires three browser workers. Warning pressure2 prevented admission under the adaptive resource SOP. This is an unrun gate, not a failed product test. No browser, server, article build, staging deployment, production promotion or provider action occurred. Four unreviewed prepared metadata/SVG/test files are hash-preserved privately and removed from the live source tree; the no-commit article branch was removed after returning to staging.
+- ONE rich HTML failure notice sent as/to roman@romanbediner.com at02:35:07EST, message1a235adbbb219c1d. Native HTML readback matches after only observed MIME CRLF normalization; To/From, continuation link and exact Sent ID verified. Do not resend. No unverified staging URL was sent. Current Scheduled continuation is codex://threads/01a2358f-bbc0-7d51-9141-d544a16c6f5d, verified by the native current-thread read; it is local to this Mac, not a public generating-chat URL.
+- Main Remy callback is not exposed in this local run; no destination receipt or main-chat delivery is claimed. Initial local-account quota was100percent remaining; usage was subscription-only. No paid model APIs/new services/credentials or cloud workers were used. Production5f353ebfdc1e8638f4378d1c1236156e26e6d8c3 and the separately approved traffic article are preserved.
+- Resume the SAME packet when resource policy permits: resolve nine council findings, complete the third editorial pass and independent humanization/source check, finish native article/hub/artwork builds and browser proof, run normal gates, verify exact product SHA CI/Deploy Staging, and record the two review destinations separately. Review, edits and production publication remain manual; no email-reply pickup. Do not replace the missing preview with a local build or start another article for this week.
+- Private recovery: .git/weekly-blog/2026-12-02/{acceptance-ledger.json,state.json,research/,council/,prepared-build/,prepared-build-manifest.json,model-dispatches.json,release-preflight-block.json,email-verification.json}. The primary recovery checkout remains for owner continuation; no agent-created worktree or Chrome tab exists. Late gate admission/output/branch-reference corrections are saved in AGENTS and the actual weekly runbook; shared register338 comment7338321309 is verified, with release/resource conditions still unresolved.
 
 ## November 30 Sunset Grove traffic article: verified staging and production
 
