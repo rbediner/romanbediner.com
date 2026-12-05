@@ -3418,6 +3418,18 @@ body.wireframe-modal-open {
 }
 
 /* Diagram full-screen lightbox (progressive enhancement via fleet-diagram-zoom.js) */
+.patent-architecture {
+  margin-inline: 0;
+}
+
+/* The patent adaptation uses the site's whiteboard grid and existing zoom viewer. */
+.patent-architecture .fleet-diagram {
+  background:
+    linear-gradient(#eef1e6 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, #eef1e6 1px, transparent 1px) 0 0 / 22px 22px,
+    #fcfbf3;
+}
+
 .fleet-diagram-wrap {
   position: relative;
 }

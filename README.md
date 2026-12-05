@@ -105,6 +105,8 @@ The `/blog/` hub is an editorial companion to `/resources/`. The first article, 
 - **Homepage operating-experience clarification:** The longer operating-experience paragraph names NC Courage's Fractional CTO leadership alongside LaserLight Communications and Agentic Society, so the role is visible in both the current-work callout and the supporting experience narrative.
 
 ## Canonical Route Architecture
+
+- The [remote streaming-device testing patent explainer](resources/remote-media-device-testing/index.html) is a permanent Resources page linked from Home Operating Experience and About Enterprise Scale. It links to the official grant, credits Roman as a named co-inventor and Disney Enterprises, Inc. as assignee, and distinguishes the public patent from internal implementation details.
 Canonical public routes:
 - `/`
 - `/about/`
