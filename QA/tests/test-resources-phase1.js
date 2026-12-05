@@ -133,6 +133,11 @@ for (const label of ['RT Box 1', 'RT Box 2', 'RT Box N', 'Video Conference', 'My
 mustInclude('patent diagram viewer', patentPage, '/scripts/runtime/fleet-diagram-zoom.js');
 mustInclude('patent Fleet-style service hub', patentPage, 'fill="url(#fig1-navy)" filter="url(#fig1-lift)"');
 mustInclude('patent diagram uses shared frame', patentPage, '<div class="fleet-diagram">');
+// The long-form resource exposes direct jumps to its main reading sections.
+for (const section of ['how', 'automation', 'qoe', 'walkthrough', 'leadership', 'inventors']) {
+  mustInclude('patent navigation ' + section, patentPage, 'href="#' + section + '"');
+  mustInclude('patent section ' + section, patentPage, 'id="' + section + '"');
+}
 mustInclude('resource stream stays single-column', resourcesCss, '.resources-grid {\n  display: grid;\n  grid-template-columns: 1fr;');
 mustInclude('flagship card spans desktop grid', resourcesCss, '.resource-card--flagship');
 mustInclude('compact card treatment', resourcesCss, '.resource-card--compact');
