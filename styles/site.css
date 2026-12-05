@@ -434,12 +434,12 @@ body > main {
   margin-bottom: 32px;
 }
 
-/* Keep the credential compact within the surrounding body copy. */
+/* Leave space around the credential below the hero headline. */
 .patent-credential {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  margin-block: 16px;
+  margin-block: 24px;
   font-size: 0.9375rem;
   line-height: 22px;
 }

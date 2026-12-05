@@ -355,11 +355,22 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-/* The approved headline is intentionally allowed to wrap. Forcing one line
-   makes the desktop hero wider than its reading container and creates a
-   horizontal page scroll at common laptop widths. */
+/* Balance the hero headline on narrower screens so its last word is not stranded. */
 main .master-head h1 {
   white-space: normal;
+  text-wrap: balance;
+}
+
+/* Use the spare space to the right of the centered grid on wide displays. */
+@media (min-width: 1360px) {
+  main .master-head {
+    width: 100%;
+  }
+
+  main .master-head h1 {
+    max-width: none;
+    width: 1180px;
+  }
 }
 
 @media (max-width: 768px) {
