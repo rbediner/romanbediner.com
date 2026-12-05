@@ -434,6 +434,32 @@ body > main {
   margin-bottom: 32px;
 }
 
+/* The patent link is a credential callout shared by Home and About. */
+.patent-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--brand-tint);
+  border-left: 3px solid var(--accent-blue);
+  border-radius: 4px;
+  padding: 14px 16px;
+  margin: 20px 0;
+}
+
+.patent-feature img {
+  flex: 0 0 20px;
+  margin-top: 3px;
+}
+
+.patent-feature p {
+  margin: 4px 0 0;
+}
+
+/* Keep the linked headings visible below the sticky site header. */
+[data-resource-type="patent"] .resource-top-section > h2[id] {
+  scroll-margin-top: 92px;
+}
+
 .shelf-border {
   width: 4px;
   background-color: var(--accent-blue);

@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Streaming Device Testing and Quality of Experience | Roman Bediner</title>
-  <meta name="description" content="Explore U.S. Patent 12,666,002 B2, Roman Bediner’s Disney co-invention in remote streaming device testing, playback quality, and release readiness." />
+  <meta name="description" content="How Roman Bediner and Disney co-inventors tested real streaming devices remotely. Explore the architecture, playback Quality of Experience checks, and release evidence." />
   <link rel="canonical" href="https://romanbediner.com/resources/remote-media-device-testing/" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Roman Bediner" />
   <meta property="og:title" content="Streaming Device Testing and Quality of Experience | Roman Bediner" />
-  <meta property="og:description" content="Explore U.S. Patent 12,666,002 B2, Roman Bediner’s Disney co-invention in remote streaming device testing, playback quality, and release readiness." />
+  <meta property="og:description" content="How Roman Bediner and Disney co-inventors tested real streaming devices remotely. Explore the architecture, playback Quality of Experience checks, and release evidence." />
   <meta property="og:url" content="https://romanbediner.com/resources/remote-media-device-testing/" />
   <meta property="og:image" content="https://romanbediner.com/assets/og-logo/og-final.png?v=5" />
   <meta property="og:image:width" content="1200" />
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Roman Bediner brand card" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Streaming Device Testing and Quality of Experience | Roman Bediner" />
-  <meta name="twitter:description" content="Explore U.S. Patent 12,666,002 B2, Roman Bediner’s Disney co-invention in remote streaming device testing, playback quality, and release readiness." />
+  <meta name="twitter:description" content="How Roman Bediner and Disney co-inventors tested real streaming devices remotely. Explore the architecture, playback Quality of Experience checks, and release evidence." />
   <meta name="twitter:image" content="https://romanbediner.com/assets/og-logo/og-final.png?v=5" />
   <meta name="twitter:image:alt" content="Roman Bediner brand card" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; img-src 'self' data: https://www.googletagmanager.com; script-src 'self' https://cdn.jsdelivr.net https://cdn.quilljs.com https://www.emailjs.com https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.quilljs.com; font-src 'self' data:; connect-src 'self' https://api.emailjs.com https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://cloudflareinsights.com https://www.google.com;">
@@ -26,7 +26,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
   <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
-  <link rel="stylesheet" href="/styles/site.css?v=20260720r5" />
+  <link rel="stylesheet" href="/styles/site.css?v=20261205patent3" />
   <link rel="stylesheet" href="/styles/resources.css?v=20261205patent2" />
   <meta name="ga4-measurement-id" content="G-DVHD0KL633" />
   <script src="/scripts/runtime/ga4-bootstrap.js" defer></script>
@@ -35,6 +35,7 @@
       "@context": "https://schema.org",
       "@type": "WebPage",
       "name": "Remote Testing for Streaming Devices",
+      "dateModified": "2026-12-05",
       "url": "https://romanbediner.com/resources/remote-media-device-testing/",
       "about": {
         "@type": "CreativeWork",
@@ -81,14 +82,28 @@
       <p><a class="resource-primary-cta" href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html">View the Official U.S. Patent</a></p>
     </section>
 
+    <nav class="resource-top-section" aria-label="In this resource">
+      <p><strong>In this resource</strong></p>
+      <ul>
+        <li><a href="#problem">Why real streaming devices matter</a></li>
+        <li><a href="#how">What the team built</a></li>
+        <li><a href="#automation">From a manual test to a repeatable suite</a></li>
+        <li><a href="#qoe">Quality of Experience examples</a></li>
+        <li><a href="#walkthrough">Worked example from the patent</a></li>
+        <li><a href="#leadership">What executives need for release decisions</a></li>
+        <li><a href="#inventors">Inventors and patent record</a></li>
+      </ul>
+    </nav>
+
     <section class="resource-top-section" aria-labelledby="problem">
-      <h2 id="problem">Reproduce the issue on a real device</h2>
-      <p>A streaming app runs across many combinations of hardware and software. A failure on one set-top box or smart TV can be hard to reproduce if the tester and the device are in different places. The tester needs a way to repeat the steps and see what the device actually displayed.</p>
-      <p>The patent describes this challenge in the context of streaming services including Disney+ (Disney Plus), Hulu, and ESPN+. For streaming operations, the ability to test the affected device matters during partner certification, release readiness, and investigation of playback issues.</p>
+      <h2 id="problem">Why real streaming devices matter</h2>
+      <p>A streaming release has to work across devices with different remotes, firmware, display configurations, and media-player implementations. A viewer may report that a title loads slowly on a specific set-top box, the timeline preview shows the wrong frame, or the picture never appears after pressing Play. The team needs to see the device’s actual output and know what inputs produced it.</p>
+      <p>Without remote access to the physical unit, someone near the lab has to find the model, reproduce the steps, and relay what happened. That handoff can lose the starting screen, the timing between button presses, or the moment the display changed. The invention gives an engineer in another location the controls and feedback to investigate directly.</p>
+      <p>That matters in Disney+ operations and other large streaming organizations. Player events can tell a team what the application reported. Captured device output shows what was on screen. Together they help teams assess <strong>Quality of Experience (QoE)</strong> from app launch and series navigation to starting playback and seeking through a title.</p>
     </section>
 
     <section class="resource-top-section" aria-labelledby="how">
-      <h2 id="how">How the system works</h2>
+      <h2 id="how">What the team built</h2>
       <figure class="patent-architecture">
         <!-- Figure 1 topology. Preserve the three representative device lanes and separate command, video and service paths. -->
         <div class="fleet-diagram">
@@ -257,28 +272,79 @@
         </div>
         <figcaption class="fleet-cap">Redrawn from Figure 1 of U.S. Patent 12,666,002 B2. Blue shows the command path, green shows the video and data paths, and gray shows service connections. The original drawing identifies each connection and component by number.</figcaption>
       </figure>
-      <!-- Keep the command and response sequence readable without a diagram or JavaScript. -->
+      <!-- The patent figures anchor the walkthrough even when the diagram cannot be viewed. -->
+      <h3>Inside the remote device lab</h3>
+      <p>The remote testing app lists available lab devices and their corresponding media players. After choosing one, the tester sees a device-specific remote beside the player’s captured video. Both stay on screen as the tester changes menus or starts playback.</p>
+      <h4>Geppetto, the remote testing box</h4>
+      <p>A lab-side computer receives the tester’s input and relays it to the physical player. The specification describes infrared commands mapped to device make and model, along with examples using serial control. A capture card can ingest the player’s video output. Some setups use a camera to observe a display. Figures 2A–3 show the control and capture components.</p>
+      <h4>Remote testing service and device fleet</h4>
+      <p>The service coordinates configuration, updates, and signaling. Figure 1 shows multiple Geppetto lanes, each paired with a media player. The specification describes the service polling lab boxes for status so the app can show which devices are available. It describes MySQL for operational records and Amazon S3 for artifacts such as screenshots and recordings.</p>
+      <h4>Return video and collaboration</h4>
+      <p>The system can return captured video directly to a browser using WebRTC, or use a conference server so other testers can observe. One engineer can drive the test while colleagues see the same device output.</p>
+      <h3>Why the captured signal matters</h3>
+      <p>A physical device can negotiate its output with the display or capture hardware. The patent describes editing the display information presented to the player, known as EDID, to test different input resolutions and frame rates. That makes display setup an explicit part of the test. A passing result at one setting gives the team a baseline for a comparison at another setting.</p>
+      <h3>Follow a single Play command</h3>
       <ol>
-        <li><strong>Select the device.</strong> The tester chooses an available media player and its associated remote testing unit from an interface.</li>
-        <li><strong>Send a command.</strong> The tester uses on-screen remote controls. The testing unit relays the selected command to the physical player.</li>
-        <li><strong>See the response.</strong> The testing unit captures the player’s video output and returns it to the tester, who can see the result alongside the controls.</li>
+        <li><strong>Pick a device.</strong> The tester selects an available lab box and the media player paired with it.</li>
+        <li><strong>Send Play.</strong> The tester clicks the on-screen remote. The lab box relays the command the selected player understands.</li>
+        <li><strong>Watch the response.</strong> The lab box captures the player’s video and sends it back. The tester sees the result next to the controls and can keep interacting with the device.</li>
       </ol>
-      <p>The specification calls the remote test box Geppetto. It describes device control via infrared and other interfaces, capture hardware or a camera depending on the setup, and a direct video path back to the browser using WebRTC. The central service can coordinate multiple test boxes and track their status. The disclosed architecture also describes storage for device configuration and for run artifacts such as logs, screenshots, and video.</p>
-      <p>Automated suites can replay command sequences and inspect the output, including with image verification and optical character recognition. The patent illustrates checks such as home-screen launch time, series detail navigation, and the scrubber preview. Those examples show how a team can turn what a tester sees into evidence it can compare across devices and releases.</p>
-      <p><a href="https://patents.google.com/patent/US12666002B2/en">Read the full specification, figures, and claims</a></p>
     </section>
 
-    <section class="resource-top-section" aria-labelledby="inventors">
-      <h2 id="inventors">The inventive team</h2>
-      <p>Jeffrey Hollis, Roman Bediner, Jeffrey Eggert, Taylor White, Gavin Haynes, and Andrew Pritykin are the six inventors named on the grant.</p>
-      <p>For Roman, this work sits within a broader chapter in streaming performance engineering, device automation, and operational readiness. The principle carries over to other operating systems: capture what actually happened so teams can reproduce the problem and verify a fix.</p>
-      <p><a href="/about/#enterprise-scale">Read about Roman’s Disney and AWS operating experience</a></p>
+    <section class="resource-top-section" aria-labelledby="automation">
+      <h2 id="automation">From a manual test to a repeatable suite</h2>
+      <p>Manual control lets a tester work out the shortest sequence that reproduces an issue. The automated runner turns that sequence into a test other people can rerun. Figures 4E and 8 show how suites run and how testers inspect their results.</p>
+      <ol>
+        <li><strong>Set a known starting screen.</strong> A test can specify an initial page and return the device to that state before sending inputs. The same button sequence can do something different if the player starts in a menu, on a title, or in playback.</li>
+        <li><strong>Replay the remote inputs.</strong> The runner issues single commands or sequences, with timing where needed. For a seek test, it can send a skip command and check the resulting position or relative change.</li>
+        <li><strong>Wait for the expected event.</strong> The specification gives examples for page readiness, playback status, seeking to or by a given amount, and an audio-track update. The event and the screen give the team evidence of how the device responded.</li>
+        <li><strong>Inspect the run.</strong> Suite history gives the tester a way back to results for a specific lab device. The examples include screenshots, the corresponding actions, and recorded video the tester can scrub to the moment of interest.</li>
+      </ol>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="qoe">
+      <h2 id="qoe">Three streaming Quality of Experience checks</h2>
+      <p>Figures 9A–9E show how testers can revisit prior runs using image verification. The examples compare captured output with stored expectations. The specification describes pixel comparison, neural-network similarity, and optical character recognition as ways to evaluate images or text, depending on the test.</p>
+      <h3>Homepage launch</h3>
+      <p>Use the launch run to inspect when the home screen becomes usable and what appeared. Figure 9C compares the observed home screen with an expected image. If the check fails, the captured output helps the tester distinguish an unexpected screen from one with missing interface elements.</p>
+      <h3>Series details</h3>
+      <p>Navigate to a series and check that the expected controls and title appear. Figure 9D shows a real verification problem. A title can change slightly while the page remains recognizable. Highlighted differences help the team decide whether a change is expected or a regression.</p>
+      <h3>Scrubber and timeline preview</h3>
+      <p>Seek to known timestamps and compare the thumbnail shown for each position with the expected thumbnail. Figure 9E gives multiple checkpoints in the same title. A player can report the expected seek position while displaying the wrong preview frame. Testing both catches a defect a playback event alone would miss.</p>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="walkthrough">
+      <h2 id="walkthrough">A worked example from the patent</h2>
+      <p>In the scrubber and timeline example, the test opens a title and checks the thumbnails at several points in playback, including 4:45. The patent shows the captured thumbnail next to the expected one and reports the similarity for each checkpoint. Looking at each point separately matters. A preview bug can affect a single part of the timeline while the rest of the title behaves as expected.</p>
+      <ol>
+        <li><strong>Reproduce it on the lab player.</strong> Select the device from the remote testing app and use that player’s controls to open the title and move along the timeline.</li>
+        <li><strong>Collect the evidence.</strong> Pair the seek event, which confirms the position, with the captured thumbnail, which shows what the viewer saw. Suite history makes the recording and checkpoints available for a later inspection.</li>
+        <li><strong>Use the result to guide a retest.</strong> A release team can rerun the sequence on the affected device after a fix, then compare the same checkpoints with another device family to see how far the issue extends.</li>
+      </ol>
+      <p>The grant documents the testing method and example outputs. This example shows how the evidence could inform a release decision. The filing does not specify a Disney+ rollout decision or an improvement in performance.</p>
     </section>
 
     <section class="resource-top-section" aria-labelledby="leadership">
-      <h2 id="leadership">From streaming reliability to executive visibility</h2>
-      <p>At release time, executives need to know which devices were tested, which issues are reproducible, and what evidence supports a go or no-go decision. A test rig gives engineers a way to investigate. A repeatable test with a recorded result gives leadership evidence to prioritize a fix, make a release decision, or explain risk to a partner.</p>
-      <p>This is the connection to Roman’s work through Bediner Advisory. As a fractional CTO or fractional CEO, the job is to understand the technical constraints firsthand and give teams and executives a shared view of what is ready, what is at risk, and who owns the next decision.</p>
+      <h2 id="leadership">What executives need for streaming release decisions</h2>
+      <p>The operational value is a shorter path from a reported defect to evidence a product, engineering, and release team can act on. A leader can ask which devices and software versions were covered, which viewer flows failed, and whether a rerun confirmed the fix. Engineering can show the test sequence, the event it expected, and the captured output.</p>
+      <p>Suppose the timeline preview fails on one set-top box family. The release discussion can narrow to the affected models, what the viewer sees, whether related models were tested, and which team owns the retest. Leadership can then decide whether to hold the rollout, limit its scope, or proceed with a documented exception.</p>
+      <p>Roman brings this approach to fractional CTO and fractional CEO work at Bediner Advisory. He works with technical teams to set the standard, then gives leaders the evidence to make decisions about release risk, customer impact, and ownership. The same principle applies to AI workflows. When an agent recommends a change, people should be able to inspect the records behind it and see what still needs human judgment.</p>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="inventors">
+      <h2 id="inventors">Inventors and patent record</h2>
+      <p>Jeffrey Hollis, Roman Bediner, Jeffrey Eggert, Taylor White, Gavin Haynes, and Andrew Pritykin are named on the grant. Disney Enterprises, Inc. is the assignee. The work dates to Roman’s Disney tenure. He now leads Bediner Advisory independently.</p>
+      <p>The filing describes several implementations and illustrates test workflows with example streaming services. Those public materials are the basis for the architecture and worked examples on this page.</p>
+      <ul>
+        <li><a href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html">Official USPTO grant record</a></li>
+        <li><a href="https://patents.google.com/patent/US12666002B2/en">Full specification, drawings, and claims</a></li>
+        <li><a href="/about/#enterprise-scale">Roman’s Disney and AWS operating experience</a></li>
+      </ul>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="work-together">
+      <h2 id="work-together">Work with Bediner Advisory</h2>
+      <p>For teams that need embedded technical and operating leadership across a platform release, modernization effort, or AI rollout.</p>
       <p><a class="resource-primary-cta" href="/connect/">Discuss Fractional Leadership</a></p>
       <p><a href="/resources/">Back to Resources</a></p>
     </section>
