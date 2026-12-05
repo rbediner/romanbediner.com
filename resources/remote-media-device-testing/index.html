@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Streaming Device Testing and Quality of Experience | Roman Bediner</title>
+  <meta name="description" content="How Roman Bediner and Disney co-inventors tested real streaming devices remotely. Explore the architecture, playback Quality of Experience checks, and release evidence." />
+  <link rel="canonical" href="https://romanbediner.com/resources/remote-media-device-testing/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Roman Bediner" />
+  <meta property="og:title" content="Streaming Device Testing and Quality of Experience | Roman Bediner" />
+  <meta property="og:description" content="How Roman Bediner and Disney co-inventors tested real streaming devices remotely. Explore the architecture, playback Quality of Experience checks, and release evidence." />
+  <meta property="og:url" content="https://romanbediner.com/resources/remote-media-device-testing/" />
+  <meta property="og:image" content="https://romanbediner.com/assets/og-logo/og-final.png?v=5" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Roman Bediner brand card" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Streaming Device Testing and Quality of Experience | Roman Bediner" />
+  <meta name="twitter:description" content="How Roman Bediner and Disney co-inventors tested real streaming devices remotely. Explore the architecture, playback Quality of Experience checks, and release evidence." />
+  <meta name="twitter:image" content="https://romanbediner.com/assets/og-logo/og-final.png?v=5" />
+  <meta name="twitter:image:alt" content="Roman Bediner brand card" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; frame-src https://www.youtube.com https://www.youtube-nocookie.com; img-src 'self' data: https://www.googletagmanager.com; script-src 'self' https://cdn.jsdelivr.net https://cdn.quilljs.com https://www.emailjs.com https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.quilljs.com; font-src 'self' data:; connect-src 'self' https://api.emailjs.com https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://cloudflareinsights.com https://www.google.com;">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" />
+  <link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+  <link rel="stylesheet" href="/styles/site.css?v=20261205patent3" />
+  <link rel="stylesheet" href="/styles/resources.css?v=20261205patent2" />
+  <meta name="ga4-measurement-id" content="G-DVHD0KL633" />
+  <script src="/scripts/runtime/ga4-bootstrap.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Remote Testing for Streaming Devices",
+      "dateModified": "2026-12-05",
+      "url": "https://romanbediner.com/resources/remote-media-device-testing/",
+      "about": {
+        "@type": "CreativeWork",
+        "name": "System and method to remotely control and test media player devices",
+        "identifier": "US12666002B2",
+        "url": "https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Roman Bediner home">
+        <img src="/assets/logo/mainlogo-blue-white.jpg" alt="Roman Bediner logo" class="brand-logo" />
+        <span class="brand-name">Roman Bediner</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary"></nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"></span><span>Menu</span>
+      </button>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"></nav>
+    </div>
+  </header>
+  <main class="page-main resources-main" id="main"
+        data-resource-slug="remote-media-device-testing"
+        data-resource-title="Remote Testing for Streaming Devices"
+        data-resource-type="patent"
+        data-resource-location="patent_page">
+    <p class="resources-label">Granted U.S. Patent · 12,666,002 B2</p>
+    <h1>Remote Testing for Streaming Devices</h1>
+    <div class="section-accent" aria-hidden="true"></div>
+
+    <section class="resource-top-section" aria-label="Patent overview">
+      <div class="shelf-callout resource-family-callout">
+        <div class="shelf-border" aria-hidden="true"></div>
+        <div class="shelf-content">
+          <p class="resource-family-copy">How do you reproduce a streaming bug on a device you cannot physically reach? This invention brings the controls and video response from a real media player to a tester in another location. It connects physical device testing to streaming Quality of Experience (QoE), the picture, sound, and responsiveness a viewer actually experiences.</p>
+        </div>
+      </div>
+      <p><strong>Official title</strong><br />System and Method to Remotely Control and Test Media Player Devices</p>
+      <p><strong>Granted</strong> June 23, 2026<br /><strong>Assignee</strong> Disney Enterprises, Inc.</p>
+      <p>Roman Bediner is a named co-inventor from his time at Disney. He now leads Bediner Advisory independently. The patent is assigned to Disney Enterprises, Inc.</p>
+      <p><a class="resource-primary-cta" href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html">View the Official U.S. Patent</a></p>
+    </section>
+
+    <nav class="resource-top-section" aria-label="In this resource">
+      <p><strong>In this resource</strong></p>
+      <ul>
+        <li><a href="#problem">Why real streaming devices matter</a></li>
+        <li><a href="#how">What the team built</a></li>
+        <li><a href="#automation">From a manual test to a repeatable suite</a></li>
+        <li><a href="#qoe">Quality of Experience examples</a></li>
+        <li><a href="#walkthrough">Worked example from the patent</a></li>
+        <li><a href="#leadership">What executives need for release decisions</a></li>
+        <li><a href="#inventors">Inventors and patent record</a></li>
+      </ul>
+    </nav>
+
+    <section class="resource-top-section" aria-labelledby="problem">
+      <h2 id="problem">Why real streaming devices matter</h2>
+      <p>A streaming release has to work across devices with different remotes, firmware, display configurations, and media-player implementations. A viewer may report that a title loads slowly on a specific set-top box, the timeline preview shows the wrong frame, or the picture never appears after pressing Play. The team needs to see the device’s actual output and know what inputs produced it.</p>
+      <p>Without remote access to the physical unit, someone near the lab has to find the model, reproduce the steps, and relay what happened. That handoff can lose the starting screen, the timing between button presses, or the moment the display changed. The invention gives an engineer in another location the controls and feedback to investigate directly.</p>
+      <p>That matters in Disney+ operations and other large streaming organizations. Player events can tell a team what the application reported. Captured device output shows what was on screen. Together they help teams assess <strong>Quality of Experience (QoE)</strong> from app launch and series navigation to starting playback and seeking through a title.</p>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="how">
+      <h2 id="how">What the team built</h2>
+      <figure class="patent-architecture">
+        <!-- Figure 1 topology. Preserve the three representative device lanes and separate command, video and service paths. -->
+        <div class="fleet-diagram">
+          <svg class="patent-figure-svg" viewBox="0 0 1260 720" role="img" aria-label="Redraw of patent Figure 1. A primary tester and other users connect to remote testing service logic. Three test-box lanes connect to set-top boxes, video sources and optional televisions. Video can return directly or through the conference server. Configuration storage, artifact storage and image verification connect to the same service.">
+            <title>Patent Figure 1: Remote Control and Testing System</title>
+            <defs>
+              <linearGradient id="fig1-navy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#18244e"/><stop offset="1" stop-color="#0a1026"/></linearGradient>
+              <filter id="fig1-soft" x="-30%" y="-40%" width="160%" height="190%"><feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#141308" flood-opacity=".10"/></filter>
+              <filter id="fig1-lift" x="-30%" y="-20%" width="160%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#16213f" flood-opacity=".20"/></filter>
+              <marker id="fig1-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="#597cb0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+              <marker id="fig1-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="#488676" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+              <marker id="fig1-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1.5L8 5L2 8.5" fill="none" stroke="#7e8b9b" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></marker>
+              <!-- Reusable line icons follow the Fleet Build Guide card treatment. -->
+              <symbol id="fig1-icon-camera" viewBox="0 0 24 24"><path d="M4 6h11v12H4zM15 10l5-3v10l-5-3"/></symbol>
+              <symbol id="fig1-icon-display" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM8 21h8m-4-4v4"/></symbol>
+              <symbol id="fig1-icon-users" viewBox="0 0 24 24"><path d="M15 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2m14-6a4 4 0 0 1 4 4v2M16 3a4 4 0 0 1 0 8M13 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0z"/></symbol>
+              <symbol id="fig1-icon-database" viewBox="0 0 24 24"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0zm0 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></symbol>
+              <symbol id="fig1-icon-archive" viewBox="0 0 24 24"><path d="M3 4h18v5H3zM5 9v11h14V9m-9 4h4"/></symbol>
+              <symbol id="fig1-icon-remote" viewBox="0 0 24 24"><path d="M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm2 5h4m-2-2v4m-2 5h4m-4 3h4"/></symbol>
+              <symbol id="fig1-icon-play" viewBox="0 0 24 24"><path d="M3 5h18v14H3zM10 9l5 3-5 3z"/></symbol>
+              <symbol id="fig1-icon-video" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 8h16M4 16h16M8 4v4m8-4v4m-8 8v4m8-4v4"/></symbol>
+              <symbol id="fig1-icon-check" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM7 12l3 3 6-6"/></symbol>
+              <symbol id="fig1-icon-settings" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M8 4v4m8 2v4m-6 2v4"/></symbol>
+            </defs>
+            <rect x="738" y="159" width="504" height="421" rx="14" fill="#f6f8fe" fill-opacity=".82" stroke="#dce3ea"/>
+            <rect x="355" y="171" width="175" height="429" rx="20" fill="url(#fig1-navy)" filter="url(#fig1-lift)"/>
+            <!-- Connections are rendered before nodes to keep branch endpoints visually distinct. -->
+            <g text-anchor="middle" fill="#16213f" font-family="DM Sans, system-ui, sans-serif">
+            <path d="M243 225H355" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M355 249H243" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M243 384H355" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M355 408H243" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M451 109V139H142V187" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M393 109V126H92V351" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M629 196V114H243V187" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M679 196V81H534" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M758 285H679V196M758 415H679V285M758 545H679V415" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+            <path d="M758 530H629V196" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M758 400H644V196H629" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M758 270H659V196H629" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M355 502H243" fill="none" stroke="#9aa7b4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-gray)" marker-start="url(#fig1-gray)"/>
+            <path d="M355 562H243" fill="none" stroke="#9aa7b4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-gray)" marker-start="url(#fig1-gray)"/>
+            <path d="M530 612H650V626H742" fill="none" stroke="#9aa7b4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-gray)" marker-start="url(#fig1-gray)"/>
+            <path d="M530 641H650V686H742" fill="none" stroke="#9aa7b4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-gray)" marker-start="url(#fig1-gray)"/>
+            <path d="M444 600V641H530M444 612H530" fill="none" stroke="#9aa7b4" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M530 259H758" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M758 278H530" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M903 255H958" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M958 277H903" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M1108 266H1080" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M825 235V218H864" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M792 235V203H712V57H532" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <text x="553" y="253" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">CMD</text>
+            <text x="566" y="293" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video / data</text>
+            <text x="931" y="248" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">IR / serial</text>
+            <text x="931" y="295" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video out</text>
+            <path d="M530 389H758" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M758 408H530" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M903 385H958" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M958 407H903" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M1108 396H1080" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M825 365V348H864" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M792 365V329H693V76H532" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <text x="553" y="383" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">CMD</text>
+            <text x="566" y="423" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video / data</text>
+            <text x="931" y="378" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">IR</text>
+            <text x="931" y="425" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video out</text>
+            <path d="M530 519H758" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M758 538H530" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M903 515H958" fill="none" stroke="#597cb0" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-blue)"/>
+            <path d="M958 537H903" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M1108 526H1080" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M825 495V478H864" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <path d="M792 495V455H674V95H532" fill="none" stroke="#488676" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#fig1-green)"/>
+            <text x="553" y="513" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">CMD</text>
+            <text x="566" y="553" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video / data</text>
+            <text x="931" y="508" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">IR</text>
+            <text x="931" y="555" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video out</text>
+            <g text-anchor="start"><rect x="345" y="42" width="187" height="67" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="357" y="57.5" width="36" height="36" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-camera" x="366" y="66.5" width="18" height="18" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="401" y="66" font-size="14" font-weight="600">Video Conference</text><text x="401" y="85" font-size="13" fill="#5b6b7a">Server · 62</text>
+            </g>
+            <g text-anchor="start"><rect x="42" y="187" width="201" height="91" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="54" y="214.5" width="36" height="36" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-display" x="63" y="223.5" width="18" height="18" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="98" y="211" font-size="15" font-weight="600">User Device · 12</text><text x="98" y="230" font-size="11.5" fill="#5b6b7a">Display · RT App · Browser</text><text x="98" y="252" font-size="13" fill="#5b6b7a">Primary tester · 18</text>
+            </g>
+            <g text-anchor="start"><rect x="42" y="351" width="201" height="88" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="54" y="377" width="36" height="36" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-users" x="63" y="386" width="18" height="18" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="98" y="375" font-size="15" font-weight="600">Other User Devices</text><text x="98" y="394" font-size="13" fill="#5b6b7a">Other testers · 62 / 64</text>
+            </g>
+            <g text-anchor="start"><rect x="42" y="478" width="201" height="48" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="51" y="487" width="30" height="30" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-database" x="57" y="493" width="18" height="18" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="89" y="507" font-size="15" font-weight="600">MySQL · 50</text>
+            </g>
+            <g text-anchor="start"><rect x="42" y="538" width="201" height="48" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="51" y="547" width="30" height="30" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-archive" x="57" y="553" width="18" height="18" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="89" y="567" font-size="15" font-weight="600">Amazon S3 · 52</text>
+            </g>
+            <g text-anchor="start"><rect x="758" y="235" width="145" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="767" y="252" width="31" height="31" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-remote" x="773.5" y="258.5" width="18" height="18" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="806" y="259" font-size="15" font-weight="600">RT Box 1</text><text x="806" y="278" font-size="13" fill="#5b6b7a">Geppetto · 30A</text>
+            </g>
+            <g text-anchor="start"><rect x="958" y="235" width="122" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="967" y="253" width="29" height="29" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-play" x="973.5" y="259.5" width="16" height="16" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="1004" y="259" font-size="15" font-weight="600">STB 1</text><text x="1004" y="278" font-size="12" fill="#5b6b7a">Media player</text>
+            </g>
+            <g text-anchor="start"><rect x="1108" y="235" width="115" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="1117" y="255" width="25" height="25" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-video" x="1121.5" y="259.5" width="16" height="16" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="1150" y="257" font-size="13" font-weight="600">Video</text><text x="1150" y="272" font-size="13" font-weight="600">Source 1</text><text x="1150" y="288" font-size="12" fill="#5b6b7a">Video in</text>
+            </g>
+            <g><rect x="864" y="204" width="113" height="26" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/><text x="920.5" y="222" font-size="16" font-weight="600">TV 1 · Optional</text></g>
+            <g text-anchor="start"><rect x="758" y="365" width="145" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="767" y="382" width="31" height="31" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-remote" x="773.5" y="388.5" width="18" height="18" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="806" y="389" font-size="15" font-weight="600">RT Box 2</text><text x="806" y="408" font-size="13" fill="#5b6b7a">Geppetto · 30B</text>
+            </g>
+            <g text-anchor="start"><rect x="958" y="365" width="122" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="967" y="383" width="29" height="29" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-play" x="973.5" y="389.5" width="16" height="16" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="1004" y="389" font-size="15" font-weight="600">STB 2</text><text x="1004" y="408" font-size="12" fill="#5b6b7a">Media player</text>
+            </g>
+            <g text-anchor="start"><rect x="1108" y="365" width="115" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="1117" y="385" width="25" height="25" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-video" x="1121.5" y="389.5" width="16" height="16" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="1150" y="387" font-size="13" font-weight="600">Video</text><text x="1150" y="402" font-size="13" font-weight="600">Source 2</text><text x="1150" y="418" font-size="12" fill="#5b6b7a">Video in</text>
+            </g>
+            <g><rect x="864" y="334" width="113" height="26" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/><text x="920.5" y="352" font-size="16" font-weight="600">TV 2 · Optional</text></g>
+            <g text-anchor="start"><rect x="758" y="495" width="145" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="767" y="512" width="31" height="31" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-remote" x="773.5" y="518.5" width="18" height="18" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="806" y="519" font-size="15" font-weight="600">RT Box N</text><text x="806" y="538" font-size="13" fill="#5b6b7a">Geppetto · 30C</text>
+            </g>
+            <g text-anchor="start"><rect x="958" y="495" width="122" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="967" y="513" width="29" height="29" rx="8" fill="#ebf0ff"/><use href="#fig1-icon-play" x="973.5" y="519.5" width="16" height="16" fill="none" stroke="#3563dc" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="1004" y="519" font-size="15" font-weight="600">STB N</text><text x="1004" y="538" font-size="12" fill="#5b6b7a">Media player</text>
+            </g>
+            <g text-anchor="start"><rect x="1108" y="495" width="115" height="65" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="1117" y="515" width="25" height="25" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-video" x="1121.5" y="519.5" width="16" height="16" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="1150" y="517" font-size="13" font-weight="600">Video</text><text x="1150" y="532" font-size="13" font-weight="600">Source N</text><text x="1150" y="548" font-size="12" fill="#5b6b7a">Video in</text>
+            </g>
+            <g><rect x="864" y="464" width="113" height="26" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/><text x="920.5" y="482" font-size="16" font-weight="600">TV N · Optional</text></g>
+            <g text-anchor="start"><rect x="742" y="607" width="245" height="38" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="751" y="612.5" width="27" height="27" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-check" x="756.5" y="618" width="16" height="16" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="786" y="631" font-size="15" font-weight="600">Image Verification · 54</text>
+            </g>
+            <g text-anchor="start"><rect x="742" y="667" width="245" height="38" rx="14" fill="#ffffff" stroke="#e6e8ec" filter="url(#fig1-soft)"/>
+              <rect x="751" y="672.5" width="27" height="27" rx="8" fill="#e5f1ec"/><use href="#fig1-icon-settings" x="756.5" y="678" width="16" height="16" fill="none" stroke="#2e6b5e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"/>
+              <text x="786" y="691" font-size="15" font-weight="600">Other Service Logic · 58</text>
+            </g>
+            <!-- The service hub mirrors the Fleet Build Guide’s emphasized runtime node. -->
+            <rect x="422" y="206" width="42" height="42" rx="11" fill="#ffffff" fill-opacity=".09"/>
+            <g transform="translate(431 215)" fill="none" stroke="#cfe0ff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="6" width="12" height="12" rx="3"/><path d="M10 10h4v4h-4zM9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/>
+            </g>
+            <text x="443" y="271" fill="#aabbe9" font-size="10" font-weight="600" letter-spacing="1.3">SERVICE HUB</text>
+            <text x="443" y="289" fill="#fff" font-size="19" font-weight="600">Remote Testing</text>
+            <text x="443" y="314" fill="#fff" font-size="19" font-weight="600">Service Logic · 24</text>
+            <text x="443" y="346" fill="#e4eff9" font-size="13">Configuration · signaling</text>
+            <text x="990" y="183" fill="#104275" font-size="13" font-weight="600" letter-spacing="1.25">REMOTE TESTING LAB · 26</text>
+            <text x="301" y="219" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Commands</text>
+            <text x="300" y="266" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video / data</text>
+            <text x="299" y="378" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Commands</text>
+            <text x="299" y="425" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Video / data</text>
+            <text x="617" y="103" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Direct video to tester</text>
+            <text x="176" y="133" font-size="12" fill="#2e6b5e" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Conference video</text>
+            <text x="662" y="603" font-size="12" fill="#38516a" paint-order="stroke" stroke="#fcfbf3" stroke-width="4" stroke-linejoin="round">Commands / status / data</text>
+            <text x="1000" y="475" fill="#5b6b7a" font-size="16">⋮</text>
+            </g>
+          </svg>
+        </div>
+        <figcaption class="fleet-cap">Redrawn from Figure 1 of U.S. Patent 12,666,002 B2. Blue shows the command path, green shows the video and data paths, and gray shows service connections. The original drawing identifies each connection and component by number.</figcaption>
+      </figure>
+      <!-- The patent figures anchor the walkthrough even when the diagram cannot be viewed. -->
+      <h3>Inside the remote device lab</h3>
+      <p>The remote testing app lists available lab devices and their corresponding media players. After choosing one, the tester sees a device-specific remote beside the player’s captured video. Both stay on screen as the tester changes menus or starts playback.</p>
+      <h4>Geppetto, the remote testing box</h4>
+      <p>A lab-side computer receives the tester’s input and relays it to the physical player. The specification describes infrared commands mapped to device make and model, along with examples using serial control. A capture card can ingest the player’s video output. Some setups use a camera to observe a display. Figures 2A–3 show the control and capture components.</p>
+      <h4>Remote testing service and device fleet</h4>
+      <p>The service coordinates configuration, updates, and signaling. Figure 1 shows multiple Geppetto lanes, each paired with a media player. The specification describes the service polling lab boxes for status so the app can show which devices are available. It describes MySQL for operational records and Amazon S3 for artifacts such as screenshots and recordings.</p>
+      <h4>Return video and collaboration</h4>
+      <p>The system can return captured video directly to a browser using WebRTC, or use a conference server so other testers can observe. One engineer can drive the test while colleagues see the same device output.</p>
+      <h3>Why the captured signal matters</h3>
+      <p>A physical device can negotiate its output with the display or capture hardware. The patent describes editing the display information presented to the player, known as EDID, to test different input resolutions and frame rates. That makes display setup an explicit part of the test. A passing result at one setting gives the team a baseline for a comparison at another setting.</p>
+      <h3>Follow a single Play command</h3>
+      <ol>
+        <li><strong>Pick a device.</strong> The tester selects an available lab box and the media player paired with it.</li>
+        <li><strong>Send Play.</strong> The tester clicks the on-screen remote. The lab box relays the command the selected player understands.</li>
+        <li><strong>Watch the response.</strong> The lab box captures the player’s video and sends it back. The tester sees the result next to the controls and can keep interacting with the device.</li>
+      </ol>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="automation">
+      <h2 id="automation">From a manual test to a repeatable suite</h2>
+      <p>Manual control lets a tester work out the shortest sequence that reproduces an issue. The automated runner turns that sequence into a test other people can rerun. Figures 4E and 8 show how suites run and how testers inspect their results.</p>
+      <ol>
+        <li><strong>Set a known starting screen.</strong> A test can specify an initial page and return the device to that state before sending inputs. The same button sequence can do something different if the player starts in a menu, on a title, or in playback.</li>
+        <li><strong>Replay the remote inputs.</strong> The runner issues single commands or sequences, with timing where needed. For a seek test, it can send a skip command and check the resulting position or relative change.</li>
+        <li><strong>Wait for the expected event.</strong> The specification gives examples for page readiness, playback status, seeking to or by a given amount, and an audio-track update. The event and the screen give the team evidence of how the device responded.</li>
+        <li><strong>Inspect the run.</strong> Suite history gives the tester a way back to results for a specific lab device. The examples include screenshots, the corresponding actions, and recorded video the tester can scrub to the moment of interest.</li>
+      </ol>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="qoe">
+      <h2 id="qoe">Three streaming Quality of Experience checks</h2>
+      <p>Figures 9A–9E show how testers can revisit prior runs using image verification. The examples compare captured output with stored expectations. The specification describes pixel comparison, neural-network similarity, and optical character recognition as ways to evaluate images or text, depending on the test.</p>
+      <h3>Homepage launch</h3>
+      <p>Use the launch run to inspect when the home screen becomes usable and what appeared. Figure 9C compares the observed home screen with an expected image. If the check fails, the captured output helps the tester distinguish an unexpected screen from one with missing interface elements.</p>
+      <h3>Series details</h3>
+      <p>Navigate to a series and check that the expected controls and title appear. Figure 9D shows a real verification problem. A title can change slightly while the page remains recognizable. Highlighted differences help the team decide whether a change is expected or a regression.</p>
+      <h3>Scrubber and timeline preview</h3>
+      <p>Seek to known timestamps and compare the thumbnail shown for each position with the expected thumbnail. Figure 9E gives multiple checkpoints in the same title. A player can report the expected seek position while displaying the wrong preview frame. Testing both catches a defect a playback event alone would miss.</p>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="walkthrough">
+      <h2 id="walkthrough">A worked example from the patent</h2>
+      <p>In the scrubber and timeline example, the test opens a title and checks the thumbnails at several points in playback, including 4:45. The patent shows the captured thumbnail next to the expected one and reports the similarity for each checkpoint. Looking at each point separately matters. A preview bug can affect a single part of the timeline while the rest of the title behaves as expected.</p>
+      <ol>
+        <li><strong>Reproduce it on the lab player.</strong> Select the device from the remote testing app and use that player’s controls to open the title and move along the timeline.</li>
+        <li><strong>Collect the evidence.</strong> Pair the seek event, which confirms the position, with the captured thumbnail, which shows what the viewer saw. Suite history makes the recording and checkpoints available for a later inspection.</li>
+        <li><strong>Use the result to guide a retest.</strong> A release team can rerun the sequence on the affected device after a fix, then compare the same checkpoints with another device family to see how far the issue extends.</li>
+      </ol>
+      <p>The grant documents the testing method and example outputs. This example shows how the evidence could inform a release decision. The filing does not specify a Disney+ rollout decision or an improvement in performance.</p>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="leadership">
+      <h2 id="leadership">What executives need for streaming release decisions</h2>
+      <p>The operational value is a shorter path from a reported defect to evidence a product, engineering, and release team can act on. A leader can ask which devices and software versions were covered, which viewer flows failed, and whether a rerun confirmed the fix. Engineering can show the test sequence, the event it expected, and the captured output.</p>
+      <p>Suppose the timeline preview fails on one set-top box family. The release discussion can narrow to the affected models, what the viewer sees, whether related models were tested, and which team owns the retest. Leadership can then decide whether to hold the rollout, limit its scope, or proceed with a documented exception.</p>
+      <p>At Disney, automation made it possible to repeat the same test on real devices and show exactly what the viewer saw. As a fractional CTO and fractional CEO at Bediner Advisory, Roman brings that discipline to AI and automation: define the process, name who owns it, and decide what the system can do on its own and what needs human approval. An AI agent can gather evidence, flag exceptions, and recommend a next step. The person accountable for the decision can see what the agent checked, what remains unverified, and what could affect customers before approving a change.</p>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="inventors">
+      <h2 id="inventors">Inventors and patent record</h2>
+      <p>Jeffrey Hollis, Roman Bediner, Jeffrey Eggert, Taylor White, Gavin Haynes, and Andrew Pritykin are named on the grant. Disney Enterprises, Inc. is the assignee. The work dates to Roman’s Disney tenure. He now leads Bediner Advisory independently.</p>
+      <p>The filing describes several implementations and illustrates test workflows with example streaming services. Those public materials are the basis for the architecture and worked examples on this page.</p>
+      <ul>
+        <li><a href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html">Official USPTO grant record</a></li>
+        <li><a href="https://patents.google.com/patent/US12666002B2/en">Full specification, drawings, and claims</a></li>
+        <li><a href="/about/#enterprise-scale">Roman’s Disney and AWS operating experience</a></li>
+      </ul>
+    </section>
+
+    <section class="resource-top-section" aria-labelledby="work-together">
+      <h2 id="work-together">Work with Bediner Advisory</h2>
+      <p>For teams that need embedded technical and operating leadership across a platform release, modernization effort, or AI rollout.</p>
+      <p><a class="resource-primary-cta" href="/connect/">Discuss Fractional Leadership</a></p>
+      <p><a href="/resources/">Back to Resources</a></p>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-divider" aria-hidden="true"></div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/">Home</a><a href="/about/">About</a><a href="/framework/">Framework</a>
+      <a href="/resources/">Resources</a><a href="/services/">Services</a><a href="/connect/">Connect</a>
+    </nav>
+    <div class="footer-identity">
+      <p class="footer-primary">© Roman Bediner, PMP</p>
+      <p class="footer-entity">Advisory services delivered through Bediner Advisory LLC.</p>
+    </div>
+    <div class="footer-quote-block">
+      <p class="footer-quote">“Laughter is timeless, imagination has no age, dreams are forever.”</p>
+      <p class="footer-quote-author">Walt Disney</p>
+    </div>
+  </footer>
+  <script src="/scripts/runtime/site-navigation.js?v=20260720b"></script>
+  <script src="/scripts/runtime/resources-analytics.js" defer></script>
+  <script src="/scripts/runtime/fleet-diagram-zoom.js?v=20260629a" defer></script>
+</body>
+</html>

@@ -3418,6 +3418,15 @@ body.wireframe-modal-open {
 }
 
 /* Diagram full-screen lightbox (progressive enhancement via fleet-diagram-zoom.js) */
+.patent-architecture {
+  margin-inline: 0;
+}
+
+/* Keep the patent’s dense labels readable inside the shared whiteboard frame. */
+.patent-architecture .fleet-diagram svg {
+  min-width: 760px;
+}
+
 .fleet-diagram-wrap {
   position: relative;
 }
@@ -3817,6 +3826,9 @@ body.wireframe-modal-open {
 
 .fleet-diagram { padding: 8px 8px 6px; }
 .fleet-diagram svg { min-width: 540px; }
+
+/* Fit the full patent figure in the viewer. Inline and zoomed views retain detail. */
+.fleet-lightbox-stage:not(.is-zoomed) .patent-figure-svg { min-width: 0; }
 .fleet-cap { padding: 6px 8px 8px; }
 
 @media (max-width: 767px) {

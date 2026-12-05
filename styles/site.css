@@ -434,6 +434,31 @@ body > main {
   margin-bottom: 32px;
 }
 
+/* Leave space around the credential below the hero headline. */
+.patent-credential {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-block: 24px;
+  font-size: 0.9375rem;
+  line-height: 22px;
+}
+
+.patent-credential img {
+  flex: 0 0 16px;
+  margin-top: 3px;
+}
+
+.patent-credential a {
+  display: block;
+  margin-top: 2px;
+}
+
+/* Keep the linked headings visible below the sticky site header. */
+[data-resource-type="patent"] .resource-top-section > h2[id] {
+  scroll-margin-top: 92px;
+}
+
 .shelf-border {
   width: 4px;
   background-color: var(--accent-blue);
