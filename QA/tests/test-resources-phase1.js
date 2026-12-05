@@ -118,6 +118,10 @@ const patentPage = fs.readFileSync(path.join(__dirname, '../..', patentRoute, 'i
 for (const source of ['index.html', 'about/index.html', 'resources/index.html']) {
   const sourceHtml = fs.readFileSync(path.join(__dirname, '../..', source), 'utf8');
   mustInclude(source + ' patent link', sourceHtml, 'href="' + patentRoute + '"');
+  if (source !== 'resources/index.html') {
+    // The visible patent label provides the accessible text for the decorative icon.
+    mustInclude(source + ' patent grant icon', sourceHtml, 'src="/assets/icons/resources/patent-grant.svg" width="20" height="20" alt=""');
+  }
 }
 mustInclude('patent grant link', patentPage, 'href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html"');
 mustInclude('Disney assignee', patentPage, '<strong>Assignee</strong> Disney Enterprises, Inc.');
