@@ -131,6 +131,8 @@ for (const label of ['RT Box 1', 'RT Box 2', 'RT Box N', 'Video Conference', 'My
   mustInclude('Figure 1 component', patentPage, label);
 }
 mustInclude('patent diagram viewer', patentPage, '/scripts/runtime/fleet-diagram-zoom.js');
+mustInclude('patent Fleet-style service hub', patentPage, 'fill="url(#fig1-navy)" filter="url(#fig1-lift)"');
+mustInclude('patent diagram uses shared frame', patentPage, '<div class="fleet-diagram">');
 mustInclude('resource stream stays single-column', resourcesCss, '.resources-grid {\n  display: grid;\n  grid-template-columns: 1fr;');
 mustInclude('flagship card spans desktop grid', resourcesCss, '.resource-card--flagship');
 mustInclude('compact card treatment', resourcesCss, '.resource-card--compact');

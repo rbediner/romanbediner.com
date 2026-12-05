@@ -3422,12 +3422,9 @@ body.wireframe-modal-open {
   margin-inline: 0;
 }
 
-/* The patent adaptation uses the site's whiteboard grid and existing zoom viewer. */
-.patent-architecture .fleet-diagram {
-  background:
-    linear-gradient(#eef1e6 1px, transparent 1px) 0 0 / 22px 22px,
-    linear-gradient(90deg, #eef1e6 1px, transparent 1px) 0 0 / 22px 22px,
-    #fcfbf3;
+/* Keep the patent’s dense labels readable inside the shared whiteboard frame. */
+.patent-architecture .fleet-diagram svg {
+  min-width: 760px;
 }
 
 .fleet-diagram-wrap {
@@ -3829,6 +3826,9 @@ body.wireframe-modal-open {
 
 .fleet-diagram { padding: 8px 8px 6px; }
 .fleet-diagram svg { min-width: 540px; }
+
+/* Fit the full patent figure in the viewer. Inline and zoomed views retain detail. */
+.fleet-lightbox-stage:not(.is-zoomed) .patent-figure-svg { min-width: 0; }
 .fleet-cap { padding: 6px 8px 8px; }
 
 @media (max-width: 767px) {
