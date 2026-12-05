@@ -15,6 +15,7 @@
  * What breaks if it fails:
  * - CI blocks deployment to prevent incomplete resource rollouts.
  */
+const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
 
@@ -120,6 +121,8 @@ for (const source of ['index.html', 'about/index.html', 'resources/index.html'])
   mustInclude(source + ' patent link', sourceHtml, 'href="' + patentRoute + '"');
   if (source !== 'resources/index.html') {
     mustInclude(source + ' formal patent title link', sourceHtml, 'href="' + patentRoute + '">System and Method to Remotely Control and Test Media Player Devices</a>');
+    // Keep the compact credential next to the main headline on both entry pages.
+    assert.match(sourceHtml, /<\/h1>\s*<aside class="patent-credential"/, source + ' credential placement');
     // The visible patent label provides the accessible text for the decorative icon.
     mustInclude(source + ' patent grant icon', sourceHtml, 'src="/assets/icons/resources/patent-grant.svg" width="16" height="16" alt=""');
   }
