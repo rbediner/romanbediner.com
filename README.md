@@ -107,6 +107,7 @@ The `/blog/` hub is an editorial companion to `/resources/`. The first article, 
 ## Canonical Route Architecture
 
 - The [remote streaming-device testing patent explainer](resources/remote-media-device-testing/index.html) is a permanent Resources page linked from Home Operating Experience and About Enterprise Scale. It links to the official grant, credits Roman as a named co-inventor and Disney Enterprises, Inc. as assignee, and distinguishes the public patent from internal implementation details. Its expandable Figure 1 redraw preserves the three reference device lanes, direct and conference video paths, and supporting service connections. Use the Fleet Build Guide’s whiteboard frame, lifted white nodes, navy service hub and open arrowheads for the patent diagram.
+- The Resources browser check covers the patent card alongside the existing resources, verifying its destination and the shared card layout on desktop and mobile.
 Canonical public routes:
 - `/`
 - `/about/`

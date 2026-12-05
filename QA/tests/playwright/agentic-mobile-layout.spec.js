@@ -200,6 +200,8 @@ test('resources hub keeps the current architecture preview inside the Agentic AI
     await expect(preview).not.toHaveAttribute('open', '');
     await expect(card.getByText('Flagship first-agent build kit.', { exact: true })).toBeVisible();
     await expect(card.getByRole('link', { name: 'Explore the build guide' })).toBeVisible();
+    await expect(page.locator('[data-resource-card="remote-media-device-testing"]').getByRole('link', { name: 'Explore the Invention' }))
+      .toHaveAttribute('href', '/resources/remote-media-device-testing/');
 
     await preview.getByText('Preview the build guide', { exact: false }).click();
     await expect(preview).toHaveAttribute('open', '');
@@ -235,13 +237,13 @@ test('resources hub keeps the current architecture preview inside the Agentic AI
     // Resource metadata must read as one component across the flagship and
     // supporting rows. Labels may vary in width with their real copy, but the
     // shared pill geometry may not vary by card context.
-    // The hub has one flagship plus four compact supporting resources.
-    expect(layout.resourcePills).toHaveLength(5);
+    // The hub has one flagship plus five compact resources, including the patent.
+    expect(layout.resourcePills).toHaveLength(6);
     expect(layout.resourcePills.every((pill) => pill.height === 34)).toBe(true);
     expect(layout.resourcePills.every((pill) => pill.minHeight === '34px')).toBe(true);
     expect(layout.resourcePills.every((pill) => pill.lineHeight === '12px')).toBe(true);
     expect(layout.resourcePills.every((pill) => pill.borderRadius === '999px')).toBe(true);
-    expect(layout.compactPillTitleGap).toHaveLength(4);
+    expect(layout.compactPillTitleGap).toHaveLength(5);
     expect(layout.compactPillTitleGap.every((gap) => gap === '12px')).toBe(true);
     expect(layout.primaryCtaHeights.every((height) => height === 48)).toBe(true);
     // The supporting resources should scan as compact editorial rows, not
