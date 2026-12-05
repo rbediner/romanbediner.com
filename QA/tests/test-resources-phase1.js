@@ -97,20 +97,42 @@ mustInclude('summary page', summaryHtml, 'href="/framework/"');
 mustInclude('summary page', summaryHtml, 'href="/connect/"');
 
 // The approved flagship language pairs a public fleet build report with the
-// first-party Project Manager operating guide and the four established resources.
+// first-party Project Manager guide and compact supporting resources.
 mustInclude('P1-RH-01 flagship intro', resourcesHtml,
-  'These resources show the operating model in five forms: a flagship build report for a real AI employee fleet, a practical project-manager guide, a framework summary, an executive dashboard prototype, and a product built from workflow friction.'
+  'Explore a flagship build report for a real AI employee fleet, practical operating guides, an executive dashboard prototype, and examples of turning workflow friction into a tool or invention.'
 );
 mustInclude('P1-RH-01 family shelf callout', resourcesHtml, 'class="shelf-callout resource-family-callout"');
 mustInclude('P1-RH-01 vertical blue rule', resourcesHtml, 'class="shelf-border"');
 
 // Hub hierarchy: one flagship architecture carries the integrated artifact,
-// while the four supporting resources stay compact scan-friendly choices.
+// while supporting resources stay compact scan-friendly choices.
 mustInclude('flagship architecture card', resourcesHtml, 'resource-card--flagship');
 mustInclude('flagship Hivemind context', resourcesHtml, 'Hivemind shared memory');
-if ((resourcesHtml.match(/resource-card--compact/g) || []).length !== 4) {
-  fail('Resources hub must keep exactly four compact supporting resource cards.');
+if ((resourcesHtml.match(/resource-card--compact/g) || []).length !== 5) {
+  fail('Resources hub must keep five compact supporting resource cards.');
 }
+
+// Verify the full discovery path and preserve the distinction between inventor and assignee.
+const patentRoute = '/resources/remote-media-device-testing/';
+const patentPage = fs.readFileSync(path.join(__dirname, '../..', patentRoute, 'index.html'), 'utf8');
+for (const source of ['index.html', 'about/index.html', 'resources/index.html']) {
+  const sourceHtml = fs.readFileSync(path.join(__dirname, '../..', source), 'utf8');
+  mustInclude(source + ' patent link', sourceHtml, 'href="' + patentRoute + '"');
+  if (source !== 'resources/index.html') {
+    // The visible patent label provides the accessible text for the decorative icon.
+    mustInclude(source + ' patent grant icon', sourceHtml, 'src="/assets/icons/resources/patent-grant.svg" width="20" height="20" alt=""');
+  }
+}
+mustInclude('patent grant link', patentPage, 'href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html"');
+mustInclude('Disney assignee', patentPage, '<strong>Assignee</strong> Disney Enterprises, Inc.');
+mustInclude('patent figure provenance', patentPage, 'Redrawn from Figure 1 of U.S. Patent 12,666,002 B2.');
+// Figure 1 depicts parallel hardware lanes and separate video and service branches.
+for (const label of ['RT Box 1', 'RT Box 2', 'RT Box N', 'Video Conference', 'MySQL · 50', 'Amazon S3 · 52', 'Image Verification · 54', 'Other Service Logic · 58']) {
+  mustInclude('Figure 1 component', patentPage, label);
+}
+mustInclude('patent diagram viewer', patentPage, '/scripts/runtime/fleet-diagram-zoom.js');
+mustInclude('patent Fleet-style service hub', patentPage, 'fill="url(#fig1-navy)" filter="url(#fig1-lift)"');
+mustInclude('patent diagram uses shared frame', patentPage, '<div class="fleet-diagram">');
 mustInclude('resource stream stays single-column', resourcesCss, '.resources-grid {\n  display: grid;\n  grid-template-columns: 1fr;');
 mustInclude('flagship card spans desktop grid', resourcesCss, '.resource-card--flagship');
 mustInclude('compact card treatment', resourcesCss, '.resource-card--compact');
