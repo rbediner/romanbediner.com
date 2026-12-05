@@ -125,7 +125,11 @@ for (const source of ['index.html', 'about/index.html', 'resources/index.html'])
 }
 mustInclude('patent grant link', patentPage, 'href="https://patentsgazette.uspto.gov/week25/OG/html/1547-4/US12666002-20260623.html"');
 mustInclude('Disney assignee', patentPage, '<strong>Assignee</strong> Disney Enterprises, Inc.');
-mustInclude('patent figure provenance', patentPage, 'Adapted from Figure 1 of U.S. Patent 12,666,002 B2.');
+mustInclude('patent figure provenance', patentPage, 'Redrawn from Figure 1 of U.S. Patent 12,666,002 B2.');
+// Figure 1 depicts parallel hardware lanes and separate video and service branches.
+for (const label of ['RT Box 1', 'RT Box 2', 'RT Box N', 'Video Conference', 'MySQL · 50', 'Amazon S3 · 52', 'Image Verification · 54', 'Other Service Logic · 58']) {
+  mustInclude('Figure 1 component', patentPage, label);
+}
 mustInclude('patent diagram viewer', patentPage, '/scripts/runtime/fleet-diagram-zoom.js');
 mustInclude('resource stream stays single-column', resourcesCss, '.resources-grid {\n  display: grid;\n  grid-template-columns: 1fr;');
 mustInclude('flagship card spans desktop grid', resourcesCss, '.resource-card--flagship');
