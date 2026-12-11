@@ -1,0 +1,57 @@
+{
+  "slug": "claude-ai-champions-training",
+  "title": "How I Train AI Champions: Build the Department Brain First",
+  "seoTitle": "AI Champions Training for Teams | Claude Workshops",
+  "displayTitle": "How I train AI champions",
+  "subtitle": "Build a Department Brain a teammate can verify",
+  "cardTitle": "How I train AI champions",
+  "description": "Hands-on AI Champions training for small teams using Claude. Build a Department Brain from approved sources and teach a teammate to verify the work.",
+  "deck": "Three hands-on Claude workshops take one recurring job from approved evidence to a handoff a second person can run.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "status": "ready",
+  "topics": [
+    "AI champions training",
+    "Department Brain",
+    "Claude AI training",
+    "AI enablement workshops",
+    "Claude team workshops"
+  ],
+  "image": "/assets/blog/claude-ai-champions-training-social.png",
+  "imageAlt": "How I train AI champions. Build the Department Brain first. Roman Bediner.",
+  "toc": [
+    [
+      "workshop-1-pick-work-that-already-costs-somebody-time",
+      "Workshop 1: Pick work that already costs somebody time"
+    ],
+    [
+      "workshop-2-build-the-notes-and-the-filing-cabinet-side-by-side",
+      "Workshop 2: Build the notes and the Filing Cabinet side by side"
+    ],
+    [
+      "workshop-3-let-someone-else-run-it",
+      "Workshop 3: Let someone else run it"
+    ],
+    [
+      "next-step",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Independent sources"
+    ]
+  ],
+  "diagrams": {
+    "claude-ai-champions-training-diagram": {
+      "label": "Approved evidence becomes a source-linked Department Brain note; original files go to the Filing Cabinet, and private material stays on hold.",
+      "caption": "A workshop example. The note links to the original, restricted material stays on hold, and a second person checks the handoff.",
+      "eyebrow": "From evidence to handoff"
+    }
+  },
+  "byline": "AI Enablement",
+  "authorJobTitle": "AI Enablement",
+  "authorBio": "I help small companies put AI to work through hands-on workshops, fractional enablement, and implementation.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}
