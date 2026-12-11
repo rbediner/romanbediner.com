@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" role="img" aria-label="Approved evidence becomes a source-linked Department Brain note; original files go to the Filing Cabinet, and private material stays on hold.">
+<title id="t">What belongs where?</title>
+<desc id="d">A workshop decision, followed from sources to handoff.</desc><!-- Original branching and connector geometry retained from the approved diagram. -->
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#EEF1E6" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#104275"/></marker></defs>
+<rect x="1" y="1" width="638" height="618" rx="19" fill="#FCFBF3" stroke="#DCE3EA"/>
+<rect x="2" y="2" width="636" height="616" rx="18" fill="url(#grid)"/>
+<text x="32" y="57" fill="#16222E" font-size="32" font-weight="800" font-family="Georgia,serif">What belongs where?</text>
+<text x="32" y="86" fill="#5B6B7A" font-size="16" font-weight="500" font-family="Arial,sans-serif">A workshop decision, followed from sources to handoff.</text>
+<rect x="32" y="124" width="576" height="65" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="44" y="150" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Bring one decision and its evidence</text>
+<text x="44" y="174" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Email or meeting note • original document • named owner</text>
+<path d="M320 189V218" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="32" y="218" width="576" height="64" rx="10" fill="#FFFCF1" stroke="#B7A369" stroke-width="1.6"/>
+<text x="44" y="244" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Check source, audience and authority</text>
+<text x="44" y="268" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Conflicting evidence? Leave open and name the decision owner.</text>
+<path d="M124 282V324" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M320 282V324" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M516 282V324" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="32" y="324" width="182" height="112" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="44" y="350" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Department Brain</text>
+<text x="44" y="374" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Markdown note</text>
+<text x="44" y="397" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Owner + date</text>
+<text x="44" y="420" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Source link</text>
+<rect x="229" y="324" width="182" height="112" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="241" y="350" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Filing Cabinet</text>
+<text x="241" y="374" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Private drop</text>
+<text x="241" y="397" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Check classification</text>
+<text x="241" y="420" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">File original</text>
+<rect x="426" y="324" width="182" height="112" rx="10" fill="#FFF8F8" stroke="#AB1D37" stroke-width="1.6"/>
+<text x="438" y="350" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Private hold</text>
+<text x="438" y="374" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">No shared write</text>
+<text x="438" y="397" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Owner checks</text>
+<text x="438" y="420" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">or excludes</text>
+<path d="M229 395H216" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M123 436V470H255V493" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M320 436V493" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="32" y="493" width="576" height="77" rx="10" fill="#FFFCF1" stroke="#B7A369" stroke-width="1.6"/>
+<text x="44" y="519" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Hand it to a second person</text>
+<text x="44" y="543" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Start at _READ-FIRST.md. Find the original. Repeat without coaching.</text>
+<text x="34" y="598" fill="#5B6B7A" font-size="16" font-weight="700" font-family="Arial,sans-serif">The next person can verify the answer and knows when to stop.</text>
+</svg>

@@ -1,4 +1,6 @@
 [
+  "blog/claude-ai-champions-training/index.html",
+  "blog/claude-ai-enablement-small-company/index.html",
   "blog/sunset-grove-traffic-booking-clicks/index.html",
   "blog/duet-dot-muse-grok-bot-comparison/index.html",
   "blog/managing-multiple-ai-assistants/index.html",

@@ -1,0 +1,67 @@
+<p class="article-opening">Suppose your 8 a.m. brief says there's nothing you need to do. Outlook ran. Teams quietly stopped syncing yesterday. The sponsor renewal your team discussed there isn't in the brief. By the time anyone notices, the routine has mailed everyone a clean bill of health.</p>
+
+<p>That's the first failure I'd rehearse before installing Claude across a small company. If you can't tell the difference between “nothing needed” and “I couldn't check,” a nicer brief just makes it easier to miss the work.</p>
+
+<section aria-labelledby="give-a-person-a-useful-morning-before-you-give-the-ai-more-access">
+<h2 id="give-a-person-a-useful-morning-before-you-give-the-ai-more-access">Give a person a useful morning, before you give the AI more access</h2>
+
+<p>Pick one job with a clear owner, such as preparing the day's sponsor follow-ups. Run it manually first. Then use a <strong><a href="https://code.claude.com/docs/en/routines">Claude Code cloud scheduled task</a></strong> for that person, if the organization enables it. Claude Code cloud scheduling is in research preview, so keep a manual fallback. Start with a draft for review. The brief can pull together the real next actions, calendar and deadlines, and save an Outlook reply as a draft if permitted. It doesn't send the reply or update the CRM. An Asana connector, if useful later, can first propose a task change with its source; a person approves it. Start notifications off until you've checked the output and agreed who should get it.</p>
+
+<p>For Outlook, Teams, meetings, and files, configure connectors for the task and check what that scheduled run can actually open under the person's work identity. Test a source it should read and one it shouldn't. Test what happens if a connector stops returning data. A stale source gets named in the brief, not turned into “all clear.” Use approved exports if a connector isn't available. Private chats stay out of shared notes.</p>
+</section>
+
+<section aria-labelledby="keep-the-rulebook-out-of-individual-prompts">
+<h2 id="keep-the-rulebook-out-of-individual-prompts">Keep the rulebook out of individual prompts</h2>
+
+<p>Each scheduled task has its own fixed safety rules, a small ID card pointing to its authorized files, and a pointer to the shared rulebook. The Department Brain lives with the team doing the work; it keeps source-linked notes beside a Filing Cabinet of originals. Keep the Company Brain's rulebook in a controlled SharePoint location in a Microsoft 365 setup, and version it in Git. Each run reads the published rulebook fresh. Test a change on one account, publish it, and read it back before relying on it elsewhere. If the rules can't be read, stop the writes.</p>
+
+<p>Think separately about what information can move between brains. Routine jobs can write authorized Department Brain records and read company guidance back into that brain. If a decision actually needs to reach the Company Brain, let the department owner propose a short, source-linked entry and the company owner approve it. Don't wire everybody's routine to write uphill or silently carry their inbox permissions into another department.</p>
+
+{{diagram:claude-ai-enablement-small-company-diagram}}
+</section>
+
+<section aria-labelledby="make-recovery-part-of-the-job">
+<h2 id="make-recovery-part-of-the-job">Make recovery part of the job</h2>
+
+<p>Add jobs only when the draft earns its place. An overnight backfill turns approved sources into notes and files eligible attachments. Put the catch-up after the backfill, the fixer before the next brief, and the watchdog after the last expected completion. Start with relative ordering, not a clock full of hard-coded times. It saves where it got to, so a catch-up run can resume, skip records already handled, and stop when current. The brief reads the results and says what it couldn't check. Owners can run separate jobs to consolidate notes, turn repeat problems into tickets and surface patterns; they don't have to give every account that authority.</p>
+
+<p>I use a watchdog to look for a completion record, not a green dot saying a job started. The fixer gets a narrow job: retry a temporary failure, restore a damaged prompt from a known good backup, or route a local rule problem to its owner. It reads the result back and tells the affected person what changed.</p>
+
+<p>If the Teams connector still needs a new sign-in, the fixer keeps the source marked unavailable and queues a private draft for the account owner. The human decides whether to send it on to an administrator. An overnight upgrade can add a newly approved job in review mode if it isn't already there. It must leave custom routines and deliberate pauses alone. If two departments hit the same defect, the rules owner can authorize a tested fix to the shared rulebook, publish it once, and verify it from a fresh run. Connector reauthorization stays with the account or system owner. The fixer gets no new permission to solve its own problem.</p>
+
+<p>If a simple scheduled prompt can do the job, stop there. If it needs custom code, give one builder a small repo and synthetic inputs. Prove that a missing or repeated record doesn't produce a false update, before a second person reviews the change. Keep production deploy and access approval outside the routine.</p>
+</section>
+
+<section aria-labelledby="decide-what-the-time-goes-back-into">
+<h2 id="decide-what-the-time-goes-back-into">Decide what the time goes back into</h2>
+
+<p>Compare matched runs. Subtract review, corrections, and routine maintenance from time saved. If the real goal is revenue, assign the recovered time to something concrete, like following up on sponsor renewals before their decision date. Track on-time follow-ups and renewals separately. A measured drop in staff time is evidence of capacity recovered; it isn't evidence that Claude brought in a sale.</p>
+
+<p>The <a href="https://www.aidailybrief.ai/e/2026-11-29">November 29 <em>AI Daily Brief</em> Operator's Cut</a> discusses the support burden when a personal build becomes something a team depends on. My test is simple: if the builder is out and the source fails, can a colleague see what didn't run, know who owns the fix, and keep doing the work?</p>
+</section>
+
+<section id="next-step" class="article-close ui-surface ui-surface--editorial is-static" aria-labelledby="next-step-title">
+<h2 id="next-step-title">Help your team own its first Claude Code cloud routine</h2>
+<p>If your team already has people building with Claude but you'd hesitate to rely on their work when they're away, bring me one job you want to run reliably. I'll help you define what it can read, what it can draft, and what it needs to prove before you roll it out.</p>
+<p>I work with small companies on Claude Code cloud training, fractional AI enablement, and implementation. Tell me what you want to run and who needs to own it.</p>
+{{cta:closing}}
+</section>
+
+<section class="article-sources" aria-labelledby="sources">
+<h2 id="sources">Independent sources</h2>
+<ul>
+<li><a href="https://code.claude.com/docs/en/routines">Anthropic: Claude Code cloud scheduled tasks and connector permissions</a></li>
+<li><a href="https://learn.microsoft.com/en-us/sharepoint/modern-experience-sharing-permissions">Microsoft: SharePoint permissions</a></li>
+<li><a href="https://www.aidailybrief.ai/e/2026-11-29">The AI Daily Brief: November 29 Operator's Cut</a></li>
+<li><a href="https://www.aidailybrief.ai/e/2026-12-06">The AI Daily Brief: December 6 Operator's Cut on context and sharing practices</a></li>
+</ul>
+</section>
+
+<section class="article-sources" aria-labelledby="agentic-society-resources">
+<h2 id="agentic-society-resources">Agentic Society resources</h2>
+<ul>
+<li><a href="https://agenticsociety.com/resources/slack-agent-guide?ref=roman-967464" rel="sponsored noopener">Agentic Society’s Slack agent reference architecture</a></li>
+<li><a href="https://agenticsociety.com/company-brain?ref=roman-967464" rel="sponsored noopener">Agentic Drive Kit for a Company Brain</a></li>
+<li><a href="https://agenticsociety.com/webinars?ref=roman-967464" rel="sponsored noopener">AI webinars for founders and operators</a></li>
+</ul>
+</section>
