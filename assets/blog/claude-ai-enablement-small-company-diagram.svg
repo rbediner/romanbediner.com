@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 620" role="img" aria-label="One person&#x27;s authorized connectors and shared rulebook feed a scheduled task. A completion receipt is checked by the watchdog, with bounded repair and owner escalation.">
+<title id="t">What happens when a job fails?</title>
+<desc id="d">One person’s routine, with two separate ownership boundaries.</desc><!-- Original branching and connector geometry retained from the approved diagram. -->
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#EEF1E6" stroke-width="1"/></pattern><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#104275"/></marker></defs>
+<rect x="1" y="1" width="638" height="618" rx="19" fill="#FCFBF3" stroke="#DCE3EA"/>
+<rect x="2" y="2" width="636" height="616" rx="18" fill="url(#grid)"/>
+<text x="32" y="57" fill="#16222E" font-size="32" font-weight="800" font-family="Georgia,serif">What happens when a job fails?</text>
+<text x="32" y="86" fill="#5B6B7A" font-size="16" font-weight="500" font-family="Arial,sans-serif">One person’s routine, with two separate ownership boundaries.</text>
+<rect x="32" y="124" width="272" height="84" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="44" y="150" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Approved connectors</text>
+<text x="44" y="174" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Mail • Teams • files</text>
+<text x="44" y="197" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Bound to one work identity</text>
+<rect x="336" y="124" width="272" height="84" rx="10" fill="#FFFCF1" stroke="#B7A369" stroke-width="1.6"/>
+<text x="348" y="150" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Company Brain rulebook</text>
+<text x="348" y="174" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Git history → published copy</text>
+<text x="348" y="197" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Read fresh. Stop if unavailable.</text>
+<path d="M168 208V240" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M472 208V228H395V240" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="32" y="240" width="576" height="65" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="44" y="266" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Claude Code cloud scheduled task</text>
+<text x="44" y="290" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Fixed safety rules • per-person file pointers • draft for review</text>
+<path d="M122 305V343" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M319 305V343" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M516 305V343" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="32" y="343" width="182" height="94" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="44" y="369" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Department Brain</text>
+<text x="44" y="393" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Source-linked notes</text>
+<text x="44" y="416" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">and cabinet files</text>
+<rect x="229" y="343" width="182" height="94" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="241" y="369" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Personal draft</text>
+<text x="241" y="393" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Gaps named</text>
+<text x="241" y="416" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Human sends</text>
+<rect x="426" y="343" width="182" height="94" rx="10" fill="#FFFFFF" stroke="#DCE3EA" stroke-width="1.6"/>
+<text x="438" y="369" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Run receipt</text>
+<text x="438" y="393" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Check completion</text>
+<text x="438" y="416" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Watchdog reads it</text>
+<text x="507" y="461" text-anchor="end" fill="#AB1D37" font-size="13" font-family="Arial,sans-serif">Missing or failed</text>
+<path d="M516 437V476" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<rect x="310" y="476" width="298" height="100" rx="10" fill="#FFFCF1" stroke="#B7A369" stroke-width="1.6"/>
+<text x="322" y="502" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Bounded fixer</text>
+<text x="322" y="526" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Retry or restore, then verify</text>
+<text x="322" y="549" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">No new access or unpause</text>
+<path d="M310 527H292" fill="none" stroke="#104275" stroke-width="2"  marker-end="url(#arrow)"/>
+<path d="M608 521H624V411H609" fill="none" stroke="#104275" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<rect x="32" y="476" width="260" height="100" rx="10" fill="#FFF8F8" stroke="#AB1D37" stroke-width="1.6"/>
+<text x="44" y="502" fill="#16222E" font-size="20" font-weight="700" font-family="Georgia,serif">Owner review</text>
+<text x="44" y="526" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Ticket if unresolved</text>
+<text x="44" y="549" fill="#16222E" font-size="17" font-weight="500" font-family="Arial,sans-serif">Approve shared changes</text>
+<text x="34" y="604" fill="#5B6B7A" font-size="16" font-weight="700" font-family="Arial,sans-serif">Verify completion from the receipt.</text>
+</svg>

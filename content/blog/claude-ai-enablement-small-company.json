@@ -1,0 +1,61 @@
+{
+  "slug": "claude-ai-enablement-small-company",
+  "title": "Claude AI Enablement for Small Companies: Start With One Routine You Can Fix",
+  "seoTitle": "Claude AI Enablement for Small Companies | Cloud Training",
+  "displayTitle": "Claude AI enablement",
+  "subtitle": "Start with one Claude Code cloud routine your small team can fix",
+  "cardTitle": "Claude AI enablement",
+  "description": "Hands-on Claude Code cloud training and fractional AI enablement for small companies. Start with one draft-only routine your team can verify and fix.",
+  "deck": "Start with one useful draft, prove what the routine can read, and make a failed run visible to the person who can fix it.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "status": "ready",
+  "topics": [
+    "Claude AI enablement",
+    "Claude Code cloud scheduled tasks",
+    "AI rollout for small companies",
+    "Company Brain",
+    "Claude Code cloud training"
+  ],
+  "image": "/assets/blog/claude-ai-enablement-small-company-social.png",
+  "imageAlt": "Claude AI enablement. A small-company rollout playbook. Roman Bediner.",
+  "toc": [
+    [
+      "give-a-person-a-useful-morning-before-you-give-the-ai-more-access",
+      "Give a person a useful morning, before you give the AI more access"
+    ],
+    [
+      "keep-the-rulebook-out-of-individual-prompts",
+      "Keep the rulebook out of individual prompts"
+    ],
+    [
+      "make-recovery-part-of-the-job",
+      "Make recovery part of the job"
+    ],
+    [
+      "decide-what-the-time-goes-back-into",
+      "Decide what the time goes back into"
+    ],
+    [
+      "next-step",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Independent sources"
+    ]
+  ],
+  "diagrams": {
+    "claude-ai-enablement-small-company-diagram": {
+      "label": "One person's authorized connectors and shared rulebook feed a scheduled task. A completion receipt is checked by the watchdog, with bounded repair and owner escalation.",
+      "caption": "A rollout example. Missing completion evidence goes to a fixer with limited authority. Unresolved issues and shared rule changes go to an owner.",
+      "eyebrow": "Draft, verify and recover"
+    }
+  },
+  "byline": "AI Enablement",
+  "authorJobTitle": "AI Enablement",
+  "authorBio": "I help small companies put AI to work through hands-on workshops, fractional enablement, and implementation.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}

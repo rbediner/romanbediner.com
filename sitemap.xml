@@ -91,7 +91,9 @@
     <priority>0.5</priority>
   </url>
 <!-- blog:start -->
-  <url><loc>https://romanbediner.com/blog/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://romanbediner.com/blog/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://romanbediner.com/blog/claude-ai-champions-training/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://romanbediner.com/blog/claude-ai-enablement-small-company/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://romanbediner.com/blog/sunset-grove-traffic-booking-clicks/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://romanbediner.com/blog/duet-dot-muse-grok-bot-comparison/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://romanbediner.com/blog/managing-multiple-ai-assistants/</loc><lastmod>2026-11-20</lastmod></url>
