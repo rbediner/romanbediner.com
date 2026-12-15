@@ -1,0 +1,63 @@
+{
+  "slug": "customer-paid-crm",
+  "title": "The Customer Paid. What Does Your CRM Know?",
+  "seoTitle": "The Customer Paid: Reconcile CRM, Stripe, Bank, MRR and ARR | Roman Bediner",
+  "displayTitle": "The customer paid.",
+  "subtitle": "What does your CRM know?",
+  "cardTitle": "The customer paid. What does your CRM know?",
+  "description": "Trace one customer from checkout to the bank. Reconcile CRM records, Stripe payments and deposits while keeping MRR, ARR and onboarding accurate.",
+  "deck": "A customer purchase, a processor payout and a bank deposit tell different stories. Connect the records so Sales, Delivery and Finance can act on the same customer history.",
+  "category": "Revenue operations",
+  "eyebrow": "CUSTOMERS + REVENUE OPERATIONS",
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "status": "ready",
+  "topics": [
+    "CRM reconciliation",
+    "Stripe payments",
+    "bank reconciliation",
+    "monthly recurring revenue",
+    "annual recurring revenue"
+  ],
+  "image": "/assets/blog/customer-paid-crm-cover.png",
+  "imageAlt": "The customer paid. What does your CRM know? Connect the purchase, payment and next action. Roman Bediner.",
+  "cover": "/assets/blog/customer-paid-crm-cover.svg",
+  "toc": [
+    [
+      "start-at-checkout-before-the-emails-disagree",
+      "Start at checkout, before the emails disagree"
+    ],
+    [
+      "follow-the-money-then-follow-the-work",
+      "Follow the money, then follow the work"
+    ],
+    [
+      "what-id-put-back-in-the-crm",
+      "What I\u2019d put back in the CRM"
+    ],
+    [
+      "mrr-arr-and-cash-arent-interchangeable",
+      "MRR, ARR and cash aren\u2019t interchangeable"
+    ],
+    [
+      "rehearse-the-cases-that-break-it",
+      "Rehearse the cases that break it"
+    ],
+    [
+      "explore-working-together",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Sources"
+    ],
+    [
+      "agentic-society-resources",
+      "Agentic Society resources"
+    ]
+  ],
+  "byline": "Fractional operator and AI architect",
+  "authorJobTitle": "Fractional operator and AI architect",
+  "authorBio": "I help connect business priorities, people and systems. My operating work includes tracing customer purchases through payment, delivery and finance so each team can act on reliable information.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}
