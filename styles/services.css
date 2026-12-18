@@ -186,6 +186,23 @@
 
 .current-responsibility-line .responsibility-entry {
   display: block;
+  position: relative;
+  padding-left: 36px;
+}
+
+/* Same orb as the shared .service-list bullets, indented and centered on the entry's first line. */
+.current-responsibility-line .responsibility-entry::before {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 0.5lh;
+  width: 8px;
+  height: 8px;
+  transform: translateY(-50%);
+  background-image: url("/assets/icons/home/bullet.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 .svc-h3 {

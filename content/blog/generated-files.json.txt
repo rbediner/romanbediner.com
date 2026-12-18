@@ -1,4 +1,5 @@
 [
+  "blog/modular-architecture-vibe-coding/index.html",
   "blog/claude-ai-champions-training/index.html",
   "blog/claude-ai-enablement-small-company/index.html",
   "blog/sunset-grove-traffic-booking-clicks/index.html",

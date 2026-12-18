@@ -1,0 +1,83 @@
+{
+  "slug": "modular-architecture-vibe-coding",
+  "title": "Don’t Weld the Sun Visor to the Car",
+  "seoTitle": "Modular Architecture for AI-Built Apps | Roman Bediner",
+  "displayTitle": "Don’t Weld the Sun Visor to the Car",
+  "subtitle": "Modular architecture for vibe coders and teams building apps with AI",
+  "cardTitle": "Don’t Weld the Sun Visor to the Car",
+  "description": "Learn modular architecture with a Jarvis example and four AI coding prompts. Plan, test and audit apps your team can change without breaking what works.",
+  "deck": "A Jarvis briefing sent twice. Follow the repair, then use four AI coding prompts to plan, check and audit your own app.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT",
+  "status": "ready",
+  "date": "2026-12-18",
+  "updated": "2026-12-18",
+  "topics": [
+    "modular architecture",
+    "AI enablement",
+    "vibe coding",
+    "AI coding prompts",
+    "software testing"
+  ],
+  "image": "/assets/blog/modular-architecture-vibe-coding-social.png",
+  "imageAlt": "Complete automotive sun visor removed from a roof mount, illustrating a replaceable part.",
+  "toc": [
+    [
+      "one-briefing-two-deliveries",
+      "One briefing, two deliveries"
+    ],
+    [
+      "what-modular-architecture-lets-you-change",
+      "What modular architecture lets you change"
+    ],
+    [
+      "ask-the-ai-to-show-you-the-joint-before-it-builds",
+      "Ask the AI to show you the joint before it builds"
+    ],
+    [
+      "build-the-first-route-before-you-add-a-second",
+      "Build the first route before you add a second"
+    ],
+    [
+      "prove-the-rest-of-jarvis-still-works",
+      "Prove the rest of Jarvis still works"
+    ],
+    [
+      "if-nothing-arrives-at-eight-fail-loudly",
+      "If nothing arrives at eight, fail loudly"
+    ],
+    [
+      "four-ai-coding-prompts-for-modular-architecture",
+      "Four AI coding prompts for modular architecture"
+    ],
+    [
+      "what-to-remember-next-time-you-build-with-ai",
+      "What to remember next time you build with AI"
+    ],
+    [
+      "conversation-starters",
+      "Three questions to take to your team"
+    ],
+    [
+      "next-step",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Sources and further reading"
+    ],
+    [
+      "agentic-society-resources",
+      "Agentic Society resources"
+    ],
+    [
+      "related-articles-from-my-site",
+      "Related articles from my site"
+    ]
+  ],
+  "diagrams": {},
+  "byline": "AI Enablement",
+  "authorJobTitle": "AI Enablement",
+  "authorBio": "I help small companies put AI to work through hands-on workshops, fractional enablement, and implementation.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}
