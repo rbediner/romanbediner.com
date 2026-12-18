@@ -87,8 +87,8 @@
 <h3 id="prompt-4-before-relying-on-it-break-it-on-purpose">4. Before relying on it: break it on purpose</h3>
 <blockquote><p>Use fake data and test destinations only. Simulate the cases that apply: the scheduled job never starts, a part fails before a write or send, and the destination may have accepted the action but the response never came back. Show what the user sees, who finds out even if the affected channel is down, and what still works elsewhere. Retry only when you know the original action didn’t happen or the destination guarantees a repeat won’t duplicate it. If the outcome is unknown, check for reliable confirmation; if you can’t find it, stop and flag the result as unconfirmed. Show what actually ran and what didn’t. Don’t touch production or send anything real.</p></blockquote>
 </section>
-<section aria-labelledby="what-to-remember-the-next-time-you-build-with-ai">
-<h2 id="what-to-remember-the-next-time-you-build-with-ai">What to remember the next time you build with AI</h2>
+<section aria-labelledby="what-to-remember-next-time-you-build-with-ai">
+<h2 id="what-to-remember-next-time-you-build-with-ai">What to remember next time you build with AI</h2>
 <p>The visor, the statue and the cabin all make the same point: <strong>decide where a part comes off before you need to replace it.</strong> In Jarvis, I wanted to replace the sender, not rebuild the app. The rest of Jarvis was already doing its job.</p>
 <ul>
 <li><strong>Plan the swap before you build.</strong> Tell the AI who owns each piece, what it may read or change, and what it hands to the next piece. Give changeable settings one home. Keep one app unless you have a real reason to split it up.</li>
