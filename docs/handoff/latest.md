@@ -1,9 +1,17 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 449
-- Updated At (UTC): 2026-12-02T07:42:10Z
+- Handoff Sequence: 451
+- Updated At (UTC): 2026-12-18T22:17:10Z
 - Source Branch: staging
-- Source Commit: ea7400937e6c5b11245feb8c82a7d86913d2d627 (pre-handoff baseline)
+- Source Commit: cbcbb2e4b836ea4e5b33215b51f933db7aad1eb7 (pre-handoff baseline)
+
+## December 18 sun visor article: staged, production not approved
+
+- Don't Weld the Sun Visor to the Car (`/blog/modular-architecture-vibe-coding/`) imported from Roman's Dec 18 handoff ZIP (revision 26, SHA256SUMS all OK) through the native generator. PR #38 merged to staging as cbcbb2e: one article, hub card, feed item, sitemap entry, five images.
+- Staging JSON is `ready` with date 2026-12-18 for the preview. Set the real publication date at production release.
+- CI 50398976627 and Deploy Staging 50398976562 / 50399697061 all SUCCESS. Preview https://rbediner.github.io/romanbediner-preview/blog/modular-architecture-vibe-coding/ serves noindex, four illustrations 200, four prompts, GA4 env `preview`.
+- Local pre-push hook skipped with Roman's explicit approval: header and GA Playwright tests also fail on unchanged staging on the MacBook Air (Cloudflare insights host refused locally). Hosted CI browser-tests passed.
+- Production, LinkedIn, scheduling and indexing are NOT authorized. Promote only on Roman's separate approval, isolated from staging (staging and prod have diverged).
 
 ## December 2 weekly blog: retained draft, no ready preview
 
