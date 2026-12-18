@@ -1,11 +1,19 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 451
-- Updated At (UTC): 2026-12-18T22:17:10Z
+- Handoff Sequence: 452
+- Updated At (UTC): 2026-12-18T22:37:18Z
 - Source Branch: staging
-- Source Commit: cbcbb2e4b836ea4e5b33215b51f933db7aad1eb7 (pre-handoff baseline)
+- Source Commit: 8cecf1ff4d4b0731ffd5cd2fcaf27060748d879a (pre-handoff baseline)
 
-## December 18 sun visor article: staged, production not approved
+## December 18 sun visor article and responsibility orbs: LIVE in production
+
+- Roman approved production in chat on 2026-12-18 for one bundled release. Live: https://romanbediner.com/blog/modular-architecture-vibe-coding/ (indexable, self-canonical, in hub, feed and sitemap) and the orb bullets on /about/ and /services/.
+- Production fast-forwarded f08ee1f -> ba65dd3, an isolated release commit built on prod (staging and prod diverged; staging was not promoted wholesale). Article HTML byte-identical to staging. Prod CI, Deploy Pages and Docs Sync SUCCESS on ba65dd3. Live checks: four images 200, four prompts, GA4 env production, closing heading one line at 1440 and 1024, about.css?v=20261218r15 served.
+- Staging PRs: #38 article (cbcbb2e), #39 heading fits one line (1299213, "What to remember next time you build with AI"), #40 orbs (d91c11f). #40 staging CI first failed only on an external Google Patents 503 in link validation; failed jobs re-run.
+- Local pre-push hook was skipped with Roman's approval for these pushes: header/GA Playwright tests fail on the MacBook Air on unchanged staging too (Cloudflare insights host refused locally). Hosted CI is the gate.
+- Not done and not authorized: LinkedIn companion post, scheduling, Search Console indexing request.
+
+## December 18 sun visor article: staged (superseded above)
 
 - Don't Weld the Sun Visor to the Car (`/blog/modular-architecture-vibe-coding/`) imported from Roman's Dec 18 handoff ZIP (revision 26, SHA256SUMS all OK) through the native generator. PR #38 merged to staging as cbcbb2e: one article, hub card, feed item, sitemap entry, five images.
 - Staging JSON is `ready` with date 2026-12-18 for the preview. Set the real publication date at production release.
