@@ -2,6 +2,8 @@
 
 ## Blog and weekly editorial workflow
 
+The embedded release calculator sums standard uncached Haiku 5.5 usage across qualifying requests. The 100,000 input token threshold applies to each request, including cache reads and writes. Only runner minutes have field limits.
+
 In `/blog/who-checked-your-code/`, the CI/CD audit prompt starts collapsed in a native disclosure. The article loads `scripts/runtime/cicd-audit-copy.js` to copy the displayed text verbatim, including the final newline. Readers can select the text manually when clipboard access is unavailable.
 
 The approved November 30 revenue-operations article lives at `/blog/customer-paid-crm/`. Its fictional customer distinguishes customer payments, bank settlement, onboarding and recurring MRR/ARR. The source diagram is preserved byte-for-byte from the approved Library SVG; the article embeds an accessible rendering and uses the existing fullscreen viewer, closing invitation and separate source/community sections.
