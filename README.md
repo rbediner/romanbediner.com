@@ -2,6 +2,8 @@
 
 ## Blog and weekly editorial workflow
 
+In `/blog/who-checked-your-code/`, the CI/CD audit prompt starts collapsed in a native disclosure. The article loads `scripts/runtime/cicd-audit-copy.js` to copy the displayed text verbatim, including the final newline. Readers can select the text manually when clipboard access is unavailable.
+
 November18 review candidate: `/blog/who-owns-ai-work/` connects AI tools to accountable cross-functional workflow ownership. Its proposal example is explicitly illustrative, not a client result. Status remains ready for staging review, not production-approved. The owner-requested latest-page conversion example uses the established blue article-close surface with Talk to me first, Agentic Society second, and independent research separated from affiliate community resources. Optional plain-text `byline`, `authorJobTitle` and `authorBio` metadata customize only opted-in articles; omitted fields preserve prior pages byte-for-byte. Rollout to older articles requires owner approval.
 
 The Sunset Grove article includes a development preview of Maya’s PULSE dashboard, packaged under `/embeds/`. Its sandboxed iframe has no authentication, chat service or agency backend connection. Reader-selected scenarios and workload values change sample activity only. The embed supports pause/resume, keyboard inspection, reduced-motion startup and a full-window reading option. The artifact builder includes this route; `QA/tests/playwright/pulse.spec.js` covers the interaction and privacy contract. Production remains subject to exact-version owner approval.
