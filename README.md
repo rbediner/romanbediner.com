@@ -2,6 +2,8 @@
 
 ## Blog and weekly editorial workflow
 
+In `/blog/who-checked-your-code/`, the CI/CD audit prompt starts collapsed in a native disclosure. The article loads `scripts/runtime/cicd-audit-copy.js` to copy the displayed text verbatim, including the final newline. Readers can select the text manually when clipboard access is unavailable.
+
 The approved November 30 revenue-operations article lives at `/blog/customer-paid-crm/`. Its fictional customer distinguishes customer payments, bank settlement, onboarding and recurring MRR/ARR. The source diagram is preserved byte-for-byte from the approved Library SVG; the article embeds an accessible rendering and uses the existing fullscreen viewer, closing invitation and separate source/community sections.
 
 November 4: Roman approved Make judgment reusable revision 5 for production after its staged council and voice review. The release isolates the approved article, diagram, hub, RSS/sitemap, metadata and focused QA from unrelated staging publication-control maintenance. The article and artwork bytes match reviewed source69070eab7b047acbe65646cec04014810bb45da7; the production candidate receives its own exact-source CI and preview verification. Weekly production remains manual after owner review.
