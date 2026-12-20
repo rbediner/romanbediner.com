@@ -1,4 +1,5 @@
 [
+  "blog/who-checked-your-code/index.html",
   "blog/modular-architecture-vibe-coding/index.html",
   "blog/claude-ai-champions-training/index.html",
   "blog/claude-ai-enablement-small-company/index.html",

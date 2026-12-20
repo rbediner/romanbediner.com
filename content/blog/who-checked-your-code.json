@@ -1,0 +1,90 @@
+{
+  "slug": "who-checked-your-code",
+  "title": "Who Checked Your Code? GitHub Actions vs. an AI Reviewer With a Receipt",
+  "seoTitle": "Who Checked Your Code? GitHub Actions vs. an AI Reviewer With a Receipt",
+  "displayTitle": "Who Checked Your Code?",
+  "cardTitle": "Who Checked Your Code?",
+  "subtitle": "GitHub Actions vs. an AI Reviewer With a Receipt",
+  "deck": "Jarvis, part two: how I check a modular app before it ships.",
+  "description": "Follow one Jarvis change from pull request to release. Compare GitHub Actions and independent AI review, estimate costs and check your own repo with a prompt.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT",
+  "status": "ready",
+  "date": "2026-12-20",
+  "updated": "2026-12-20",
+  "topics": [
+    "GitHub Actions",
+    "AI code review",
+    "CI/CD",
+    "software testing"
+  ],
+  "image": "/assets/og-logo/og-final.png",
+  "imageAlt": "Roman Bediner",
+  "toc": [
+    [
+      "github-actions",
+      "What GitHub does when you open a PR"
+    ],
+    [
+      "two-routes",
+      "One Jarvis change, two ways to check it"
+    ],
+    [
+      "hybrid",
+      "The hybrid I’d use"
+    ],
+    [
+      "costs",
+      "What costs money, and what costs your afternoon"
+    ],
+    [
+      "prompt",
+      "Copy this prompt and find out what your repo does"
+    ],
+    [
+      "tomorrow",
+      "Before Jarvis briefs you tomorrow"
+    ],
+    [
+      "conversation-starters",
+      "Three questions to take to your team"
+    ],
+    [
+      "next-step",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Sources and further reading"
+    ],
+    [
+      "agentic-society-resources",
+      "Agentic Society resources"
+    ],
+    [
+      "related-guides",
+      "Related guides"
+    ]
+  ],
+  "diagrams": {
+    "jarvis-release-workflow": {
+      "label": "One Jarvis change, two test routes: hosted checks and an independent reviewer with the same test, both ending at the release gate",
+      "caption": "One Jarvis change, two test routes: hosted checks and an independent reviewer with the same test, both ending at the release gate.",
+      "eyebrow": "Two routes"
+    },
+    "jarvis-release-receipt": {
+      "label": "Illustrative receipt: version B’s test message has the correct join link, but the receipt does not cover version C",
+      "caption": "Illustrative receipt: version B’s test message has the correct join link, but the receipt does not cover version C.",
+      "eyebrow": "Review receipt"
+    },
+    "release-cost": {
+      "label": "Illustrative cost: 12 cents hosted or 3.6 cents hybrid before external costs",
+      "caption": "Illustrative cost: 12 cents hosted or 3.6 cents hybrid before external costs.",
+      "eyebrow": "Cost example"
+    }
+  },
+  "byline": "AI Enablement",
+  "authorJobTitle": "AI Enablement",
+  "authorBio": "Roman Bediner helps small companies put AI to work through hands-on workshops, fractional enablement, and implementation.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}
