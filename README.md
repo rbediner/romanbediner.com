@@ -2,6 +2,8 @@
 
 ## Blog and weekly editorial workflow
 
+The embedded release calculator sums standard uncached Haiku 5.5 usage across qualifying requests. The 100,000 input token threshold applies to each request, including cache reads and writes. Only runner minutes have field limits.
+
 In `/blog/who-checked-your-code/`, the CI/CD audit prompt starts collapsed in a native disclosure. The article loads `scripts/runtime/cicd-audit-copy.js` to copy the displayed text verbatim, including the final newline. Readers can select the text manually when clipboard access is unavailable.
 
 November18 review candidate: `/blog/who-owns-ai-work/` connects AI tools to accountable cross-functional workflow ownership. Its proposal example is explicitly illustrative, not a client result. Status remains ready for staging review, not production-approved. The owner-requested latest-page conversion example uses the established blue article-close surface with Talk to me first, Agentic Society second, and independent research separated from affiliate community resources. Optional plain-text `byline`, `authorJobTitle` and `authorBio` metadata customize only opted-in articles; omitted fields preserve prior pages byte-for-byte. Rollout to older articles requires owner approval.
