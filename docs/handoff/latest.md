@@ -1,9 +1,14 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 452
-- Updated At (UTC): 2026-12-18T22:37:18Z
-- Source Branch: staging
-- Source Commit: 8cecf1ff4d4b0731ffd5cd2fcaf27060748d879a (pre-handoff baseline)
+- Handoff Sequence: 453
+- Updated At (UTC): 2026-12-20T21:14:42Z
+- Source Branch: codex/calculator-totals
+- Source Commit: a07200a782cd78474d43d944b32c74d2f5705b7e (pre-handoff baseline)
+
+## December 20 release calculator correction for staging only
+
+- The calculator in Who Checked Your Code? sums standard uncached usage across eligible requests. With five retained minutes and 160,000 input plus 8,000 output tokens, the estimate is $0.020 API and $0.050 total.
+- Eight focused regression cases, the local article iframe at 1440, 768 and 390 pixels, independent review and the full pre-push gate passed on a07200a. Confirm the staging merge and preview in Actions. No production promotion authorized.
 
 ## December 18 sun visor article and responsibility orbs: LIVE in production
 
