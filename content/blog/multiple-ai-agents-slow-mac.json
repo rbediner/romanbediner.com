@@ -1,12 +1,12 @@
 {
   "slug": "multiple-ai-agents-slow-mac",
   "title": "Your Mac Isn’t Necessarily Slow. Your AI Tools Are Fighting Over It.",
-  "seoTitle": "Mac Slow With AI Tools? Why It Happens and How to Fix It",
+  "seoTitle": "Mac Slow With AI Tools? The Fix, Step by Step",
   "displayTitle": "Your Mac Isn’t Necessarily Slow",
   "cardTitle": "Your Mac Isn’t Necessarily Slow",
   "subtitle": "Your AI tools are fighting over it",
-  "deck": "I had 20 AI sessions and one tired MacBook Air. Here’s how to see what’s slowing yours down, and two prompts that help you sort it out.",
-  "description": "Is Claude Code, Codex or Cursor slowing down your Mac? See what’s using it in two minutes, how many AI sessions to run, and copy two free prompts.",
+  "deck": "The problem: 20 AI sessions, one MacBook Air and six updates stuck in line. Here’s the fix, step by step, and two prompts so you can do it too.",
+  "description": "Are Claude Code, Codex or Cursor slowing down your Mac? Watch six updates stop waiting for each other, then copy the steps and two free prompts.",
   "category": "AI enablement",
   "eyebrow": "AI ENABLEMENT",
   "status": "ready",
@@ -24,27 +24,15 @@
   "toc": [
     [
       "the-fight",
-      "Why do AI tools make your computer slow?"
-    ],
-    [
-      "check-your-mac",
-      "How to see what’s slowing down your Mac"
-    ],
-    [
-      "how-many-sessions",
-      "How many AI sessions can you run at once?"
-    ],
-    [
-      "the-question",
-      "The one question that showed us what could move"
-    ],
-    [
-      "prompt",
-      "Two prompts that check your computer for you"
+      "Why everything got stuck"
     ],
     [
       "six-releases",
-      "Watch the plan: six updates that stop waiting for each other"
+      "The fix: six updates that stop waiting for each other"
+    ],
+    [
+      "the-question",
+      "How to do it: start with one question"
     ],
     [
       "best-trick",
@@ -52,7 +40,11 @@
     ],
     [
       "split-test",
-      "Then I split the slowest test"
+      "Three more ways to shorten the line"
+    ],
+    [
+      "prompt",
+      "Two prompts that set it up for you"
     ],
     [
       "went-wrong",
