@@ -1,7 +1,7 @@
 <p class="article-opening">My Mac was crawling. I had about 20 AI sessions building an app for me and six updates to get out the door.</p>
 <p>So I wondered what you’re probably wondering: do I need a faster computer?</p>
 <p>I didn’t. My AI tools were fighting over the one I had.</p>
-<p>I’m not a software engineer. I’m an AI enabler: I help people get real work out of AI, and part of that job is sorting out what happens when the tools get in each other’s way. This time it was my own desk. Here’s what I found, how to check yours in two minutes, and two prompts that do the looking for you.</p>
+<p>I’m not a software engineer. I’m an AI enabler for small to mid-size businesses. I help people get real work out of AI, and part of that job is sorting out what happens when the tools get in each other’s way. This time it was my own desk. Here’s what I found, how to check yours in two minutes, and two prompts that do the looking for you.</p>
 <p><strong>The short answer:</strong> AI tools slow down your computer when they start too many heavy jobs on it at the same time. Find the heavy jobs, let them take turns, and keep everything else moving. You may not need to close your AI sessions or buy a new Mac.</p>
 <section aria-labelledby="the-fight">
 <h2 id="the-fight">Why do AI tools make your computer slow?</h2>
@@ -218,7 +218,7 @@ Then wait for my yes.</code></pre>
 </section>
 <section class="article-close ui-surface ui-surface--editorial is-static" aria-labelledby="next-step">
 <h2 id="next-step">Explore working together</h2>
-<p>I’m an AI enabler. I sit down with you or your team, look at the real work, and set up your AI tools so they help each other instead of getting in the way. Bring me the thing that keeps getting stuck. In a hands-on AI enablement workshop, we’ll find what it’s really waiting for and write simple rules your people and your AI tools can both follow. <a href="/connect/">Tell me what’s stuck</a>.</p>
+<p>I’m an AI enabler for small to mid-size businesses. I sit down with you or your team, look at the real work, and set up your AI tools so they help each other instead of getting in the way. Bring me the thing that keeps getting stuck. In a hands-on AI enablement workshop, we’ll find what it’s really waiting for and write simple rules your people and your AI tools can both follow. <a href="/connect/">Tell me what’s stuck</a>.</p>
 {{cta:closing}}
 </section>
 <section class="article-sources" aria-labelledby="sources">
