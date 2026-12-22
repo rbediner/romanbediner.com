@@ -1,0 +1,53 @@
+{
+  "slug": "multiple-ai-agents-slow-mac",
+  "title": "Your Mac Isn’t Necessarily Slow. Your AI Tools Are Fighting Over It.",
+  "seoTitle": "Multiple AI Agents Slowing Down Your Mac? What to Check",
+  "displayTitle": "Your Mac Isn’t Necessarily Slow",
+  "cardTitle": "Your Mac Isn’t Necessarily Slow",
+  "subtitle": "Your AI tools are fighting over it",
+  "deck": "What I found when my AI sessions choked one MacBook, the rules I set, and a prompt to check your own computer.",
+  "description": "Several AI coding tools can choke one computer. See what I measured, the six rules I set, and copy a prompt that finds what is slowing down yours.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT",
+  "status": "ready",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "topics": [
+    "multiple AI agents",
+    "Claude Code",
+    "Codex",
+    "slow Mac",
+    "AI enablement"
+  ],
+  "image": "/assets/blog/multiple-ai-agents-slow-mac-social.png",
+  "imageAlt": "Your Mac isn’t necessarily slow. Ten processor cores with up to 70 jobs asking for a turn.",
+  "toc": [
+    ["what-was-running", "Why several AI agents slow down one Mac"],
+    ["faster-mac", "What a faster Mac wouldn’t have fixed"],
+    ["the-rules", "The rules I gave my AI tools"],
+    ["the-result", "What happened to my slowest job"],
+    ["prompt", "Copy this prompt and check your own computer"],
+    ["monday", "Before you price a new Mac"],
+    ["conversation-starters", "Three questions to take to your team"],
+    ["next-step", "Explore working together"],
+    ["sources", "Sources and further reading"],
+    ["agentic-society-resources", "Agentic Society resources"],
+    ["related-articles", "Related articles from my site"]
+  ],
+  "diagrams": {
+    "mac-load-queue": {
+      "label": "Ten processor cores drawn as ten filled squares, and 60 more jobs waiting, for a load of 70",
+      "caption": "The high reading that day: a load of 70 on ten cores. The low reading was 57.",
+      "eyebrow": "The line"
+    },
+    "mac-test-time": {
+      "label": "The same set of tests: 38 to 48 minutes as one run, then 20.7, 16.6 and 12.7 minutes in four parts",
+      "caption": "The three split runs happened while other work kept the Mac busy, at a load of 25 to 60.",
+      "eyebrow": "The result"
+    }
+  },
+  "byline": "AI Enablement",
+  "authorJobTitle": "AI Enablement",
+  "authorBio": "Roman Bediner helps small companies put AI to work through hands-on workshops, fractional enablement, and implementation.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}

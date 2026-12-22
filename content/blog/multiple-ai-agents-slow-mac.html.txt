@@ -1,0 +1,174 @@
+<p class="article-opening">My MacBook can work on about ten things at once. The day I finally checked, 57 to 70 were asking for a turn.</p>
+<p>I run AI tools all day, mostly Claude Code and Codex. The afternoon I wrote this, my sidebar had 21 sessions open. When I took that reading, eight of them and their helpers were working on this one Mac, and a release check running beside them crawled.</p>
+<p>I’m not a software engineer, but I’ve run enough operations to recognize the problem once I saw the numbers. Every one of them was doing what I asked. Nobody had told them they were sharing a computer.</p>
+<p><strong>I didn’t buy anything. I gave my AI tools rules for sharing one machine</strong>, and split up my slowest job. That job used to take 38 to 48 minutes. Split up, it took 20.7, then 16.6, then 12.7. Below is what I found, the rules I use now, and a prompt that checks your computer the same way.</p>
+<section aria-labelledby="what-was-running">
+<h2 id="what-was-running">Why several AI agents slow down one Mac</h2>
+<p>Think of the processor as a stove. Mine has ten burners, called cores. The number of jobs cooking or waiting for a burner is called the <strong>load</strong>. A load of ten on ten burners is a busy kitchen. Mine read 57 to 70.</p>
+{{diagram:mac-load-queue}}
+<p>Here’s what was running. Those eight sessions and the helpers they started had about 14 test runs going at the same time. A test run is the automatic check that software still works after a change, and it can keep a computer busy for many minutes. One is fine. Fourteen is a line out the door. If you don’t build software, your version might be a few video exports or one enormous file.</p>
+<p>Load isn’t a perfect number. <a href="https://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html">Performance engineer Brendan Gregg explains why</a>: a load above your core count means you might have a problem, and it depends on the work. Roughly six to seven times the core count was enough for me to go and look.</p>
+</section>
+<section aria-labelledby="faster-mac">
+<h2 id="faster-mac">What a faster Mac wouldn’t have fixed</h2>
+<p>More burners would have helped with the line. They wouldn’t have fixed what I found next.</p>
+<ul>
+<li><strong>A pot nobody was watching.</strong> A background add-on was using more than two of my ten cores. After a restart it used 0.5 to 0.7 of one.</li>
+<li><strong>Long checks that never had a chance.</strong> Four times, the long final check before a software release was stopped or failed over a problem in a file. A check of a few seconds would have caught it. A faster Mac gets you to the same bad file sooner.</li>
+<li><strong>Waiting out of habit.</strong> One release waited for the release before it. Reviewers waited for tests, when all they had to do was read.</li>
+</ul>
+<p>I’ve seen the same thing in teams. You add people, everybody’s busy, and the work gets slower because nobody decided what goes first. Adding AI sessions is a lot like hiring. Somebody still has to run the kitchen.</p>
+</section>
+<section aria-labelledby="the-rules">
+<h2 id="the-rules">The rules I gave my AI tools</h2>
+<ol>
+<li><strong>Three heavy jobs at a time.</strong> A full test run, a release check or a video render is heavy. The most urgent goes first. Everyone else writes, reads or runs one small check.</li>
+<li><strong>Seconds before minutes.</strong> Run every quick check, fix what it finds, then start the long one.</li>
+<li><strong>One long run, not one per version.</strong> If the newer version already includes today’s changes, test only the newer one.</li>
+<li><strong>Keep working while it runs.</strong> Reviewers read. The next release gets finished. Neither needs much of a burner.</li>
+<li><strong>Send big orders out.</strong> A cloud session runs on somebody else’s computer. <a href="https://code.claude.com/docs/en/claude-code-on-the-web">Claude Code’s cloud sessions</a> keep going after you close the laptop, though they still count toward your plan’s usage limits.</li>
+<li><strong>Match the model to the job.</strong> The expensive AI model makes the judgment calls. Test runs, searches and simple edits go to the cheapest one that can do them. This one just saves money.</li>
+</ol>
+<p>These only work if they’re written where the tools will read them. Claude Code reads a file called <a href="https://code.claude.com/docs/en/memory">CLAUDE.md</a> at the start of a session. Codex reads <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">AGENTS.md</a>. If the rule only lives in one chat, the next session starts another 40-minute job.</p>
+</section>
+<section aria-labelledby="the-result">
+<h2 id="the-result">What happened to my slowest job</h2>
+<p>My slowest job was one long line of about 6,100 tests. We cut it into four parts that run side by side. The four parts count as one heavy job, and they work best when the other heavy jobs are out of the way. Mine weren’t always.</p>
+{{diagram:mac-test-time}}
+<p>Splitting a test run is a good way to fool yourself. If one part quietly dies, you get a fast green result that checked less. So we compared the parts with the single run by name: the same 6,117 tests. A part that’s missing or empty counts as a failure. The last run had grown to 6,129.</p>
+<p>That last run also caught a real fault about 25 minutes before the long version would have reached it. I’ll take that over the saved minutes.</p>
+<p><strong>What this doesn’t prove:</strong> it’s one computer on one day, and other work was running the whole time. The split is the main change behind the shorter time, but the same four parts took anywhere from 20.7 to 12.7 minutes, so I can’t credit it with every minute. I didn’t measure the other rules one by one. Your numbers will be different, which is why the prompt measures yours first.</p>
+</section>
+<section aria-labelledby="prompt">
+<h2 id="prompt">Copy this prompt and check your own computer</h2>
+<p>Paste it into Claude Code, Codex, Cursor or another AI tool that can run commands on your computer. A regular chat window can’t see your machine. You don’t need to understand the commands. The first steps only look, then it tells you what it found and asks before it changes anything. The program names and numbers it reads go to the AI tool you use.</p>
+<div class="blog-faq">
+<details data-copy-prompt>
+<summary>The full prompt: find out what’s slowing my computer</summary>
+<button type="button" class="resource-primary-cta" hidden>Copy prompt</button>
+<span role="status"></span>
+<pre tabindex="0" aria-label="Prompt that checks what is slowing your computer" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>I run several AI tools on this computer at the same time and it gets slow. Find out why, tell me in plain words, and help me set rules so the tools stop competing. Follow the five steps in order.
+
+GROUND RULES
+- Read only until I say yes to a specific change. Never use administrator or sudo rights.
+- Never invent a number. If a command fails, say so and use the closest one that works.
+- Show me program names and numbers. Leave out file paths, user names, passwords and keys.
+- Explain each technical word in one short sentence the first time you use it.
+
+STEP 1. MEASURE
+Start nothing heavy. Find out which system this is and run the matching commands.
+
+macOS:
+sysctl -n hw.ncpu hw.memsize
+uptime
+sysctl vm.swapusage
+sysctl -n kern.memorystatus_vm_pressure_level   (1 is normal, 2 is a warning, 4 is critical)
+ps -Ao pid,pcpu,pmem,etime,time,ucomm -r | head -11
+ps -Ao pid,pcpu,pmem,etime,time,ucomm -m | head -11
+
+Linux:
+nproc
+free -h
+uptime
+ps -eo pid,pcpu,pmem,etime,time,comm --sort=-pcpu | head -11
+ps -eo pid,pcpu,pmem,etime,time,comm --sort=-pmem | head -11
+top -b -n 2 -d 2 | awk '/^top -/{n++} n==2' | head -20
+(On Linux, pcpu is an average since the program started. For use right now, read the list from top. Linux load can also count jobs waiting for the disk.)
+
+macOS and Linux, to find heavy jobs that are running now:
+ps -Ao pid,ppid,etime,command | awk '!/awk/ &amp;&amp; match($0,/pytest|unittest|jest|vitest|playwright|gradle|xcodebuild|cargo|ffmpeg|webpack|docker build|npm (test|install|ci)/){print $1,$2,$3,substr($0,RSTART,RLENGTH)}'
+
+Windows PowerShell:
+(Get-CimInstance Win32_ComputerSystem).NumberOfLogicalProcessors
+Get-CimInstance Win32_OperatingSystem | Select-Object TotalVisibleMemorySize,FreePhysicalMemory
+Get-CimInstance Win32_PageFileUsage | Select-Object CurrentUsage,PeakUsage
+(Get-Counter '\Processor(_Total)\% Processor Time' -SampleInterval 2 -MaxSamples 3).CounterSamples.CookedValue
+Get-Process | Sort-Object CPU -Descending | Select-Object -First 10 Id,ProcessName,CPU,WorkingSet,StartTime
+(Memory totals are in KB, page file use in MB. CPU in the last line is total seconds since the program started, not its use right now.)
+
+In the program lists, ELAPSED is how long a program has been open and TIME is how much processor time it has used in total. One heavy job often shows up as several processes: follow the parent numbers (the second column) up to the top one, and count jobs, not processes. If you cannot tell who started a job, treat it as another session's.
+Keep all the numbers in this chat under the heading BASELINE. Do not write a file.
+
+STEP 2. REPORT
+Answer these four questions, with the numbers:
+1. Are jobs waiting in line? On macOS and Linux, compare the load (jobs running or waiting) with the number of processor cores. Well above the cores usually means a line. On Windows, use processor use that stays above about 85 percent.
+2. Is memory a problem? Judge by memory pressure and swap (disk used as slow extra memory), not by free memory alone.
+3. Which heavy jobs are running at the same time, and which of them could wait?
+4. Is there a passenger: a program that has used a lot of processor for a long time and that I may have forgotten?
+
+STEP 3. ASK
+List at most five things worth changing, the biggest first. For each one: the name, the number, what it seems to be, and your suggestion. Then wait for my answer.
+Never suggest stopping parts of the operating system. If another AI session started a job, do not stop it. Tell me, so I can ask that session to wait.
+
+STEP 4. SET THE RULES
+Show me the block below with the number of heavy jobs fitted to this computer. As a starting point: three for about 10 cores, two for 4 to 8, one for fewer, and one less if memory is short. Ask me whether it belongs in this project's instruction file (CLAUDE.md or AGENTS.md) or in the one for all my projects. Keep everything that is already in the file. Write only after I say yes.
+
+## Sharing this computer with other AI sessions
+- Before heavy work, compare the load with the number of cores. If jobs are already waiting, do light work first.
+- Heavy work means a full test run, a build, a release check or a video render. At most three at once on this computer (that suits about 10 cores; use two for 4 to 8, one for fewer), the most urgent first.
+- Run the quick checks first and fix what they find. Then start the long run.
+- Start one long run for the newest version, not one for every version.
+- Write, read and review while a long run is going.
+- Send heavy work that stands on its own to a cloud session when one is available.
+- If you split a slow test run into parts, count all the parts as one heavy job, and use fewer parts when cores or memory are short. Prove that the parts run exactly the same tests by name. A missing or empty part is a failure.
+- Stop only what you started. Tell me about anything else.
+
+STEP 5. CHECK
+Wait five minutes after the changes, then measure again with the same commands while similar work is running. Take the first load number three times, one minute apart. Show me a before and after table. If nothing improved, say so and tell me what you would look at next.</code></pre>
+</details>
+<details data-copy-prompt>
+<summary>Just the rules: paste into CLAUDE.md or AGENTS.md</summary>
+<button type="button" class="resource-primary-cta" hidden>Copy rules</button>
+<span role="status"></span>
+<pre tabindex="0" aria-label="Rules for sharing one computer between AI sessions" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>## Sharing this computer with other AI sessions
+- Before heavy work, compare the load with the number of cores. If jobs are already waiting, do light work first.
+- Heavy work means a full test run, a build, a release check or a video render. At most three at once on this computer (that suits about 10 cores; use two for 4 to 8, one for fewer), the most urgent first.
+- Run the quick checks first and fix what they find. Then start the long run.
+- Start one long run for the newest version, not one for every version.
+- Write, read and review while a long run is going.
+- Send heavy work that stands on its own to a cloud session when one is available.
+- If you split a slow test run into parts, count all the parts as one heavy job, and use fewer parts when cores or memory are short. Prove that the parts run exactly the same tests by name. A missing or empty part is a failure.
+- Stop only what you started. Tell me about anything else.</code></pre>
+</details>
+</div>
+<script src="/scripts/runtime/prompt-copy.js" defer></script>
+<p>The Mac commands ran fine on mine. The Windows and Linux commands are standard ones, but I haven’t run them, so the prompt tells the AI to say so if one fails. Before you say yes to a change, ask it what will change, what could go wrong and how to undo it.</p>
+<p>Rather look yourself? On a Mac, open <a href="https://support.apple.com/guide/activity-monitor/view-information-about-mac-processes-actmntr1001/mac">Activity Monitor</a> and click the % CPU column. Then check <a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-memory-actmntr34865/mac">memory pressure</a>. If that graph is red, Apple’s answer is more memory, and these rules won’t replace it.</p>
+</section>
+<section aria-labelledby="monday">
+<h2 id="monday">Before you price a new Mac</h2>
+<p>Run the prompt on your busiest day, not on a quiet morning. Look for two things: jobs waiting in line, and a pot nobody’s watching. Put your limit in the file and check again a week later.</p>
+<p>You may still need the bigger computer. At least you’ll know you’re buying it for the work, not for the line.</p>
+</section>
+<section aria-labelledby="conversation-starters">
+<h2 id="conversation-starters">Three questions to take to your team</h2>
+<ul>
+<li>How many AI sessions do we have running right now, and who knows what each one is doing?</li>
+<li>When two of them need the same computer, who goes first?</li>
+<li>Which long job do we keep starting before anyone runs the ten-second check?</li>
+</ul>
+</section>
+<section class="article-close ui-surface ui-surface--editorial is-static" aria-labelledby="next-step">
+<h2 id="next-step">Explore working together</h2>
+<p>If your team keeps adding AI tools and the work isn’t getting faster, bring me one busy day. In a hands-on AI enablement workshop, we’ll look at what’s running, decide what goes first, and write the rules your people and your AI tools both follow. <a href="/connect/">Talk with me about your team</a>.</p>
+{{cta:closing}}
+</section>
+<section class="article-sources" aria-labelledby="sources">
+<h2 id="sources">Sources and further reading</h2>
+<p><strong>My numbers:</strong> measured December 22, 2026 on one MacBook with 10 processor cores and 16 GB of memory.</p>
+<p><strong>Reading the numbers:</strong> <a href="https://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html">Brendan Gregg, <em>Linux Load Averages: Solving the Mystery</em></a>, <a href="https://support.apple.com/guide/activity-monitor/view-information-about-mac-processes-actmntr1001/mac">Apple on viewing Mac processes</a>, and <a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-memory-actmntr34865/mac">Apple on memory pressure</a>.</p>
+<p><strong>Setting the rules:</strong> <a href="https://code.claude.com/docs/en/memory">Claude Code on CLAUDE.md</a>, <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">Codex on AGENTS.md</a>, and <a href="https://code.claude.com/docs/en/claude-code-on-the-web">Claude Code in the cloud</a>.</p>
+<p><strong>Splitting a test run:</strong> <a href="https://pytest-xdist.readthedocs.io/en/stable/distribution.html">pytest-xdist on running tests across several cores</a>, one common way to do it in Python.</p>
+</section>
+<section class="article-sources" aria-labelledby="agentic-society-resources">
+<h2 id="agentic-society-resources">Agentic Society resources</h2>
+<p>I’m a fractional COO at Agentic Society. If you want to see how a team gives several agents separate jobs, start with the <a href="https://agenticsociety.com/resources/slack-agent-guide?ref=roman-967464" rel="sponsored noopener">Slack Agent Fleet guide</a>. For live AI training, check the <a href="https://agenticsociety.com/webinars?ref=roman-967464" rel="sponsored noopener">webinars page</a>.</p>
+</section>
+<section class="article-sources" aria-labelledby="related-articles">
+<h2 id="related-articles">Related articles from my site</h2>
+<ul>
+<li><a href="/blog/managing-multiple-ai-assistants/">Managing Multiple AI Agents</a>: decide what deserves a ping and what can wait.</li>
+<li><a href="/blog/who-checked-your-code/">Who Checked Your Code?</a>: stop paying for the same test twice.</li>
+<li><a href="/blog/what-ai-spend-buys/">What Did Your AI Spend Actually Buy?</a>: decide where the expensive model earns its cost.</li>
+</ul>
+</section>

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Multiple AI Agents Slowing Down Your Mac? What to Check</title><meta name="description" content="Several AI coding tools can choke one computer. See what I measured, the six rules I set, and copy a prompt that finds what is slowing down yours." />
+<link rel="canonical" href="https://romanbediner.com/blog/multiple-ai-agents-slow-mac/" />
+<meta property="og:locale" content="en_US" /><meta property="og:site_name" content="Roman Bediner" />
+<meta property="og:type" content="article" /><meta property="og:url" content="https://romanbediner.com/blog/multiple-ai-agents-slow-mac/" />
+<meta property="og:title" content="Multiple AI Agents Slowing Down Your Mac? What to Check" /><meta property="og:description" content="Several AI coding tools can choke one computer. See what I measured, the six rules I set, and copy a prompt that finds what is slowing down yours." />
+<meta property="og:image" content="https://romanbediner.com/assets/blog/multiple-ai-agents-slow-mac-social.png" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /><meta property="og:image:type" content="image/png" /><meta property="og:image:alt" content="Your Mac isn’t necessarily slow. Ten processor cores with up to 70 jobs asking for a turn." />
+<meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="Multiple AI Agents Slowing Down Your Mac? What to Check" /><meta name="twitter:description" content="Several AI coding tools can choke one computer. See what I measured, the six rules I set, and copy a prompt that finds what is slowing down yours." /><meta name="twitter:image" content="https://romanbediner.com/assets/blog/multiple-ai-agents-slow-mac-social.png" /><meta name="twitter:image:alt" content="Your Mac isn’t necessarily slow. Ten processor cores with up to 70 jobs asking for a turn." />
+<meta property="article:published_time" content="2026-12-22T12:00:00Z" /><meta property="article:modified_time" content="2026-12-22T12:00:00Z" /><meta name="author" content="Roman Bediner" />
+<!-- CSP architecture: external runtime only; no inline executable scripts. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://www.googletagmanager.com; script-src 'self' https://cdn.jsdelivr.net https://cdn.quilljs.com https://www.emailjs.com https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.quilljs.com; font-src 'self' data:; connect-src 'self' https://api.emailjs.com https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com https://stats.g.doubleclick.net https://cloudflareinsights.com https://www.google.com;">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png" /><link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" /><link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
+<link rel="stylesheet" href="/styles/site.css?v=20260720r5" /><link rel="stylesheet" href="/styles/resources.css?v=20260720r19" /><link rel="stylesheet" href="/styles/blog.css?v=20261027a" />
+<link rel="alternate" type="application/rss+xml" title="Roman Bediner Blog" href="/blog/feed.xml" />
+<meta name="ga4-measurement-id" content="G-DVHD0KL633" /><script src="/scripts/runtime/ga4-bootstrap.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://romanbediner.com/blog/multiple-ai-agents-slow-mac/#article","headline":"Your Mac Isn’t Necessarily Slow. Your AI Tools Are Fighting Over It.","description":"Several AI coding tools can choke one computer. See what I measured, the six rules I set, and copy a prompt that finds what is slowing down yours.","datePublished":"2026-12-22T12:00:00Z","dateModified":"2026-12-22T12:00:00Z","image":"https://romanbediner.com/assets/blog/multiple-ai-agents-slow-mac-social.png","mainEntityOfPage":"https://romanbediner.com/blog/multiple-ai-agents-slow-mac/","author":{"@type":"Person","name":"Roman Bediner","url":"https://romanbediner.com/about/","jobTitle":"AI Enablement"},"publisher":{"@type":"Organization","name":"Bediner Advisory LLC","url":"https://romanbediner.com"},"articleSection":"AI enablement","inLanguage":"en-US","isAccessibleForFree":true,"keywords":"multiple AI agents, Claude Code, Codex, slow Mac, AI enablement","about":[{"@type":"Thing","name":"multiple AI agents"},{"@type":"Thing","name":"Claude Code"},{"@type":"Thing","name":"Codex"},{"@type":"Thing","name":"slow Mac"},{"@type":"Thing","name":"AI enablement"}],"isPartOf":{"@type":"Blog","@id":"https://romanbediner.com/blog/#blog","url":"https://romanbediner.com/blog/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Blog","item":"https://romanbediner.com/blog/"},{"@type":"ListItem","position":2,"name":"Your Mac Isn’t Necessarily Slow. Your AI Tools Are Fighting Over It.","item":"https://romanbediner.com/blog/multiple-ai-agents-slow-mac/"}]}]}</script>
+</head><body class="blog-page"><a class="blog-skip" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Roman Bediner home">
+        <img src="/assets/logo/mainlogo-blue-white.jpg" alt="Roman Bediner logo" class="brand-logo" />
+        <span class="brand-name">Roman Bediner</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary"></nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span>Menu</span>
+      </button>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation"></nav>
+    </div>
+  </header>
+<main id="main" class="page-main resources-main resource-fleet-main blog-main blog-article">
+<p class="resources-label">AI ENABLEMENT</p><h1>Your Mac Isn’t Necessarily Slow</h1><p class="fleet-title-deck">Your AI tools are fighting over it</p><div class="section-accent" aria-hidden="true"></div><section class="resources-family-intro" aria-label="Article introduction"><div class="shelf-callout resource-family-callout"><div class="shelf-border" aria-hidden="true"></div><div class="shelf-content"><p class="resource-family-copy">What I found when my AI sessions choked one MacBook, the rules I set, and a prompt to check your own computer.</p></div></div></section><div class="blog-pills"><span class="resource-meta">AI enablement</span></div><div class="article-byline"><img src="/assets/images/website-photo.jpg" width="72" height="96" alt="Roman Bediner" /><div><a class="resource-text-cta" href="/about/">Roman Bediner</a><span>AI Enablement</span><span><time datetime="2026-12-22">December 22, 2026</time> · 12 min read</span></div></div>
+<details class="blog-contents"><summary>In this article</summary><nav class="fleet-section-nav" data-section-nav aria-label="In this article"><a href="#what-was-running">Why several AI agents slow down one Mac</a><a href="#faster-mac">What a faster Mac wouldn’t have fixed</a><a href="#the-rules">The rules I gave my AI tools</a><a href="#the-result">What happened to my slowest job</a><a href="#prompt">Copy this prompt and check your own computer</a><a href="#monday">Before you price a new Mac</a><a href="#conversation-starters">Three questions to take to your team</a><a href="#next-step">Explore working together</a><a href="#sources">Sources and further reading</a><a href="#agentic-society-resources">Agentic Society resources</a><a href="#related-articles">Related articles from my site</a></nav></details>
+<article class="article-body"><p class="article-opening">My MacBook can work on about ten things at once. The day I finally checked, 57 to 70 were asking for a turn.</p>
+<p>I run AI tools all day, mostly Claude Code and Codex. The afternoon I wrote this, my sidebar had 21 sessions open. When I took that reading, eight of them and their helpers were working on this one Mac, and a release check running beside them crawled.</p>
+<p>I’m not a software engineer, but I’ve run enough operations to recognize the problem once I saw the numbers. Every one of them was doing what I asked. Nobody had told them they were sharing a computer.</p>
+<p><strong>I didn’t buy anything. I gave my AI tools rules for sharing one machine</strong>, and split up my slowest job. That job used to take 38 to 48 minutes. Split up, it took 20.7, then 16.6, then 12.7. Below is what I found, the rules I use now, and a prompt that checks your computer the same way.</p>
+<section aria-labelledby="what-was-running">
+<h2 id="what-was-running">Why several AI agents slow down one Mac</h2>
+<p>Think of the processor as a stove. Mine has ten burners, called cores. The number of jobs cooking or waiting for a burner is called the <strong>load</strong>. A load of ten on ten burners is a busy kitchen. Mine read 57 to 70.</p>
+<figure class="blog-diagram"><div class="blog-diagram-top"><span class="section-eyebrow">The line</span><button type="button" class="resource-primary-cta diagram-expand" data-expand-diagram data-diagram-src="/assets/blog/mac-load-queue.svg" aria-label="Expand to full screen: Ten processor cores drawn as ten filled squares, and 60 more jobs waiting, for a load of 70">Expand to full screen <span aria-hidden="true">&rarr;</span></button></div><div class="blog-diagram-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 452" role="img" aria-label="Ten processor cores drawn as ten filled squares, and 60 more jobs waiting, for a load of 70"><title>Ten can work. The rest wait.</title><desc>One square is one job. Ten filled squares are jobs on the ten processor cores. Sixty outlined squares are jobs waiting, at the highest load read that day, 70.</desc><defs><pattern id="mac-load-queue-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EEF1E6" stroke-width="1"/></pattern></defs><rect x="1" y="1" width="638" height="450" rx="12" fill="#FCFBF3" stroke="#DCE3EA" stroke-width="1.4"/><rect x="2" y="2" width="636" height="448" rx="11" fill="url(#mac-load-queue-grid)"/><text x="28" y="54" class="diagram-serif" font-size="36" font-weight="600" text-anchor="start" fill="#16222E">Ten can work. The rest wait.</text><text x="28" y="92" class="diagram-sans" font-size="20" font-weight="600" text-anchor="start" fill="#104275">Working: 10 cores</text><rect x="28.0" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="87.3" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="146.6" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="205.9" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="265.2" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="324.5" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="383.8" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="443.1" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="502.4" y="108" width="46" height="24" rx="5" fill="#104275"/><rect x="561.7" y="108" width="46" height="24" rx="5" fill="#104275"/><text x="28" y="174" class="diagram-sans" font-size="20" font-weight="600" text-anchor="start" fill="#AB1D37">Waiting for a turn: up to 60 more jobs</text><rect x="28.0" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="87.3" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="146.6" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="205.9" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="265.2" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="324.5" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="383.8" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="443.1" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="502.4" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="561.7" y="190" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="28.0" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="87.3" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="146.6" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="205.9" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="265.2" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="324.5" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="383.8" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="443.1" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="502.4" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="561.7" y="224" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="28.0" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="87.3" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="146.6" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="205.9" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="265.2" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="324.5" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="383.8" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="443.1" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="502.4" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="561.7" y="258" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="28.0" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="87.3" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="146.6" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="205.9" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="265.2" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="324.5" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="383.8" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="443.1" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="502.4" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="561.7" y="292" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="28.0" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="87.3" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="146.6" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="205.9" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="265.2" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="324.5" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="383.8" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="443.1" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="502.4" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="561.7" y="326" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="28.0" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="87.3" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="146.6" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="205.9" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="265.2" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="324.5" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="383.8" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="443.1" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="502.4" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><rect x="561.7" y="360" width="46" height="24" rx="5" fill="#FFFFFF" stroke="#AB1D37" stroke-width="1.6"/><text x="28" y="426" class="diagram-sans" font-size="19" font-weight="500" text-anchor="start" fill="#5B6B7A">Load that day: 57 to 70. This shows the high reading.</text></svg>
+</div><figcaption>The high reading that day: a load of 70 on ten cores. The low reading was 57.</figcaption></figure>
+<p>Here’s what was running. Those eight sessions and the helpers they started had about 14 test runs going at the same time. A test run is the automatic check that software still works after a change, and it can keep a computer busy for many minutes. One is fine. Fourteen is a line out the door. If you don’t build software, your version might be a few video exports or one enormous file.</p>
+<p>Load isn’t a perfect number. <a href="https://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html">Performance engineer Brendan Gregg explains why</a>: a load above your core count means you might have a problem, and it depends on the work. Roughly six to seven times the core count was enough for me to go and look.</p>
+</section>
+<section aria-labelledby="faster-mac">
+<h2 id="faster-mac">What a faster Mac wouldn’t have fixed</h2>
+<p>More burners would have helped with the line. They wouldn’t have fixed what I found next.</p>
+<ul>
+<li><strong>A pot nobody was watching.</strong> A background add-on was using more than two of my ten cores. After a restart it used 0.5 to 0.7 of one.</li>
+<li><strong>Long checks that never had a chance.</strong> Four times, the long final check before a software release was stopped or failed over a problem in a file. A check of a few seconds would have caught it. A faster Mac gets you to the same bad file sooner.</li>
+<li><strong>Waiting out of habit.</strong> One release waited for the release before it. Reviewers waited for tests, when all they had to do was read.</li>
+</ul>
+<p>I’ve seen the same thing in teams. You add people, everybody’s busy, and the work gets slower because nobody decided what goes first. Adding AI sessions is a lot like hiring. Somebody still has to run the kitchen.</p>
+</section>
+<section aria-labelledby="the-rules">
+<h2 id="the-rules">The rules I gave my AI tools</h2>
+<ol>
+<li><strong>Three heavy jobs at a time.</strong> A full test run, a release check or a video render is heavy. The most urgent goes first. Everyone else writes, reads or runs one small check.</li>
+<li><strong>Seconds before minutes.</strong> Run every quick check, fix what it finds, then start the long one.</li>
+<li><strong>One long run, not one per version.</strong> If the newer version already includes today’s changes, test only the newer one.</li>
+<li><strong>Keep working while it runs.</strong> Reviewers read. The next release gets finished. Neither needs much of a burner.</li>
+<li><strong>Send big orders out.</strong> A cloud session runs on somebody else’s computer. <a href="https://code.claude.com/docs/en/claude-code-on-the-web">Claude Code’s cloud sessions</a> keep going after you close the laptop, though they still count toward your plan’s usage limits.</li>
+<li><strong>Match the model to the job.</strong> The expensive AI model makes the judgment calls. Test runs, searches and simple edits go to the cheapest one that can do them. This one just saves money.</li>
+</ol>
+<p>These only work if they’re written where the tools will read them. Claude Code reads a file called <a href="https://code.claude.com/docs/en/memory">CLAUDE.md</a> at the start of a session. Codex reads <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">AGENTS.md</a>. If the rule only lives in one chat, the next session starts another 40-minute job.</p>
+</section>
+<section aria-labelledby="the-result">
+<h2 id="the-result">What happened to my slowest job</h2>
+<p>My slowest job was one long line of about 6,100 tests. We cut it into four parts that run side by side. The four parts count as one heavy job, and they work best when the other heavy jobs are out of the way. Mine weren’t always.</p>
+<figure class="blog-diagram"><div class="blog-diagram-top"><span class="section-eyebrow">The result</span><button type="button" class="resource-primary-cta diagram-expand" data-expand-diagram data-diagram-src="/assets/blog/mac-test-time.svg" aria-label="Expand to full screen: The same set of tests: 38 to 48 minutes as one run, then 20.7, 16.6 and 12.7 minutes in four parts">Expand to full screen <span aria-hidden="true">&rarr;</span></button></div><div class="blog-diagram-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="The same set of tests: 38 to 48 minutes as one run, then 20.7, 16.6 and 12.7 minutes in four parts"><title>Same test suite, four parts</title><desc>Bars on one scale. One long run took 38 to 48 minutes. The same suite in four parallel parts took 20.7, then 16.6, then 12.7 minutes.</desc><defs><pattern id="mac-test-time-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#EEF1E6" stroke-width="1"/></pattern></defs><rect x="1" y="1" width="638" height="438" rx="12" fill="#FCFBF3" stroke="#DCE3EA" stroke-width="1.4"/><rect x="2" y="2" width="636" height="436" rx="11" fill="url(#mac-test-time-grid)"/><text x="28" y="54" class="diagram-serif" font-size="36" font-weight="600" text-anchor="start" fill="#16222E">Same test suite, four parts</text><text x="28" y="86" class="diagram-sans" font-size="20" font-weight="500" text-anchor="start" fill="#5B6B7A">Minutes for my slowest test run</text><text x="28" y="132" class="diagram-sans" font-size="20" font-weight="600" text-anchor="start" fill="#16222E">One long run</text><text x="612" y="132" class="diagram-sans" font-size="20" font-weight="700" text-anchor="end" fill="#16222E">38 to 48 min</text><rect x="28" y="144" width="462.3" height="26" rx="4" fill="#5B6B7A"/><rect x="490.3" y="144.8" width="120.7" height="24.4" rx="4" fill="#FFFFFF" stroke="#5B6B7A" stroke-width="1.6" stroke-dasharray="5 4"/><text x="28" y="208" class="diagram-sans" font-size="20" font-weight="600" text-anchor="start" fill="#16222E">Four parts, first run</text><text x="612" y="208" class="diagram-sans" font-size="20" font-weight="700" text-anchor="end" fill="#16222E">20.7 min</text><rect x="28" y="220" width="251.8" height="26" rx="4" fill="#104275"/><text x="28" y="276" class="diagram-sans" font-size="20" font-weight="600" text-anchor="start" fill="#16222E">Four parts, second run</text><text x="612" y="276" class="diagram-sans" font-size="20" font-weight="700" text-anchor="end" fill="#16222E">16.6 min</text><rect x="28" y="288" width="202.0" height="26" rx="4" fill="#104275"/><text x="28" y="344" class="diagram-sans" font-size="20" font-weight="600" text-anchor="start" fill="#16222E">Four parts, third run</text><text x="612" y="344" class="diagram-sans" font-size="20" font-weight="700" text-anchor="end" fill="#16222E">12.7 min</text><rect x="28" y="356" width="154.5" height="26" rx="4" fill="#104275"/><text x="28" y="414" class="diagram-sans" font-size="19" font-weight="500" text-anchor="start" fill="#5B6B7A">Dashed: the slowest single run. One Mac, one day.</text></svg>
+</div><figcaption>The three split runs happened while other work kept the Mac busy, at a load of 25 to 60.</figcaption></figure>
+<p>Splitting a test run is a good way to fool yourself. If one part quietly dies, you get a fast green result that checked less. So we compared the parts with the single run by name: the same 6,117 tests. A part that’s missing or empty counts as a failure. The last run had grown to 6,129.</p>
+<p>That last run also caught a real fault about 25 minutes before the long version would have reached it. I’ll take that over the saved minutes.</p>
+<p><strong>What this doesn’t prove:</strong> it’s one computer on one day, and other work was running the whole time. The split is the main change behind the shorter time, but the same four parts took anywhere from 20.7 to 12.7 minutes, so I can’t credit it with every minute. I didn’t measure the other rules one by one. Your numbers will be different, which is why the prompt measures yours first.</p>
+</section>
+<section aria-labelledby="prompt">
+<h2 id="prompt">Copy this prompt and check your own computer</h2>
+<p>Paste it into Claude Code, Codex, Cursor or another AI tool that can run commands on your computer. A regular chat window can’t see your machine. You don’t need to understand the commands. The first steps only look, then it tells you what it found and asks before it changes anything. The program names and numbers it reads go to the AI tool you use.</p>
+<div class="blog-faq">
+<details data-copy-prompt>
+<summary>The full prompt: find out what’s slowing my computer</summary>
+<button type="button" class="resource-primary-cta" hidden>Copy prompt</button>
+<span role="status"></span>
+<pre tabindex="0" aria-label="Prompt that checks what is slowing your computer" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>I run several AI tools on this computer at the same time and it gets slow. Find out why, tell me in plain words, and help me set rules so the tools stop competing. Follow the five steps in order.
+
+GROUND RULES
+- Read only until I say yes to a specific change. Never use administrator or sudo rights.
+- Never invent a number. If a command fails, say so and use the closest one that works.
+- Show me program names and numbers. Leave out file paths, user names, passwords and keys.
+- Explain each technical word in one short sentence the first time you use it.
+
+STEP 1. MEASURE
+Start nothing heavy. Find out which system this is and run the matching commands.
+
+macOS:
+sysctl -n hw.ncpu hw.memsize
+uptime
+sysctl vm.swapusage
+sysctl -n kern.memorystatus_vm_pressure_level   (1 is normal, 2 is a warning, 4 is critical)
+ps -Ao pid,pcpu,pmem,etime,time,ucomm -r | head -11
+ps -Ao pid,pcpu,pmem,etime,time,ucomm -m | head -11
+
+Linux:
+nproc
+free -h
+uptime
+ps -eo pid,pcpu,pmem,etime,time,comm --sort=-pcpu | head -11
+ps -eo pid,pcpu,pmem,etime,time,comm --sort=-pmem | head -11
+top -b -n 2 -d 2 | awk '/^top -/{n++} n==2' | head -20
+(On Linux, pcpu is an average since the program started. For use right now, read the list from top. Linux load can also count jobs waiting for the disk.)
+
+macOS and Linux, to find heavy jobs that are running now:
+ps -Ao pid,ppid,etime,command | awk '!/awk/ &amp;&amp; match($0,/pytest|unittest|jest|vitest|playwright|gradle|xcodebuild|cargo|ffmpeg|webpack|docker build|npm (test|install|ci)/){print $1,$2,$3,substr($0,RSTART,RLENGTH)}'
+
+Windows PowerShell:
+(Get-CimInstance Win32_ComputerSystem).NumberOfLogicalProcessors
+Get-CimInstance Win32_OperatingSystem | Select-Object TotalVisibleMemorySize,FreePhysicalMemory
+Get-CimInstance Win32_PageFileUsage | Select-Object CurrentUsage,PeakUsage
+(Get-Counter '\Processor(_Total)\% Processor Time' -SampleInterval 2 -MaxSamples 3).CounterSamples.CookedValue
+Get-Process | Sort-Object CPU -Descending | Select-Object -First 10 Id,ProcessName,CPU,WorkingSet,StartTime
+(Memory totals are in KB, page file use in MB. CPU in the last line is total seconds since the program started, not its use right now.)
+
+In the program lists, ELAPSED is how long a program has been open and TIME is how much processor time it has used in total. One heavy job often shows up as several processes: follow the parent numbers (the second column) up to the top one, and count jobs, not processes. If you cannot tell who started a job, treat it as another session's.
+Keep all the numbers in this chat under the heading BASELINE. Do not write a file.
+
+STEP 2. REPORT
+Answer these four questions, with the numbers:
+1. Are jobs waiting in line? On macOS and Linux, compare the load (jobs running or waiting) with the number of processor cores. Well above the cores usually means a line. On Windows, use processor use that stays above about 85 percent.
+2. Is memory a problem? Judge by memory pressure and swap (disk used as slow extra memory), not by free memory alone.
+3. Which heavy jobs are running at the same time, and which of them could wait?
+4. Is there a passenger: a program that has used a lot of processor for a long time and that I may have forgotten?
+
+STEP 3. ASK
+List at most five things worth changing, the biggest first. For each one: the name, the number, what it seems to be, and your suggestion. Then wait for my answer.
+Never suggest stopping parts of the operating system. If another AI session started a job, do not stop it. Tell me, so I can ask that session to wait.
+
+STEP 4. SET THE RULES
+Show me the block below with the number of heavy jobs fitted to this computer. As a starting point: three for about 10 cores, two for 4 to 8, one for fewer, and one less if memory is short. Ask me whether it belongs in this project's instruction file (CLAUDE.md or AGENTS.md) or in the one for all my projects. Keep everything that is already in the file. Write only after I say yes.
+
+## Sharing this computer with other AI sessions
+- Before heavy work, compare the load with the number of cores. If jobs are already waiting, do light work first.
+- Heavy work means a full test run, a build, a release check or a video render. At most three at once on this computer (that suits about 10 cores; use two for 4 to 8, one for fewer), the most urgent first.
+- Run the quick checks first and fix what they find. Then start the long run.
+- Start one long run for the newest version, not one for every version.
+- Write, read and review while a long run is going.
+- Send heavy work that stands on its own to a cloud session when one is available.
+- If you split a slow test run into parts, count all the parts as one heavy job, and use fewer parts when cores or memory are short. Prove that the parts run exactly the same tests by name. A missing or empty part is a failure.
+- Stop only what you started. Tell me about anything else.
+
+STEP 5. CHECK
+Wait five minutes after the changes, then measure again with the same commands while similar work is running. Take the first load number three times, one minute apart. Show me a before and after table. If nothing improved, say so and tell me what you would look at next.</code></pre>
+</details>
+<details data-copy-prompt>
+<summary>Just the rules: paste into CLAUDE.md or AGENTS.md</summary>
+<button type="button" class="resource-primary-cta" hidden>Copy rules</button>
+<span role="status"></span>
+<pre tabindex="0" aria-label="Rules for sharing one computer between AI sessions" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>## Sharing this computer with other AI sessions
+- Before heavy work, compare the load with the number of cores. If jobs are already waiting, do light work first.
+- Heavy work means a full test run, a build, a release check or a video render. At most three at once on this computer (that suits about 10 cores; use two for 4 to 8, one for fewer), the most urgent first.
+- Run the quick checks first and fix what they find. Then start the long run.
+- Start one long run for the newest version, not one for every version.
+- Write, read and review while a long run is going.
+- Send heavy work that stands on its own to a cloud session when one is available.
+- If you split a slow test run into parts, count all the parts as one heavy job, and use fewer parts when cores or memory are short. Prove that the parts run exactly the same tests by name. A missing or empty part is a failure.
+- Stop only what you started. Tell me about anything else.</code></pre>
+</details>
+</div>
+<script src="/scripts/runtime/prompt-copy.js" defer></script>
+<p>The Mac commands ran fine on mine. The Windows and Linux commands are standard ones, but I haven’t run them, so the prompt tells the AI to say so if one fails. Before you say yes to a change, ask it what will change, what could go wrong and how to undo it.</p>
+<p>Rather look yourself? On a Mac, open <a href="https://support.apple.com/guide/activity-monitor/view-information-about-mac-processes-actmntr1001/mac">Activity Monitor</a> and click the % CPU column. Then check <a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-memory-actmntr34865/mac">memory pressure</a>. If that graph is red, Apple’s answer is more memory, and these rules won’t replace it.</p>
+</section>
+<section aria-labelledby="monday">
+<h2 id="monday">Before you price a new Mac</h2>
+<p>Run the prompt on your busiest day, not on a quiet morning. Look for two things: jobs waiting in line, and a pot nobody’s watching. Put your limit in the file and check again a week later.</p>
+<p>You may still need the bigger computer. At least you’ll know you’re buying it for the work, not for the line.</p>
+</section>
+<section aria-labelledby="conversation-starters">
+<h2 id="conversation-starters">Three questions to take to your team</h2>
+<ul>
+<li>How many AI sessions do we have running right now, and who knows what each one is doing?</li>
+<li>When two of them need the same computer, who goes first?</li>
+<li>Which long job do we keep starting before anyone runs the ten-second check?</li>
+</ul>
+</section>
+<section class="article-close ui-surface ui-surface--editorial is-static" aria-labelledby="next-step">
+<h2 id="next-step">Explore working together</h2>
+<p>If your team keeps adding AI tools and the work isn’t getting faster, bring me one busy day. In a hands-on AI enablement workshop, we’ll look at what’s running, decide what goes first, and write the rules your people and your AI tools both follow. <a href="/connect/">Talk with me about your team</a>.</p>
+<div class="blog-conversion"><div class="blog-actions"><a class="resource-primary-cta" href="mailto:roman@romanbediner.com" data-blog-contact="closing">Explore Working Together <span aria-hidden="true">&rarr;</span></a><a class="resource-text-cta" href="https://agenticsociety.com/?ref=roman-967464" rel="sponsored noopener" data-partner-cta="closing" data-article="multiple-ai-agents-slow-mac">Learn more about Agentic Society <span aria-hidden="true">&rarr;</span></a></div></div>
+</section>
+<section class="article-sources" aria-labelledby="sources">
+<h2 id="sources">Sources and further reading</h2>
+<p><strong>My numbers:</strong> measured December 22, 2026 on one MacBook with 10 processor cores and 16 GB of memory.</p>
+<p><strong>Reading the numbers:</strong> <a href="https://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html">Brendan Gregg, <em>Linux Load Averages: Solving the Mystery</em></a>, <a href="https://support.apple.com/guide/activity-monitor/view-information-about-mac-processes-actmntr1001/mac">Apple on viewing Mac processes</a>, and <a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-memory-actmntr34865/mac">Apple on memory pressure</a>.</p>
+<p><strong>Setting the rules:</strong> <a href="https://code.claude.com/docs/en/memory">Claude Code on CLAUDE.md</a>, <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">Codex on AGENTS.md</a>, and <a href="https://code.claude.com/docs/en/claude-code-on-the-web">Claude Code in the cloud</a>.</p>
+<p><strong>Splitting a test run:</strong> <a href="https://pytest-xdist.readthedocs.io/en/stable/distribution.html">pytest-xdist on running tests across several cores</a>, one common way to do it in Python.</p>
+</section>
+<section class="article-sources" aria-labelledby="agentic-society-resources">
+<h2 id="agentic-society-resources">Agentic Society resources</h2>
+<p>I’m a fractional COO at Agentic Society. If you want to see how a team gives several agents separate jobs, start with the <a href="https://agenticsociety.com/resources/slack-agent-guide?ref=roman-967464" rel="sponsored noopener">Slack Agent Fleet guide</a>. For live AI training, check the <a href="https://agenticsociety.com/webinars?ref=roman-967464" rel="sponsored noopener">webinars page</a>.</p>
+</section>
+<section class="article-sources" aria-labelledby="related-articles">
+<h2 id="related-articles">Related articles from my site</h2>
+<ul>
+<li><a href="/blog/managing-multiple-ai-assistants/">Managing Multiple AI Agents</a>: decide what deserves a ping and what can wait.</li>
+<li><a href="/blog/who-checked-your-code/">Who Checked Your Code?</a>: stop paying for the same test twice.</li>
+<li><a href="/blog/what-ai-spend-buys/">What Did Your AI Spend Actually Buy?</a>: decide where the expensive model earns its cost.</li>
+</ul>
+</section>
+</article>
+<section class="blog-author"><img src="/assets/images/website-photo.jpg" width="72" height="96" alt="Roman Bediner" loading="lazy" /><div><span class="resource-meta">About the author</span><h2>Roman Bediner</h2><p>Roman Bediner helps small companies put AI to work through hands-on workshops, fractional enablement, and implementation.</p><a class="resource-text-cta" href="/about/">More about my work <span aria-hidden="true">&rarr;</span></a></div></section>
+<section class="blog-reading" aria-labelledby="reading-title"><h2 id="reading-title">Related guides</h2><p class="blog-related-intro">Practical guides for putting these ideas to work.</p><div class="resources-grid"><article class="resource-card resource-card--compact ui-surface ui-surface--standard is-static"><div class="resource-card-row"><div class="resource-card-heading"><span class="resource-meta">Reference architecture</span><h3>Agentic AI Employees</h3></div><div class="resource-card-copy"><p>Explore the operating model, shared memory, build guide and starter prompt for a human-led AI team.</p><div class="resource-card-actions"><a class="resource-primary-cta" href="/resources/agentic-ai-employees/">Explore the Build Guide</a></div></div></div></article><article class="resource-card resource-card--compact ui-surface ui-surface--standard is-static"><div class="resource-card-row"><div class="resource-card-heading"><span class="resource-meta">Practical guide</span><h3>AI Project Manager</h3></div><div class="resource-card-copy"><p>Turn team conversation into visible commitments, owners and a shared tracker. Includes the guide and editable templates.</p><div class="resource-card-actions"><a class="resource-primary-cta" href="/resources/ai-project-manager/">Explore the Guide + Templates</a></div></div></div></article><article class="resource-card resource-card--compact ui-surface ui-surface--standard is-static"><div class="resource-card-row"><div class="resource-card-heading"><span class="resource-meta">Operating framework</span><h3>From opportunity to execution</h3></div><div class="resource-card-copy"><p>Connect a business opportunity to the people, systems and operating rhythm needed to deliver it.</p><div class="resource-card-actions"><a class="resource-primary-cta" href="/framework/">Explore the Framework</a></div></div></div></article></div></section>
+</main>
+<footer class="footer">
+    <div class="footer-divider" aria-hidden="true"></div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/framework/">Framework</a>
+      <a href="/resources/">Resources</a>
+      <a href="/services/">Services</a>
+      <a href="/connect/">Connect</a>
+    </nav>
+    <div class="footer-identity">
+      <p class="footer-primary">© Roman Bediner, PMP</p>
+      <p class="footer-entity">Advisory services delivered through Bediner Advisory LLC.</p>
+    </div>
+    <div class="footer-quote-block">
+      <p class="footer-quote">“Laughter is timeless, imagination has no age, dreams are forever.”</p>
+      <p class="footer-quote-author">Walt Disney</p>
+    </div>
+  </footer>
+<dialog class="blog-diagram-dialog" aria-label="Full screen diagram"><div class="blog-diagram-toolbar"><div class="diagram-zoom-controls" role="group" aria-label="Diagram zoom"><button type="button" data-diagram-zoom="out">Zoom out</button><output aria-label="Zoom level">100%</output><button type="button" data-diagram-zoom="in">Zoom in</button><button type="button" data-diagram-zoom="fit">Fit</button></div><form method="dialog"><button class="resource-primary-cta" autofocus>Close diagram</button></form></div><p class="diagram-zoom-help" id="diagram-zoom-help">Pinch to zoom in or out. Drag to move when zoomed. Use Fit to see the whole diagram.</p><div class="blog-diagram-expanded" tabindex="0" aria-label="Zoomable diagram" aria-describedby="diagram-zoom-help"></div></dialog>
+<script src="../../scripts/runtime/site-navigation.js?v=20261026"></script><script src="/scripts/runtime/blog.js?v=20261027a" defer></script>
+<script src="/scripts/runtime/section-nav.js?v=20260824a" defer></script>
+</body></html>
