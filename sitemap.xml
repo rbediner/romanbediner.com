@@ -91,7 +91,8 @@
     <priority>0.5</priority>
   </url>
 <!-- blog:start -->
-  <url><loc>https://romanbediner.com/blog/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://romanbediner.com/blog/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://romanbediner.com/blog/multiple-ai-agents-slow-mac/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://romanbediner.com/blog/who-checked-your-code/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://romanbediner.com/blog/modular-architecture-vibe-coding/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://romanbediner.com/blog/claude-ai-champions-training/</loc><lastmod>2026-12-11</lastmod></url>

@@ -1,0 +1,99 @@
+{
+  "slug": "multiple-ai-agents-slow-mac",
+  "title": "Your Mac Isn’t Necessarily Slow. Your AI Tools Are Fighting Over It.",
+  "seoTitle": "Mac Slow With AI Tools? The Fix, Step by Step",
+  "displayTitle": "Your Mac Isn’t Necessarily Slow",
+  "cardTitle": "Your Mac Isn’t Necessarily Slow",
+  "subtitle": "Your AI tools are fighting over it",
+  "deck": "The problem: 20 AI sessions, one MacBook Air and six updates stuck in line. Here’s the fix, step by step, and two prompts so you can do it too.",
+  "description": "Are Claude Code, Codex or Cursor slowing down your Mac? Watch six updates stop waiting for each other, then copy the steps and two free prompts.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT",
+  "status": "ready",
+  "date": "2026-12-22",
+  "updated": "2026-12-22",
+  "topics": [
+    "AI enablement",
+    "Mac slow with AI tools",
+    "Claude Code high CPU",
+    "multiple AI agents",
+    "vibe coding"
+  ],
+  "image": "/assets/blog/multiple-ai-agents-slow-mac-social.png",
+  "imageAlt": "Your Mac isn’t necessarily slow. Ten processor cores with up to 70 jobs asking for a turn.",
+  "toc": [
+    [
+      "the-fight",
+      "Why everything got stuck"
+    ],
+    [
+      "six-releases",
+      "The fix: six updates that stop waiting for each other"
+    ],
+    [
+      "the-question",
+      "How to do it: start with one question"
+    ],
+    [
+      "best-trick",
+      "My best trick: have the next one ready first"
+    ],
+    [
+      "split-test",
+      "Three more ways to shorten the line"
+    ],
+    [
+      "prompt",
+      "Two prompts that set it up for you"
+    ],
+    [
+      "went-wrong",
+      "What went wrong"
+    ],
+    [
+      "quick-answers",
+      "Quick answers"
+    ],
+    [
+      "conversation-starters",
+      "Three questions to ask at work or at home"
+    ],
+    [
+      "next-step",
+      "Explore working together"
+    ],
+    [
+      "sources",
+      "Sources and further reading"
+    ],
+    [
+      "agentic-society-resources",
+      "Agentic Society resources"
+    ],
+    [
+      "related-articles",
+      "Related articles from my site"
+    ]
+  ],
+  "diagrams": {
+    "mac-load-queue": {
+      "label": "Ten jobs on ten burners, and up to 60 more waiting for a turn",
+      "caption": "Ten burners, up to 70 pans. The lowest reading that afternoon was 57.",
+      "eyebrow": "The line"
+    },
+    "next-release-ready": {
+      "label": "While release 1 runs its long test, release 2 is written, reviewed and locked. When release 1 finishes, release 2 starts its test the same minute.",
+      "caption": "The idea, not a timed chart.",
+      "eyebrow": "The best trick"
+    },
+    "mac-test-time": {
+      "label": "The same set of tests: 38 to 48 minutes as one run, then 20.7, 16.6 and 12.7 minutes in four parts",
+      "caption": "The split runs happened while other work kept the Mac busy, so the times moved around.",
+      "eyebrow": "The result"
+    }
+  },
+  "byline": "AI Enabler",
+  "authorJobTitle": "AI Enabler",
+  "authorBio": "I’m an AI enabler. I help people and small companies put AI to work through hands-on workshops, fractional enablement, and implementation.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}

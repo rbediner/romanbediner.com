@@ -1,4 +1,5 @@
 [
+  "blog/multiple-ai-agents-slow-mac/index.html",
   "blog/who-checked-your-code/index.html",
   "blog/modular-architecture-vibe-coding/index.html",
   "blog/claude-ai-champions-training/index.html",

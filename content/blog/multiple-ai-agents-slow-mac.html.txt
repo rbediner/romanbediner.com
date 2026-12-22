@@ -1,0 +1,239 @@
+<p class="article-opening">When you run a lot of AI at once, work piles up faster than your computer can finish it. Mine did. Six updates to my app were stuck in line. At the pace of the first one, getting them all out would take almost three working days.</p>
+<p>My Mac was crawling with about 20 AI sessions open, so I thought I needed a faster computer. I needed a better line. Almost everything was waiting for something else, and a lot of that waiting was only habit.</p>
+<p>I’m not a software engineer. I’m an AI enabler for small to mid-size businesses. I work inside organizations, connecting what the business needs with the people, departments, systems and data it already has. Then I help people who aren’t engineers put AI to work without getting in each other’s way. That takes a few clear rules: who owns what, who checks it, and what goes first.</p>
+<p>This time the organization was my own desk. I had 20 AI sessions acting like 20 departments that had never met. Here’s the fix, how to do it yourself, and two prompts that set it up for you.</p>
+<section aria-labelledby="the-fight">
+<h2 id="the-fight">Why everything got stuck</h2>
+<p>Picture a kitchen. My MacBook Air has ten burners. (On a computer they’re called processor cores.) Ten pans can cook at once. Pan eleven waits. On the afternoon I finally looked, up to 70 pans wanted a burner.</p>
+{{diagram:mac-load-queue}}
+<p>About 14 long tests were running at the same time. A long test checks that nothing broke after a change, and mine could keep the computer busy for 40 minutes. None of the AI sessions did anything wrong. They couldn’t see each other, so each one acted like it had the kitchen to itself.</p>
+<p>Behind that jam, the six updates stood in a second line. Nobody started the next one until the last one was finished. That line had nothing to do with the computer.</p>
+</section>
+<section aria-labelledby="six-releases">
+<h2 id="six-releases">The fix: six updates that stop waiting for each other</h2>
+<p>Software people call each update a release: a batch of finished changes going live. Watch what happens to the same six when they stop waiting. The line sweeping across is time.</p>
+<link rel="stylesheet" href="/styles/release-motion.css?v=20261222a" />
+<script src="/scripts/runtime/release-motion.js?v=20261222a" defer></script>
+<figure class="release-motion" data-release-motion>
+<ol>
+<li data-short="In line"><h3>Everyone waits for everyone</h3><p>Write, test, review, go live. Then start the next one. If a long test dies on a tiny mistake, run it again.</p></li>
+<li data-short="Quick checks"><h3>Catch the tiny mistakes first</h3><p>Checks that take seconds now run before the long test. Four of our long tests had been stopped or failed over small mistakes.</p></li>
+<li data-short="Overlap"><h3>Get the next one ready during the test</h3><p>While one release is on the stove, the next is written and reviewed. So it’s ready the minute the computer is free.</p></li>
+<li data-short="One test for three"><h3>Test three releases together</h3><p>Release 4 already includes releases 2 and 3. So one long test covers all three, and they go live together.</p></li>
+<li data-short="Split the test"><h3>Cut the slowest test into four</h3><p>The four parts run side by side. Same checks as before, so nothing gets skipped.</p></li>
+</ol>
+<figcaption>This shows the plan and the order of the work, not measured hours.</figcaption>
+</figure>
+<p>My first release that day took 3 hours and 45 minutes, from the start of its full test to live, reruns included. Six in a row at that pace is 22.5 hours, or almost three working days. That’s my math, not something I timed.</p>
+<p><strong>Where it stands:</strong> only the first release is confirmed live as I write this. The plan is to get the other five out the same day.</p>
+</section>
+<section aria-labelledby="the-question">
+<h2 id="the-question">How to do it: start with one question</h2>
+<p>Go through everything that’s stuck and ask: <strong>what is this really waiting for?</strong> Here’s what I found.</p>
+<ul>
+<li><strong>The long tests</strong> were waiting for a burner. That’s real. Now they take turns, at most three heavy jobs at once, and the most urgent goes first.</li>
+<li><strong>Writing the next update</strong> was waiting for the last one to go live. It didn’t need to.</li>
+<li><strong>Reviews</strong> were waiting for the tests to finish. They didn’t need to either. A reviewer only reads.</li>
+<li><strong>Finished work</strong> was waiting for unfinished work. Now what’s ready goes, and what’s late catches the next one.</li>
+</ul>
+<p style="margin-top:22px">I kept all the AI sessions open. Twenty cooks were fine. Fourteen heavy pans at once were not.</p>
+<p><strong>Say this to your AI:</strong> “Here’s everything I have waiting, in every session: [paste your list]. Ask me what you need to know. Then tell me what each one is really waiting for, and which waits are only habit.”</p>
+<p>It works away from a computer too. Think of five finished proposals waiting for one person to sign them, or a family trip nobody can book because everyone’s waiting for someone else to pick the dates.</p>
+</section>
+<section aria-labelledby="best-trick">
+<h2 id="best-trick">My best trick: have the next one ready first</h2>
+<p>A good kitchen does this all night. The next pan is prepped before a burner frees up.</p>
+{{diagram:next-release-ready}}
+<p>While release 1 is being tested, release 2 is written, reviewed and locked. Locked means nobody touches it anymore. If even one line changes, it goes back for review. The minute the computer is free, its test starts.</p>
+<p><strong>Say this to your AI:</strong> “While this test runs, get the next update written, reviewed by a separate session and locked. Start its test as soon as this one finishes.”</p>
+</section>
+<section aria-labelledby="split-test">
+<h2 id="split-test">Three more ways to shorten the line</h2>
+<h3>1. Catch the tiny mistakes first</h3>
+<p>A check that takes seconds goes before a test that takes 40 minutes. Always.</p>
+<p><strong>Say this to your AI:</strong> “Before any long test, run every quick check and fix everything it finds.”</p>
+<h3>2. Test updates together when one already contains the others</h3>
+<p>Our release 4 was built on top of releases 2 and 3. So one long test covers all three, and they go live together.</p>
+<p><strong>Say this to your AI:</strong> “Does the next update already include this one? If it does, test the newer one once and ship them together.”</p>
+<h3>3. Split the slowest test</h3>
+<p>Ours was one long list of about 6,100 checks. As one list, it took 38 to 48 minutes. We cut it into four parts that run side by side, and those runs took 10.6 to 20.7 minutes.</p>
+{{diagram:mac-test-time}}
+<p><strong>Say this to your AI:</strong> “Split our slowest test into parts that run side by side, but only as many as my computer has room for. Prove the parts add up to the full list. If a part crashes, goes missing or checks nothing, count it as failed.”</p>
+</section>
+<section aria-labelledby="prompt">
+<h2 id="prompt">Two prompts that set it up for you</h2>
+<p>Copy a prompt, paste it into Claude Code, Codex or Cursor, and press Enter. You don’t need to understand the commands in it. Both prompts look first and ask before they change anything. Start with the first one while your computer is slow.</p>
+<div class="blog-faq">
+<details data-copy-prompt>
+<summary>Prompt 1: find out who’s fighting over your computer</summary>
+<button type="button" class="resource-primary-cta" style="font-family:inherit" hidden>Copy prompt 1</button>
+<span role="status"></span>
+<pre tabindex="0" aria-label="Prompt that checks what is slowing your computer" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>I run several AI tools on this computer at the same time and it gets slow. Find out why, tell me in plain words, and help me set rules so the tools stop competing. Follow the five steps in order.
+
+GROUND RULES
+- Read only until I say yes to a specific change. Never use administrator or sudo rights.
+- Never invent a number. If a command fails, say so and use the closest one that works.
+- Show me program names and numbers. Leave out file paths, user names, passwords and keys.
+- Explain each technical word in one short sentence the first time you use it.
+
+STEP 1. MEASURE
+Start nothing heavy. Find out which system this is and run the matching commands.
+
+macOS:
+sysctl -n hw.ncpu hw.memsize
+uptime
+sysctl vm.swapusage
+sysctl -n kern.memorystatus_vm_pressure_level   (1 is normal, 2 is a warning, 4 is critical)
+ps -Ao pid,pcpu,pmem,etime,time,ucomm -r | head -11
+ps -Ao pid,pcpu,pmem,etime,time,ucomm -m | head -11
+
+Linux:
+nproc
+free -h
+uptime
+ps -eo pid,pcpu,pmem,etime,time,comm --sort=-pcpu | head -11
+ps -eo pid,pcpu,pmem,etime,time,comm --sort=-pmem | head -11
+top -b -n 2 -d 2 | awk '/^top -/{n++} n==2' | head -20
+(On Linux, pcpu is an average since the program started. For use right now, read the list from top. Linux load can also count jobs waiting for the disk.)
+
+macOS and Linux, to find heavy jobs that are running now:
+ps -Ao pid,ppid,etime,command | awk '!/awk/ &amp;&amp; match($0,/pytest|unittest|jest|vitest|playwright|gradle|xcodebuild|cargo|ffmpeg|webpack|docker build|npm (test|install|ci)/){print $1,$2,$3,substr($0,RSTART,RLENGTH)}'
+
+Windows PowerShell:
+(Get-CimInstance Win32_ComputerSystem).NumberOfLogicalProcessors
+Get-CimInstance Win32_OperatingSystem | Select-Object TotalVisibleMemorySize,FreePhysicalMemory
+Get-CimInstance Win32_PageFileUsage | Select-Object CurrentUsage,PeakUsage
+(Get-Counter '\Processor(_Total)\% Processor Time' -SampleInterval 2 -MaxSamples 3).CounterSamples.CookedValue
+Get-Process | Sort-Object CPU -Descending | Select-Object -First 10 Id,ProcessName,CPU,WorkingSet,StartTime
+(Memory totals are in KB, page file use in MB. CPU in the last line is total seconds since the program started, not its use right now.)
+
+In the program lists, ELAPSED is how long a program has been open and TIME is how much processor time it has used in total. One heavy job often shows up as several processes: follow the parent numbers (the second column) up to the top one, and count jobs, not processes. If you cannot tell who started a job, treat it as another session's.
+Keep all the numbers in this chat under the heading BASELINE. Do not write a file.
+
+STEP 2. REPORT
+Answer these four questions, with the numbers:
+1. Are jobs waiting in line? On macOS and Linux, compare the load (jobs running or waiting) with the number of processor cores. Well above the cores usually means a line. On Windows, use processor use that stays above about 85 percent.
+2. Is memory a problem? Judge by memory pressure and swap (disk used as slow extra memory), not by free memory alone.
+3. Which heavy jobs are running at the same time, and which of them could wait?
+4. Is there a passenger: a program that has used a lot of processor for a long time and that I may have forgotten?
+
+STEP 3. ASK
+List at most five things worth changing, the biggest first. For each one: the name, the number, what it seems to be, and your suggestion. Then wait for my answer.
+Never suggest stopping parts of the operating system. If another AI session started a job, do not stop it. Tell me, so I can ask that session to wait.
+
+STEP 4. SET THE RULES
+Show me the block below with the number of heavy jobs fitted to this computer. As a starting point: three for about 10 cores, two for 4 to 8, one for fewer, and one less if memory is short. Ask me whether it belongs in this project's instruction file (CLAUDE.md or AGENTS.md) or in the one for all my projects. Keep everything that is already in the file. Write only after I say yes.
+
+## Sharing this computer with other AI sessions
+- Before heavy work, compare the load with the number of cores. If jobs are already waiting, do light work first.
+- Heavy work means a full test run, a build, a release check or a video render. At most three at once on this computer (that suits about 10 cores; use two for 4 to 8, one for fewer), the most urgent first.
+- Run the quick checks first and fix what they find. Then start the long run.
+- Start one long run for the newest version, not one for every version.
+- Write, read and review while a long run is going.
+- Send heavy work that stands on its own to a cloud session when one is available.
+- If you split a slow test run into parts, count the parts by the cores they use together, not as one job, and use fewer parts when cores or memory are short. Prove that the parts run exactly the same tests by name. A missing or empty part is a failure.
+- Stop only what you started. Tell me about anything else.
+
+STEP 5. CHECK
+Wait five minutes after the changes, then measure again with the same commands while similar work is running. Take the first load number three times, one minute apart. Show me a before and after table. If nothing improved, say so and tell me what you would look at next.</code></pre>
+</details>
+<details data-copy-prompt>
+<summary>Prompt 2: plan the work so nothing waits out of habit</summary>
+<button type="button" class="resource-primary-cta" style="font-family:inherit" hidden>Copy prompt 2</button>
+<span role="status"></span>
+<pre tabindex="0" aria-label="Prompt that finds the waits and plans the work" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>You are the coordinator for several AI sessions that will work on this project at the same time. Plan the work so they do not wait for each other, do not edit the same files and do not overload this computer. Change nothing and start nothing until I approve the plan. Ask me first whether I am new to this. If I am, explain each technical word in one short sentence the first time you use it.
+
+STEP 1. LIST THE WORK
+Ask me where my task list is, or read the one I give you. For each task, find out: which files or area it touches, whether it needs a heavy job (a full test run, a build, a video render), and which other task really has to be finished first. If you are guessing, say so.
+Then list every wait in how I work today: what waits, and for what. Ask of each one: what is this really waiting for? Write what it needs before it can start. Mark it REAL or HABIT, and remove the habits from the plan.
+
+STEP 2. MAKE LANES
+Put tasks that touch the same files into one lane. One session owns each lane. No file belongs to two lanes. If two lanes need the same file, give the file to one of them and have the other one ask for the change. Each session works on its own branch (a separate line of changes). Sessions on this computer also get their own folder.
+
+STEP 3. CHOOSE WHERE EACH LANE RUNS
+- On this computer: work that needs my files, my signed-in apps or my eyes.
+- In a cloud session, which runs on someone else's computer: work that stands on its own and has everything it needs in the online copy of the project. Put the heaviest lanes here first.
+If I have no cloud sessions, say so and plan fewer lanes.
+
+STEP 4. GIVE OUT THE ROLES
+- Coordinator (you): plans, answers questions, keeps the list. Does not build.
+- Builders: one for each lane. They run small checks only.
+- Reviewer: reads finished work. Never reviews work it built.
+- Release session: the only one that combines work, runs the full test and publishes. It takes only work the reviewer has passed. It does not fix code: a failure goes back to the lane that owns the file, and the fix is reviewed again.
+
+STEP 5. OVERLAP THE RELEASES
+Group the lanes into small releases, the most urgent first. While one release is being tested, the next one is built and reviewed. Finished work never waits for unfinished work: what is late goes into the next release. Review the next release while the current one is being tested. Each lane's work is reviewed before it enters a release. Then freeze the combined release at one exact commit (a saved version of the work), have the reviewer pass that commit, and run the full test on it. If that version changes, its review and full test no longer count. Run one release's full test at a time. If a newer release contains an older one that has not started its full test, test only the newer one and ship them together, unless the older one is an urgent fix. Nothing goes live without my yes.
+
+STEP 6. PROTECT THIS COMPUTER
+Count the processor cores. As a starting point, allow three heavy jobs at once for about 10 cores, two for 4 to 8, one for fewer. A test split into parts counts by the cores its parts use together, not as one job. The release goes first. Before a heavy job here, a session asks you for a turn and says when it is done. Every quick check runs, and passes, before a long test starts and before work is handed over. Nobody stops a job they did not start.
+
+STEP 7. SHOW ME THE PLAN
+Give me:
+1. A table of lanes: tasks, files, where it runs, what it waits for.
+2. The releases in order, and what overlaps.
+3. One start message for each session, ready to paste. Each one says what it owns, what it must not touch, which checks it may run, and where to send its report: what is finished, what was tested, what is blocked. If a session cannot message you, I will paste its report to you.
+Then wait for my yes.</code></pre>
+</details>
+</div>
+<script src="/scripts/runtime/prompt-copy.js" defer></script>
+<p>With your yes, the first prompt also saves the rules in the file your sessions read when they start: <a href="https://code.claude.com/docs/en/memory">CLAUDE.md</a> for Claude Code, <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">AGENTS.md</a> for Codex. I ran the Mac commands on mine. The Windows and Linux ones are standard, but I haven’t tested them. Your AI tool will see the names of your running programs and how much power they use.</p>
+</section>
+<section aria-labelledby="went-wrong">
+<h2 id="went-wrong">What went wrong</h2>
+<p>Plenty. The one long test we ran for three releases had to start over several times. Once it died after 29 seconds because two lines were missing from a file. A quick check would have caught that.</p>
+<p>Another test failed only because the Mac was overloaded. Run alone, it passed twice. So a full computer doesn’t only slow you down. It can give you false alarms.</p>
+<p>And the sixth release sat waiting for work that wasn’t finished yet, until I asked why. Nothing needed it to wait. We were busy removing habits, and we’d kept one.</p>
+<p><strong>What we never did:</strong> skip a test, go live over a failed one, or let anyone approve their own work.</p>
+</section>
+<section aria-labelledby="quick-answers">
+<h2 id="quick-answers">Quick answers</h2>
+<h3>How do I see what’s slowing down my Mac?</h3>
+<p>Open Activity Monitor while it’s slow, click CPU, then click the % CPU column until the hungriest program is on top. Click Memory for the graph at the bottom: <a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-memory-actmntr34865/mac">Apple says</a> green is fine and red means you need more. On Windows, press Ctrl, Shift and Esc. Prompt 1 does this part for you.</p>
+<h3>How many AI sessions can you run at once?</h3>
+<p>There’s no magic number. <a href="https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents">Anthropic’s training</a> calls two or three a sensible place to start, and says the real limit is how much work one person can check properly. I had about 20 open, which isn’t a target. Count the heavy jobs, not the sessions.</p>
+<h3>Can I move the work off my computer?</h3>
+<p>Some of it. <a href="https://code.claude.com/docs/en/claude-code-on-the-web">Claude Code’s cloud sessions</a> run on Anthropic’s computers instead of yours. They still count toward your plan. By default, <a href="https://code.claude.com/docs/en/how-claude-code-works">Claude Code works on your own machine</a>.</p>
+<h3>Do I need a new Mac to run AI tools?</h3>
+<p>Maybe not. Check first. If Activity Monitor shows heavy jobs piling up, have them take turns. If memory stays red with only the things you need open, more memory could help.</p>
+<h3>Why is Claude Code using so much CPU or memory?</h3>
+<p>Often it’s a job Claude started, such as a test or a build. If it’s Claude Code itself, <a href="https://code.claude.com/docs/en/troubleshooting#high-cpu-or-memory-usage">Anthropic’s advice</a> is to use <code>/compact</code> regularly, which shortens a long conversation, and to close and restart it between big tasks. Still slow? Open it by typing <code>claude --safe-mode</code> in Terminal. If that helps, an add-on may be the cause.</p>
+<h3>Why is Cursor slowing down my Mac?</h3>
+<p>It may be a job Cursor started. If it’s Cursor itself, <a href="https://cursor.com/help/troubleshooting/performance">Cursor’s help page</a> points to extensions or settings. Turn off extensions you don’t need, then turn them back on one at a time.</p>
+<h3>Does this help if I only use ChatGPT or Claude in a browser?</h3>
+<p>Less. Most of that work happens on the company’s computers. A slow computer is more likely to be too many tabs or another app, and Activity Monitor will show you. AI models you download and run yourself are different: those use your computer for everything.</p>
+<p><strong>What my story doesn’t prove:</strong> it’s one Mac, one project and one day. Your numbers will be different, so start by measuring yours.</p>
+</section>
+<section aria-labelledby="conversation-starters">
+<h2 id="conversation-starters">Three questions to ask at work or at home</h2>
+<ul>
+<li>What’s sitting finished right now, and what is it really waiting for?</li>
+<li>Which big job do we keep starting before anyone does the 30-second check?</li>
+<li>When everything is urgent, who decides what goes first?</li>
+</ul>
+</section>
+<section class="article-close ui-surface ui-surface--editorial is-static" aria-labelledby="next-step">
+<h2 id="next-step">Explore working together</h2>
+<p>I’m an AI enabler. I sit down with you or your team, look at the real work, and set up your AI tools so they help each other instead of getting in the way. Bring me the thing that keeps getting stuck. In a hands-on AI enablement workshop, we’ll find what it’s really waiting for and write simple rules your people and your AI tools can both follow. <a href="/connect/">Tell me what’s stuck</a>.</p>
+{{cta:closing}}
+</section>
+<section class="article-sources" aria-labelledby="sources">
+<h2 id="sources">Sources and further reading</h2>
+<p><strong>My numbers:</strong> measured December 22, 2026 on one MacBook Air (Apple M4, 10 processor cores, 16 GB of memory).</p>
+<p><strong>Reading the numbers:</strong> <a href="https://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html">Brendan Gregg, <em>Linux Load Averages: Solving the Mystery</em></a>, <a href="https://support.apple.com/guide/activity-monitor/view-information-about-mac-processes-actmntr1001/mac">Apple on viewing Mac processes</a>, and <a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-memory-actmntr34865/mac">Apple on memory pressure</a>.</p>
+<p><strong>Running several AI sessions:</strong> <a href="https://code.claude.com/docs/en/how-claude-code-works">how Claude Code works</a>, <a href="https://academy.claude.com/courses/ai-native-sdlc-playbook/parallel-sessions-and-subagents">Anthropic on running sessions side by side</a>, and <a href="https://code.claude.com/docs/en/troubleshooting#high-cpu-or-memory-usage">Anthropic on high CPU and memory use</a>.</p>
+<p><strong>Setting the rules:</strong> <a href="https://code.claude.com/docs/en/memory">Claude Code on CLAUDE.md</a>, <a href="https://learn.chatgpt.com/docs/agent-configuration/agents-md">Codex on AGENTS.md</a>, and <a href="https://code.claude.com/docs/en/claude-code-on-the-web">Claude Code in the cloud</a>.</p>
+<p><strong>Splitting a test run:</strong> <a href="https://pytest-xdist.readthedocs.io/en/stable/distribution.html">pytest-xdist on running tests across several cores</a>, one common way to do it in Python.</p>
+</section>
+<section class="article-sources" aria-labelledby="agentic-society-resources">
+<h2 id="agentic-society-resources">Agentic Society resources</h2>
+<p>I’m a fractional COO at Agentic Society. If you want to see how a team gives several agents separate jobs, start with the <a href="https://agenticsociety.com/resources/slack-agent-guide?ref=roman-967464" rel="sponsored noopener">Slack Agent Fleet guide</a>. To give people and agents one shared place for approved context, see the <a href="https://agenticsociety.com/company-brain?ref=roman-967464" rel="sponsored noopener">Agentic Drive Kit for a Company Brain</a>. For live AI training, check the <a href="https://agenticsociety.com/webinars?ref=roman-967464" rel="sponsored noopener">webinars page</a>.</p>
+</section>
+<section class="article-sources" aria-labelledby="related-articles">
+<h2 id="related-articles">Related articles from my site</h2>
+<ul>
+<li><a href="/blog/modular-architecture-vibe-coding/">Don’t Weld the Sun Visor to the Car</a>: build an app with AI that you can still change later.</li>
+<li><a href="/blog/who-checked-your-code/">Who Checked Your Code?</a>: have a second AI check what the first one built.</li>
+<li><a href="/blog/managing-multiple-ai-assistants/">Managing Multiple AI Agents</a>: decide what deserves a ping and what can wait.</li>
+<li><a href="/blog/claude-ai-enablement-small-company/">AI Enablement for Small Companies</a>: start with one routine you can run, check and fix.</li>
+</ul>
+</section>
