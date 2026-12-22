@@ -1,9 +1,19 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 453
-- Updated At (UTC): 2026-12-20T21:14:42Z
-- Source Branch: codex/calculator-totals
-- Source Commit: a07200a782cd78474d43d944b32c74d2f5705b7e (pre-handoff baseline)
+- Handoff Sequence: 454
+- Updated At (UTC): 2026-12-22T21:45:19Z
+- Source Branch: release/ai-tools-article
+- Source Commit: 05417bdfbd3ecd0e11d482812f937981b9064353 (production)
+
+## December 22 Mac and AI tools article: LIVE in production
+
+- Roman approved production in chat on 2026-12-22 for this article, on condition that the fonts match the site. Live: https://romanbediner.com/blog/multiple-ai-agents-slow-mac/ (indexable, self-canonical, in hub, feed and sitemap).
+- Production fast-forwarded d838093 -> 05417bd, an isolated release built on prod (staging and prod have diverged; staging was not promoted). Article, hub and feed HTML were byte-identical to the staging build. Staging PRs: #46, #47, #48, #49, #50.
+- Also shipped: links to it from Who Checked Your Code and the sun visor article, the site font on the Copy prompt buttons, `prompt-copy.js`, `release-motion.js` and `release-motion.css`, and a printed reading time that leaves out copyable prompt text.
+- Proof: the full suite passed on the exact commit in GitHub before the push (CI 51174300624), then prod CI 51176288930 and Deploy Pages 51176289087 with post-deploy validation. `release:verify-prod` PASS. Live page checked at 1440 and 390 pixels: picture plays, both copy buttons work, no overflow.
+- Local note: `test_nav_runtime_playwright` fails on the MacBook Air on unchanged prod too, and one GA loader check failed once under heavy load and passed alone. Hosted CI was the gate. No hook was skipped: these worktrees have no `.husky/_`, so none ran.
+- The article says only the first of six releases is confirmed live. Update that line when Roman's app releases 2 to 6 have real times.
+- The word "Menu" in the phone header renders in Arial across the site (a button without `font-family: inherit`). Not changed here.
 
 ## December 20 release calculator correction for staging only
 
