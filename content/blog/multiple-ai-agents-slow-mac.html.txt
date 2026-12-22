@@ -162,7 +162,7 @@ Wait five minutes after the changes, then measure again with the same commands w
 </section>
 <section class="article-sources" aria-labelledby="agentic-society-resources">
 <h2 id="agentic-society-resources">Agentic Society resources</h2>
-<p>I’m a fractional COO at Agentic Society. If you want to see how a team gives several agents separate jobs, start with the <a href="https://agenticsociety.com/resources/slack-agent-guide?ref=roman-967464" rel="sponsored noopener">Slack Agent Fleet guide</a>. For live AI training, check the <a href="https://agenticsociety.com/webinars?ref=roman-967464" rel="sponsored noopener">webinars page</a>.</p>
+<p>I’m a fractional COO at Agentic Society. If you want to see how a team gives several agents separate jobs, start with the <a href="https://agenticsociety.com/resources/slack-agent-guide?ref=roman-967464" rel="sponsored noopener">Slack Agent Fleet guide</a>. To give people and agents one shared place for approved context, see the <a href="https://agenticsociety.com/company-brain?ref=roman-967464" rel="sponsored noopener">Agentic Drive Kit for a Company Brain</a>. For live AI training, check the <a href="https://agenticsociety.com/webinars?ref=roman-967464" rel="sponsored noopener">webinars page</a>.</p>
 </section>
 <section class="article-sources" aria-labelledby="related-articles">
 <h2 id="related-articles">Related articles from my site</h2>
