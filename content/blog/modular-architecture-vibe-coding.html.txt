@@ -131,6 +131,7 @@
 <section class="article-sources" aria-labelledby="related-articles-from-my-site">
 <h2 id="related-articles-from-my-site">Related articles from my site</h2>
 <ul>
+<li><a href="/blog/multiple-ai-agents-slow-mac/">Mac Slow With AI Tools?</a>: see what’s using your computer and give the heavy jobs turns.</li>
 <li><a href="/blog/claude-ai-champions-training/">How I Train AI Champions</a>: teach a teammate to find the right source, make a decision and hand off work someone else can verify.</li>
 <li><a href="/blog/claude-ai-enablement-small-company/">Claude AI Enablement for Small Companies</a>: start with one routine the team can run, check and fix.</li>
 <li><a href="/blog/managing-multiple-ai-assistants/">Managing Multiple AI Agents</a>: decide what deserves a ping, what can wait for review, and what a teammate needs to pick up the work.</li>
