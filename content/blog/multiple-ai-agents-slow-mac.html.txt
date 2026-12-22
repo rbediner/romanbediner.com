@@ -66,7 +66,7 @@
 <div class="blog-faq">
 <details data-copy-prompt>
 <summary>Prompt 1: find out who’s fighting over your computer</summary>
-<button type="button" class="resource-primary-cta" hidden>Copy prompt 1</button>
+<button type="button" class="resource-primary-cta" style="font-family:inherit" hidden>Copy prompt 1</button>
 <span role="status"></span>
 <pre tabindex="0" aria-label="Prompt that checks what is slowing your computer" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>I run several AI tools on this computer at the same time and it gets slow. Find out why, tell me in plain words, and help me set rules so the tools stop competing. Follow the five steps in order.
 
@@ -139,7 +139,7 @@ Wait five minutes after the changes, then measure again with the same commands w
 </details>
 <details data-copy-prompt>
 <summary>Prompt 2: plan the work so nothing waits out of habit</summary>
-<button type="button" class="resource-primary-cta" hidden>Copy prompt 2</button>
+<button type="button" class="resource-primary-cta" style="font-family:inherit" hidden>Copy prompt 2</button>
 <span role="status"></span>
 <pre tabindex="0" aria-label="Prompt that finds the waits and plans the work" style="white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#fcfbf3;padding:1em;border:1px solid #dce3ea;border-radius:10px"><code>You are the coordinator for several AI sessions that will work on this project at the same time. Plan the work so they do not wait for each other, do not edit the same files and do not overload this computer. Change nothing and start nothing until I approve the plan. Ask me first whether I am new to this. If I am, explain each technical word in one short sentence the first time you use it.
 
