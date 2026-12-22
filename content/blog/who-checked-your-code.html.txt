@@ -79,6 +79,7 @@ Stop after the readout and wait for my decision.
 <section class="article-sources" aria-labelledby="related-guides">
 <h2 id="related-guides">Related guides</h2>
 <ul>
+<li><a href="/blog/multiple-ai-agents-slow-mac/">Mac Slow With AI Tools?</a>: see what’s using your computer and give the heavy jobs turns.</li>
 <li><a href="/blog/modular-architecture-vibe-coding/">Don’t Weld the Sun Visor to the Car</a></li>
 <li><a href="/blog/claude-ai-champions-training/">How I Train AI Champions</a></li>
 <li><a href="/blog/claude-ai-enablement-small-company/">AI Enablement for Small Companies</a></li>

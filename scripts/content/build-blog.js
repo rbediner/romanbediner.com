@@ -50,7 +50,7 @@ const posts = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(f => f.ends
     ids.add(entry[0]);
     if (!p.body.includes(`id="${entry[0]}"`)) throw new Error(`Missing article section ${entry[0]}: ${file}`);
   }
-  p.minutes = Math.max(1, Math.ceil(p.body.replace(/<[^>]*>/g, ' ').split(/\s+/).length / 220));
+  p.minutes = Math.max(1, Math.ceil(p.body.replace(/<details data-copy-prompt>[\s\S]*?<\/details>/g, ' ').replace(/<[^>]*>/g, ' ').split(/\s+/).length / 220));
   return p;
 }).filter(Boolean).sort((a,b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 const formatDate = date => new Intl.DateTimeFormat('en-US', {month:'long', day:'numeric', year:'numeric', timeZone:'UTC'}).format(new Date(`${date}T12:00:00Z`));
