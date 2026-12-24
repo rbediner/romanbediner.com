@@ -1,9 +1,19 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 454
-- Updated At (UTC): 2026-12-22T21:45:19Z
-- Source Branch: release/ai-tools-article
-- Source Commit: 05417bdfbd3ecd0e11d482812f937981b9064353 (production)
+- Handoff Sequence: 455
+- Updated At (UTC): 2026-12-24T04:46:21Z
+- Source Branch: docs/handoff-homepage
+- Source Commit: f67e61cc7a8af0739f1dba2f45ca6646a8fb46a4 (pre-handoff baseline)
+
+## December 23 homepage positioning: LIVE in production
+
+- Roman approved the page and production in chat on 2026-12-23. Headline: AI Enablement Led by a Fractional CTO & COO. New three-part section (Train the team, Build the foundation, Set the rules); existing paragraphs unchanged.
+- Production fast-forwarded 05417bd -> 9e557e9, an isolated release built on prod. Staging PR #52 carries the same files. The full suite passed on the exact commit first (CI 51510227200), then prod CI 51510843266, Deploy Pages 51510843271 and Docs Sync 51510843262. `release:verify-prod` PASS. Live titles, tags, Person schema and share image read back on Home, About, Services and Connect.
+- New link preview image `assets/og-logo/og-final.png?v=6`. Roman's Calendly branding logo uses the same image and was updated the same day; change both together.
+- Sync Dashboard to Public Repo 51510843305 FAILED and changed nothing. GitHub refused it because the token has no `workflow` scope. Do not add that scope: `rbediner/ai-enabled-operations-dashboard` is newer than the copy here (dependency fix, App changes, CI standard, agent rules), and this job would delete that work. Roman decides which copy leads before the job runs again.
+- Browser tests use a parallel local server with a 128-connection backlog. The empty-menu failures of `test_nav_runtime_playwright` on local machines came from the single-threaded server refusing connections. The full pre-push suite now passes on the MacBook Air.
+- Local browser tests need `npx playwright install chromium-headless-shell` for the pinned 1.58.2. Set `PLAYWRIGHT_SKIP_BROWSER_GC=1` first, or the installer removes browser builds other projects use.
+- Main pages never use the first person. Do not name the audience as non-engineers.
 
 ## December 22 Mac and AI tools article: LIVE in production
 
