@@ -14,29 +14,29 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..', '..');
-const OG_IMAGE = 'https://romanbediner.com/assets/og-logo/og-final.png?v=5';
+const OG_IMAGE = 'https://romanbediner.com/assets/og-logo/og-final.png?v=6';
 // Shared OG image alt text must match the production metadata contract across pages.
-const OG_ALT = 'Roman Bediner brand card with the headline Productizing Operations for Modern, AI-Enabled Work on a deep navy background';
+const OG_ALT = 'Roman Bediner brand card with the headline AI Enablement Led by a Fractional CTO &amp; COO on a deep navy background';
 
 const expected = [
   {
     file: 'index.html',
     canonical: 'https://romanbediner.com/',
-    ogTitle: 'Roman Bediner | Fractional COO & AI Architect',
-    ogDescription: 'Roman Bediner is a Fractional COO and AI Architect delivering Fractional CTO leadership, global operations, and program strategy through Bediner Advisory LLC.'
+    ogTitle: 'Roman Bediner | Fractional CTO & COO, AI Enablement',
+    ogDescription: 'AI enablement for small and mid-size businesses, led by Fractional CTO and COO Roman Bediner: team training, connected systems and data, and clear rules.'
   },
   {
     file: 'about/index.html',
     canonical: 'https://romanbediner.com/about/',
-    ogTitle: 'About Roman Bediner | Fractional COO & Operating Strategist',
-    ogDescription: 'Roman Bediner\'s current roles include Fractional COO for Agentic Society, global operations and program strategy for LaserLight Communications, and Fractional CTO for NC Courage.'
+    ogTitle: 'About Roman Bediner | Fractional CTO & COO, AI Enablement',
+    ogDescription: 'Roman Bediner leads AI enablement for growing businesses as Fractional CTO for NC Courage and Fractional COO for Agentic Society, after Disney and AWS.'
   },
   {
     file: 'services/index.html',
     canonical: 'https://romanbediner.com/services/',
-    title: 'Services | Fractional COO, Operations & AI Architecture',
-    ogTitle: 'Services | Fractional COO, Operations & AI Architecture',
-    ogDescription: 'Fractional COO leadership, Fractional CTO leadership, global operations and program strategy, AI architecture, and transformation delivery through Bediner Advisory LLC.'
+    title: 'Services | AI Enablement, Fractional CTO & COO',
+    ogTitle: 'Services | AI Enablement, Fractional CTO & COO',
+    ogDescription: 'AI enablement, Fractional CTO and COO leadership, technology integration, and program strategy for small and mid-size businesses, through Bediner Advisory LLC.'
   },
   {
     file: 'framework/index.html',
@@ -65,9 +65,9 @@ const expected = [
   {
     file: 'connect/index.html',
     canonical: 'https://romanbediner.com/connect/',
-    title: 'Connect | Fractional COO & Operating Strategy',
-    ogTitle: 'Connect | Fractional COO & Operating Strategy',
-    ogDescription: 'Start a conversation with Roman Bediner about Fractional COO leadership, global operations, program strategy, technology integration, and AI architecture.'
+    title: 'Connect | AI Enablement, Fractional CTO & COO',
+    ogTitle: 'Connect | AI Enablement, Fractional CTO & COO',
+    ogDescription: 'Start a conversation with Roman Bediner about AI enablement, team training, Fractional CTO or COO leadership, and connecting systems and data.'
   },
   {
     file: 'resources/ai-enabled-operations-dashboard/index.html',

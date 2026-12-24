@@ -2,7 +2,6 @@ import contextlib
 import functools
 import http.server
 import importlib.util
-import socketserver
 import threading
 import unittest
 from pathlib import Path
@@ -21,8 +20,14 @@ class HomeLayoutSpacingPlaywrightTest(unittest.TestCase):
         from playwright.sync_api import sync_playwright
 
         handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
+
+        # Serve requests in parallel with a deep backlog: the default single-threaded server
+        # refuses connections under load, so page scripts randomly fail to load.
+        class SiteServer(http.server.ThreadingHTTPServer):
+            request_queue_size = 128
+
         try:
-            cls.server = socketserver.TCPServer(("127.0.0.1", 0), handler)
+            cls.server = SiteServer(("127.0.0.1", 0), handler)
         except PermissionError as exc:
             raise unittest.SkipTest(f"Local socket bind is blocked in this environment: {exc}")
         cls.port = cls.server.server_address[1]
@@ -64,7 +69,8 @@ class HomeLayoutSpacingPlaywrightTest(unittest.TestCase):
               const blurbParagraphs = document.querySelectorAll('.master-blurb > p');
               const blurbBlock = document.querySelector('.master-blurb');
               const heading = document.querySelector('.master-head h1');
-              const blurbFirst = blurbParagraphs.length ? blurbParagraphs[0] : null;
+              // The positioning headline is the first line of the column, so the photo aligns to it.
+              const blurbFirst = blurbParagraphs.length ? document.querySelector('.home-positioning h2') : null;
               // Measure from the bottom of the whole left-column block (including the logo band).
               const blurbLast = blurbBlock;
               if (!grid || !experience || !experienceTitle || !focus || !photo || !blurbFirst || !blurbLast || !heading) {

@@ -4,7 +4,6 @@ import http.server
 import importlib.util
 import io
 import os
-import socketserver
 import threading
 import time
 import unittest
@@ -94,8 +93,9 @@ class VisualRegressionPlaywrightTest(unittest.TestCase):
 
         handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
 
-        class ReusableTCPServer(socketserver.TCPServer):
+        class ReusableTCPServer(http.server.ThreadingHTTPServer):
             allow_reuse_address = True
+            request_queue_size = 128
 
         try:
             cls.server = ReusableTCPServer(("127.0.0.1", 0), handler)

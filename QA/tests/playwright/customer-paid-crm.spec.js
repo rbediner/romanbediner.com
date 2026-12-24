@@ -36,6 +36,9 @@ for (const width of [1440,1024,768,390,320]) test(`Customer revenue article at $
   const errors=[];
   page.on('pageerror', error => errors.push(error.message));
   page.on('console', msg => { if(msg.type()==='error') errors.push(msg.text()); });
+  // Ad-blocking DNS refuses these analytics hosts on some machines. Answer them here so only page errors count;
+  // csp-ga-runtime.spec.js covers the real analytics requests.
+  await page.route(/^https:\/\/([\w-]+\.)*(cloudflareinsights|google-analytics|googletagmanager)\.com\//, route => route.fulfill({status:200,contentType:'text/javascript',body:''}));
   await page.setViewportSize({width,height:900});
   const response=await page.goto(`${base}/blog/customer-paid-crm/`);
   expect(response.status()).toBe(200);
