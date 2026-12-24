@@ -1,9 +1,18 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 425
-- Updated At (UTC): 2026-11-30T22:04:07Z
-- Source Branch: codex/sunset-grove-traffic
-- Source Commit: 978a28f232d3b3b26ca059e89c74714f044b7bfe (pre-handoff baseline)
+- Handoff Sequence: 426
+- Updated At (UTC): 2026-12-24T04:34:31Z
+- Source Branch: release/homepage-positioning
+- Source Commit: 253bdff4d8a75ab34b1f2a79310c84954e962fc6 (pre-handoff baseline)
+
+## December 23 homepage positioning: isolated production release
+
+- Roman approved the page and production in chat on 2026-12-23. Headline: AI Enablement Led by a Fractional CTO & COO. New three-part section (Train the team, Build the foundation, Set the rules); existing paragraphs unchanged.
+- New link preview image `assets/og-logo/og-final.png?v=6`. Titles, descriptions and Person schema updated on Home, About, Services and Connect.
+- Built on prod with only this change; staging PR #52 carries the same files. Staging was not promoted wholesale.
+- Browser tests use a parallel local server with a 128-connection backlog. The empty-menu failures of `test_nav_runtime_playwright` on local machines came from the single-threaded server refusing connections.
+- Local browser tests need `npx playwright install chromium-headless-shell` for the pinned 1.58.2. Set `PLAYWRIGHT_SKIP_BROWSER_GC=1` first, or the installer removes browser builds other projects use.
+- Main pages never use the first person. Do not name the audience as non-engineers.
 
 ## November 30 locked Sunset Grove traffic article: staging release preparation
 
