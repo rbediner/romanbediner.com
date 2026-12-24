@@ -2,7 +2,6 @@ import contextlib
 import functools
 import http.server
 import importlib.util
-import socketserver
 import threading
 import unittest
 from pathlib import Path
@@ -21,8 +20,14 @@ class NavRuntimePlaywrightTest(unittest.TestCase):
         from playwright.sync_api import sync_playwright
 
         handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
+
+        # Serve requests in parallel with a deep backlog: the default single-threaded server
+        # refuses connections under load, so page scripts randomly fail to load.
+        class SiteServer(http.server.ThreadingHTTPServer):
+            request_queue_size = 128
+
         try:
-            cls.server = socketserver.TCPServer(("127.0.0.1", 0), handler)
+            cls.server = SiteServer(("127.0.0.1", 0), handler)
         except PermissionError as exc:
             raise unittest.SkipTest(f"Local socket bind is blocked in this environment: {exc}")
         cls.port = cls.server.server_address[1]

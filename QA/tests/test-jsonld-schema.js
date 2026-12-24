@@ -55,7 +55,7 @@ for (const key of requiredPerson) {
   }
 }
 
-for (const topic of ['AI-enabled operations', 'execution systems', 'engineering operating models', 'productizing operations']) {
+for (const topic of ['AI-enabled operations', 'execution systems', 'engineering operating models', 'AI enablement']) {
   if (!Array.isArray(personSchema.knowsAbout) || !personSchema.knowsAbout.includes(topic)) {
     console.error(`FAIL: homepage Person schema must include knowsAbout topic "${topic}".`);
     process.exit(1);
