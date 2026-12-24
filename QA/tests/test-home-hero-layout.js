@@ -21,15 +21,19 @@ if (!html.includes('<main class="page-main">')) {
   failures.push('Homepage is missing page-main.');
 }
 
-if (!html.includes('AI-ENABLED OPERATING SYSTEMS')) {
-  failures.push('Homepage eyebrow must equal AI-ENABLED OPERATING SYSTEMS.');
+if (!html.includes('FOR SMALL AND MID-SIZE BUSINESSES')) {
+  failures.push('Homepage eyebrow must equal FOR SMALL AND MID-SIZE BUSINESSES.');
 }
 
-if (!html.includes('Productizing Operations for Modern, AI-Enabled Work')) {
+if (!html.includes('AI Enablement Led by a Fractional CTO &amp; COO')) {
   failures.push('Homepage must preserve the approved H1.');
 }
 
 const requiredCopy = [
+  'Helping teams, technical or not, put AI to work without getting in each other’s way.',
+  'Train the team',
+  'Build the foundation',
+  'Set the rules',
   'The work focuses on designing execution systems that connect product, engineering, finance, commercial operations, and customer delivery through clear ownership, measurable signals, disciplined operating cadence, and AI-enabled coordination.',
   'The work is rarely blocked by strategy alone. It breaks down when ownership, systems, signals, and execution rhythms are not designed together.',
   'SELECTED OPERATING EXPERIENCE',
