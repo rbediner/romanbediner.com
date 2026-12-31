@@ -1,9 +1,18 @@
 # Cross-Machine Handoff (Latest)
 
-- Handoff Sequence: 426
-- Updated At (UTC): 2026-12-24T04:34:31Z
-- Source Branch: release/homepage-positioning
-- Source Commit: 253bdff4d8a75ab34b1f2a79310c84954e962fc6 (pre-handoff baseline)
+- Handoff Sequence: 427
+- Updated At (UTC): 2026-12-31T00:30:23Z
+- Source Branch: codex/empty-chat-isolated-prod
+- Source Commit: 9f78060da5ea128d1baac00a495ecb7f5921f37e (pre-handoff baseline)
+
+## December 30 Empty Chat Test article: staged, production approved, release gate pending
+
+- Roman explicitly approved the article for production in chat. The independent live reviewer verified the final staging layout correction. The article is "Your AI App Works. Can Someone Else Take It Over?" and the live-for-review URL is https://rbediner.github.io/romanbediner-preview/blog/empty-chat-test-ai-coding-handoff/. No production promotion or LinkedIn scheduling/publishing has occurred.
+- Exact staged product source: 820f3fb4d276fbcc9a98b8b0e4111b412052135b (PRs #54 and #55). CI 52869164040 and Deploy Staging 52869164019 completed successfully. Hosted browser suite passed 135 tests, including the five new Empty Chat drill tests: four desktop/phone widths and no-JavaScript fallback. Live article and hub returned HTTP 200; the root reviewer confirmed all three cards wrap without clipping, the selected answer is readable, and the prompt defaults collapsed. Exact prompt SHA256: 5ba4ba55bee4887c6a82b35c7c88fcd078cc3063c0a74978a207bbe7dcc577bf.
+- Production baseline is 9e557e986867df8eee965488ea2f8b90262a28dd. Staging and prod have diverged; do not merge staging wholesale. Isolated candidate product commit 9f78060da5ea128d1baac00a495ecb7f5921f37e contains only 20 article/asset/discovery/runtime/test/documentation paths and preserves all unrelated production files. Regenerated article, hub, feed, sitemap and manifest match staged source byte-for-byte. Independent reviewer verified exact scope.
+- Exact candidate Node checks, 81 Jest tests and packaged artifact verification passed. Full local Python QA could not observe external GA collect calls in two existing checks; both fail identically on unchanged production baseline. No GA code or tests were altered. Native full candidate CI remains required before production. The unmerged evidence PR #56 initially stopped at the existing strict handoff-sync prerequisite; this factual documentation update satisfies that requirement without changing product bytes, tests, workflows or protection.
+- Next: verify the revised exact candidate on normal native CI and only then promote by no-force expected-head fast-forward from the verified prod base. Verify production workflow success and actual live article and hub before reporting release. Do not claim a pending or failed gate is green.
+
 
 ## December 23 homepage positioning: isolated production release
 
