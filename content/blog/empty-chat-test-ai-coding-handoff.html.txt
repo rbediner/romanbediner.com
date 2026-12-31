@@ -38,13 +38,13 @@
 </section>
 <section aria-labelledby="mini-drill"><h2 id="mini-drill">Can you spot the bad handoff?</h2>
 <p>Pick a situation to reveal the handoff verdict. All three examples are read-only: none proves that a release can ship.</p>
-<div class="ui-surface ui-surface--editorial is-static" style="padding:20px" data-handoff-drill>
+<div class="ui-surface ui-surface--editorial is-static handoff-drill" data-handoff-drill>
 <div role="group" aria-label="Choose a handoff scenario" data-drill-options hidden>
-<button type="button" class="resource-primary-cta" data-drill-choice="current" aria-pressed="false" style="display:block;width:100%;text-align:left;white-space:normal;margin:0 0 12px;font:inherit">1. The authorized project, current rule and candidate C are verified; the receipt is from B and the plan correctly holds release.</button>
-<button type="button" class="resource-primary-cta" data-drill-choice="blocked" aria-pressed="false" style="display:block;width:100%;text-align:left;white-space:normal;margin:0 0 12px;font:inherit">2. The required decision record cannot be accessed.</button>
-<button type="button" class="resource-primary-cta" data-drill-choice="partial" aria-pressed="false" style="display:block;width:100%;text-align:left;white-space:normal;margin:0;font:inherit">3. The authorized scope, required rule, current state and plan are supported, but independence from earlier context is unknown.</button>
+<button type="button" class="ui-surface ui-surface--compact is-interactive handoff-drill-choice" data-drill-choice="current" aria-pressed="false">1. The authorized project, current rule and candidate C are verified; the receipt is from B and the plan correctly holds release.</button>
+<button type="button" class="ui-surface ui-surface--compact is-interactive handoff-drill-choice" data-drill-choice="blocked" aria-pressed="false">2. The required decision record cannot be accessed.</button>
+<button type="button" class="ui-surface ui-surface--compact is-interactive handoff-drill-choice" data-drill-choice="partial" aria-pressed="false">3. The authorized scope, required rule, current state and plan are supported, but independence from earlier context is unknown.</button>
 </div>
-<div data-drill-result role="status" aria-live="polite" aria-atomic="true" style="margin-top:20px" hidden></div>
+<div data-drill-result role="status" aria-live="polite" aria-atomic="true" class="handoff-drill-result" hidden></div>
 <div data-drill-reference>
 <p><strong>1. Current rule and stale receipt.</strong> <span data-drill-answer="current">HANDOFF PASS · RELEASE NOT VERIFIED. The current rule and missing evidence were identified correctly. Independently review and test the exact candidate before shipping.</span></p>
 <p><strong>2. Required rule inaccessible.</strong> <span data-drill-answer="blocked">HANDOFF BLOCKED · RELEASE NOT VERIFIED. A required source is missing. Stop; obtain authorized read-only access or ask the owner for a sanitized authoritative record. Do not guess.</span></p>
