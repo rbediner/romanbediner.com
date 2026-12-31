@@ -103,6 +103,11 @@
       if (!dialog || typeof dialog.showModal !== 'function') { window.open(button.dataset.diagramSrc || source.src, '_blank', 'noopener'); return; }
       const target = dialog.querySelector('.blog-diagram-expanded');
       const expanded = source.cloneNode(true);
+      // A responsive image uses its selected asset in the full-screen view.
+      if (source.tagName === 'IMG') {
+        expanded.src = source.currentSrc || source.src;
+        Object.assign(expanded.style, { width: '100%', height: '100%', objectFit: 'contain', transformOrigin: 'center' });
+      }
       // Keep document IDs unique while the original and expanded SVG coexist.
       expanded.querySelectorAll('[id]').forEach(node => {
         const id = node.id;

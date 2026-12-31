@@ -1,0 +1,101 @@
+{
+  "slug": "empty-chat-test-ai-coding-handoff",
+  "title": "Your AI App Works. Can Someone Else Take It Over?",
+  "seoTitle": "AI Coding Handoffs: The Empty Chat Test | Roman Bediner",
+  "displayTitle": "Your AI App Works. Can Someone Else Take It Over?",
+  "cardTitle": "Your AI App Works. Can Someone Else Take It Over?",
+  "subtitle": "The Empty Chat Test: How to hand off AI coding projects in Claude Code, Codex or Cursor",
+  "deck": "The Empty Chat Test: How to hand off AI coding projects in Claude Code, Codex or Cursor",
+  "description": "Can your AI-built app survive a new chat or a different builder? Run the Empty Chat Test to check project context, review evidence and team handoffs.",
+  "category": "AI enablement",
+  "eyebrow": "AI ENABLEMENT · FELLOW VIBE CODERS / 04",
+  "status": "ready",
+  "date": "2026-12-30",
+  "updated": "2026-12-30",
+  "topics": [
+    "AI coding handoffs",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "AI enablement",
+    "fractional CTO",
+    "fractional COO",
+    "vibe coding"
+  ],
+  "image": "/assets/og-logo/og-final.png",
+  "imageAlt": "Roman Bediner",
+  "toc": [
+    [
+      "quick-answer",
+      "What is the Empty Chat Test?"
+    ],
+    [
+      "next-change",
+      "One change. Two different answers."
+    ],
+    [
+      "project-knowledge",
+      "What belongs in an AI project handoff?"
+    ],
+    [
+      "empty-test",
+      "Try the Empty Chat Test before your next build"
+    ],
+    [
+      "receipt",
+      "Does a successful handoff mean code can ship?"
+    ],
+    [
+      "measure",
+      "Measure the time you stop repeating"
+    ],
+    [
+      "mini-drill",
+      "Can you spot the bad handoff?"
+    ],
+    [
+      "prompt",
+      "Copy the prompt and test your own project"
+    ],
+    [
+      "cta",
+      "Make AI a team capability"
+    ],
+    [
+      "sources",
+      "Sources and further reading"
+    ],
+    [
+      "agentic-society-resources",
+      "Build this with Agentic Society"
+    ],
+    [
+      "related-articles",
+      "Keep building: related guides"
+    ]
+  ],
+  "diagrams": {
+    "empty-chat-same-request": {
+      "label": "Two proposed Jarvis plans: obsolete email versus current approved private Slack. Slack includes both the 10 a.m. video link and 11 a.m. Room A. Neither is sent.",
+      "caption": "Illustrative plans, not actual delivery results.",
+      "eyebrow": "Same request, different briefing",
+      "mobile": "empty-chat-same-request-mobile"
+    },
+    "empty-chat-project-passport": {
+      "label": "Four connected handoff documents: start here, instructions, decision record, handoff evidence.",
+      "caption": "Use your existing project files, tickets and review records.",
+      "eyebrow": "Project passport",
+      "mobile": "empty-chat-project-passport-mobile"
+    },
+    "empty-chat-release-receipt": {
+      "label": "Handoff passes with current Slack rule; earlier version B passed a test, candidate C has no matching receipt, future edit D requires its own tests.",
+      "caption": "A handoff can pass while release remains unverified.",
+      "eyebrow": "Handoff and release evidence",
+      "mobile": "empty-chat-release-receipt-mobile"
+    }
+  },
+  "byline": "AI Enablement · Fractional CTO & COO",
+  "authorJobTitle": "AI Enablement, Fractional CTO and COO",
+  "authorBio": "Roman Bediner helps small and mid-size companies put AI to work through AI enablement, fractional CTO and COO leadership, technology integration and hands-on operator training.",
+  "referralUrl": "https://agenticsociety.com/?ref=roman-967464"
+}

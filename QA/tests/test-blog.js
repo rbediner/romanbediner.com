@@ -46,6 +46,49 @@ records.filter(p=>p.status==='draft').forEach(p=>{
   assert(!fs.existsSync(path.join(root,'blog',p.slug,'index.html')),'Draft excluded from public tree');
 });
 console.log('PASS: blog discovery, editorial metadata, attribution, diagrams and draft boundary.');
+// Empty Chat Test: preferred mobile variants remain native, readable and accessible.
+const emptyChat = fs.readFileSync(path.join(root,'blog/empty-chat-test-ai-coding-handoff/index.html'),'utf8');
+assert.equal((emptyChat.match(/<picture><source media="\(max-width: 640px\)"/g)||[]).length,3);
+assert.equal((emptyChat.match(/data-expand-diagram/g)||[]).length,3);
+for(const name of ['same-request','project-passport','release-receipt']) {
+  assert(emptyChat.includes(`srcset="/assets/blog/empty-chat-${name}-mobile.svg"`));
+  assert(emptyChat.includes(`<img src="/assets/blog/empty-chat-${name}.svg" alt="`));
+  assert(fs.existsSync(path.join(root,`assets/blog/empty-chat-${name}-mobile.svg`)));
+}
+assert(emptyChat.includes('<details data-copy-prompt>') && emptyChat.includes('scripts/runtime/prompt-copy.js'));
+assert(emptyChat.includes('<th scope="col">Before</th><th scope="col">After</th>'));
+assert(emptyChat.includes('/services/#operator-development-ai-enablement'));
+const diagramRuntime = fs.readFileSync(path.join(root,'scripts/runtime/blog.js'),'utf8');
+assert(diagramRuntime.includes('expanded.src = source.currentSrc || source.src'));
+// Exercise progressive enhancement and each actual scenario response without network or project execution.
+const drillRuntime = fs.readFileSync(path.join(root,'scripts/runtime/handoff-drill.js'),'utf8');
+assert(emptyChat.includes('data-drill-options hidden') && emptyChat.includes('data-drill-reference') && emptyChat.includes('aria-live="polite"'));
+const drillVm = require('node:vm');
+const choices = ['current','blocked','partial'].map(key => ({
+  dataset:{drillChoice:key}, pressed:'false', listeners:{},
+  setAttribute(name,value){if (name==='aria-pressed') this.pressed=value;},
+  addEventListener(name,callback){this.listeners[name]=callback;}
+}));
+const answers = choices.map(choice => {
+  const key=choice.dataset.drillChoice;
+  const match=emptyChat.match(new RegExp('data-drill-answer="'+key+'">([^<]+)</span>'));
+  assert(match, 'Every scenario has a static answer');
+  return {dataset:{drillAnswer:key},textContent:match[1]};
+});
+const options={hidden:true}, reference={hidden:false}, result={hidden:true,textContent:''};
+const drill={querySelector(sel){return {'[data-drill-options]':options,'[data-drill-reference]':reference,'[data-drill-result]':result}[sel]},querySelectorAll(sel){return sel==='[data-drill-choice]'?choices:answers}};
+drillVm.runInNewContext(drillRuntime,{document:{querySelectorAll(){return [drill]}}});
+assert.equal(options.hidden,false);assert.equal(reference.hidden,true);assert.equal(result.hidden,false);
+for(const [i,expected] of ['HANDOFF PASS','HANDOFF BLOCKED','HANDOFF PARTIAL'].entries()){
+  choices[i].listeners.click();
+  assert(result.textContent.startsWith(expected) && result.textContent.includes('RELEASE NOT VERIFIED'));
+  assert.equal(choices.filter(c=>c.pressed==='true').length,1);assert.equal(choices[i].pressed,'true');
+}
+assert(emptyChat.includes('partner resources, with referral links'));
+for(const slug of ['modular-architecture-vibe-coding','who-checked-your-code','multiple-ai-agents-slow-mac','claude-ai-champions-training','claude-ai-enablement-small-company','managing-multiple-ai-assistants']){
+  assert(emptyChat.includes('href="/blog/'+slug+'/"'));
+  assert(fs.existsSync(path.join(root,'blog',slug,'index.html')));
+}
 
 // Keep community participation ahead of the supporting implementation example.
 const source=read('content/blog/agentic-society.html.txt');

@@ -69,7 +69,7 @@ ${article ? `<meta property="article:published_time" content="${article.date}T12
 <!-- CSP architecture: external runtime only; no inline executable scripts. -->
 ${csp}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png" /><link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" /><link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
-<link rel="stylesheet" href="/styles/site.css?v=20260720r5" /><link rel="stylesheet" href="/styles/resources.css?v=20260720r19" /><link rel="stylesheet" href="/styles/blog.css?v=20261027a" />
+<link rel="stylesheet" href="/styles/site.css?v=20260720r5" /><link rel="stylesheet" href="/styles/resources.css?v=20260720r19" /><link rel="stylesheet" href="/styles/blog.css?v=${body.includes('data-handoff-drill') ? '20261230b' : '20261027a'}" />
 <link rel="alternate" type="application/rss+xml" title="Roman Bediner Blog" href="/blog/feed.xml" />
 <meta name="ga4-measurement-id" content="G-DVHD0KL633" /><script src="/scripts/runtime/ga4-bootstrap.js" defer></script>
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>
@@ -78,7 +78,7 @@ ${header}
 ${body}
 ${footer}
 <dialog class="blog-diagram-dialog" aria-label="Full screen diagram"><div class="blog-diagram-toolbar"><div class="diagram-zoom-controls" role="group" aria-label="Diagram zoom"><button type="button" data-diagram-zoom="out">Zoom out</button><output aria-label="Zoom level">100%</output><button type="button" data-diagram-zoom="in">Zoom in</button><button type="button" data-diagram-zoom="fit">Fit</button></div><form method="dialog"><button class="resource-primary-cta" autofocus>Close diagram</button></form></div><p class="diagram-zoom-help" id="diagram-zoom-help">Pinch to zoom in or out. Drag to move when zoomed. Use Fit to see the whole diagram.</p><div class="blog-diagram-expanded" tabindex="0" aria-label="Zoomable diagram" aria-describedby="diagram-zoom-help"></div></dialog>
-<script src="${article ? '../../' : '../'}scripts/runtime/site-navigation.js?v=20261026"></script><script src="/scripts/runtime/blog.js?v=20261027a" defer></script>
+<script src="${article ? '../../' : '../'}scripts/runtime/site-navigation.js?v=20261026"></script><script src="/scripts/runtime/blog.js?v=${article && Object.values(article.diagrams || {}).some(spec => spec.mobile) ? '20261230' : '20261027a'}" defer></script>
 ${article ? '<script src="/scripts/runtime/section-nav.js?v=20260824a" defer></script>' : ''}${body.includes('data-pulse-dialog') ? '<script src="/scripts/runtime/pulse-dialog.js" defer></script>' : ''}
 </body></html>\n`;
 }
@@ -86,16 +86,21 @@ function cta(p, position) {
   return `<div class="blog-conversion"><div class="blog-actions"><a class="resource-primary-cta" href="mailto:roman@romanbediner.com" data-blog-contact="${position}">Explore Working Together <span aria-hidden="true">&rarr;</span></a><a class="resource-text-cta" href="${escape(p.referralUrl)}" rel="sponsored noopener" data-partner-cta="${position}" data-article="${escape(p.slug)}">Learn more about Agentic Society <span aria-hidden="true">&rarr;</span></a></div></div>`;
 }
 // Inline trusted, source-controlled SVG so diagram text uses the site's real fonts.
-function diagram(file, label, caption, eyebrow) {
+function diagram(file, label, caption, eyebrow, mobile) {
   // Source-controlled diagram names are filenames, never arbitrary read paths.
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(file)) throw new Error(`Invalid diagram name: ${file}`);
-  const art = read(`assets/blog/${file}.svg`)
+  let art = read(`assets/blog/${file}.svg`)
     // Each inline diagram owns its paint-server IDs across the whole document.
     .replace(/id="([^"]+)"/g, (_, id) => `id="${file}-${id}"`)
     .replace(/url\(#([^)]+)\)/g, (_, id) => `url(#${file}-${id})`)
     .replace(/font-family="Georgia,serif"/g, 'class="diagram-serif"')
     .replace(/font-family="Arial,sans-serif"/g, 'class="diagram-sans"')
     .replace(/aria-label="[^"]*"/, `aria-label="${escape(label)}"`);
+  if (mobile) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(mobile)) throw new Error(`Invalid mobile diagram name: ${mobile}`);
+    read(`assets/blog/${mobile}.svg`); // Fail before output when the mobile asset is missing.
+    art = `<picture><source media="(max-width: 640px)" srcset="/assets/blog/${mobile}.svg"><img src="/assets/blog/${file}.svg" alt="${escape(label)}" style="width:100%;height:auto;display:block"></picture>`;
+  }
   return `<figure class="blog-diagram"><div class="blog-diagram-top"><span class="section-eyebrow">${escape(eyebrow)}</span><button type="button" class="resource-primary-cta diagram-expand" data-expand-diagram data-diagram-src="/assets/blog/${file}.svg" aria-label="Expand to full screen: ${escape(label)}">Expand to full screen <span aria-hidden="true">&rarr;</span></button></div><div class="blog-diagram-scroll">${art}</div><figcaption>${caption}</figcaption></figure>`;
 }
 // Reuse Resources' exact opening and compact-card components, rather than a parallel design.
@@ -120,7 +125,7 @@ for (const p of posts) {
     if (!spec || ['label','caption','eyebrow'].some(key => typeof spec[key] !== 'string' || !spec[key].trim())) {
       throw new Error(`Missing diagram description: ${p.slug}/${name}`);
     }
-    return diagram(name, spec.label, escape(spec.caption), spec.eyebrow);
+    return diagram(name, spec.label, escape(spec.caption), spec.eyebrow, spec.mobile);
   });
   validateMarkup(content, p.slug);
   if (/\{\{/.test(content)) throw new Error(`Unresolved template in ${p.slug}`);
