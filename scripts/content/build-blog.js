@@ -69,7 +69,7 @@ ${article ? `<meta property="article:published_time" content="${article.date}T12
 <!-- CSP architecture: external runtime only; no inline executable scripts. -->
 ${csp}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png" /><link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png" /><link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png" /><link rel="shortcut icon" href="/assets/favicon/favicon.ico" />
-<link rel="stylesheet" href="/styles/site.css?v=20260720r5" /><link rel="stylesheet" href="/styles/resources.css?v=20260720r19" /><link rel="stylesheet" href="/styles/blog.css?v=20261027a" />
+<link rel="stylesheet" href="/styles/site.css?v=20260720r5" /><link rel="stylesheet" href="/styles/resources.css?v=20260720r19" /><link rel="stylesheet" href="/styles/blog.css?v=${body.includes('data-handoff-drill') ? '20261230b' : '20261027a'}" />
 <link rel="alternate" type="application/rss+xml" title="Roman Bediner Blog" href="/blog/feed.xml" />
 <meta name="ga4-measurement-id" content="G-DVHD0KL633" /><script src="/scripts/runtime/ga4-bootstrap.js" defer></script>
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>
